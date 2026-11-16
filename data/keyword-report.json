@@ -1,12 +1,12 @@
 {
  "summary": {
-  "pages": 75,
-  "posts": 56,
+  "pages": 77,
+  "posts": 66,
   "withFlags": 0,
-  "totalPrimaryVolume": 58170,
-  "totalSecondaryVolume": 92240,
-  "keywordsMapped": 458,
-  "generated": "2026-11-09"
+  "totalPrimaryVolume": 69270,
+  "totalSecondaryVolume": 93240,
+  "keywordsMapped": 492,
+  "generated": "2026-11-16"
  },
  "rows": [
   {
@@ -14,7 +14,7 @@
    "url": "/",
    "name": "Home",
    "level": "home",
-   "words": 1290,
+   "words": 1284,
    "title": "Buggies For Sale Australia | Golf, Electric & Beach Buggies",
    "h1": " Buggies For Sale Across Australia ",
    "meta": "Buggies for sale in Australia: golf buggies, electric and remote buggies, golf carts, beach buggies, parts and accessories. Free delivery over $1,000.",
@@ -74,7 +74,7 @@
    "url": "/golf-buggies/",
    "name": "Golf Buggies",
    "level": "category",
-   "words": 1403,
+   "words": 1399,
    "title": "Golf Buggy Australia | Buggies For Sale",
    "h1": " Golf Buggy ",
    "meta": "Looking for a golf buggy that suits the way you play? Our golf buggy range covers every budget and style: simple push buggies, motorised electric buggies.",
@@ -134,7 +134,7 @@
    "url": "/golf-buggies/for-sale/",
    "name": "Golf Buggies For Sale",
    "level": "sub-category",
-   "words": 966,
+   "words": 964,
    "title": "Golf Buggy For Sale Australia | Buggies For Sale",
    "h1": " Golf Buggy For Sale ",
    "meta": "Every golf buggy for sale here comes from MGI, Stinger, PowerBug, QOD, Concourse and more, with push, electric, remote and ride-on options in one place.",
@@ -194,21 +194,21 @@
    "url": "/golf-buggies/motorised-electric/",
    "name": "Motorised / Electric Golf Buggies",
    "level": "sub-category",
-   "words": 828,
-   "title": "Electric Golf Buggies For Sale Australia",
-   "h1": " Electric Golf Buggies For Sale ",
-   "meta": "A motorised golf buggy takes the effort out of every round. Our electric golf buggies for sale include compact folding models from MGI and PowerBug.",
+   "words": 896,
+   "title": "Electric Golf Buggy For Sale Australia | Buggies For Sale",
+   "h1": " Electric Golf Buggy For Sale ",
+   "meta": "A motorised golf buggy takes the effort out of every round. Our electric golf buggy for sale range includes compact folding models from MGI and PowerBug.",
    "primary": {
-    "keyword": "electric golf buggies for sale",
-    "volume": 210,
-    "kd": 20,
+    "keyword": "electric golf buggy for sale",
+    "volume": 390,
+    "kd": 6,
     "intent": "Transactional",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
     "uses": 3,
-    "density": 0.49
+    "density": 0.44
    },
    "secondary": [
     {
@@ -219,18 +219,11 @@
      "uses": 3
     },
     {
-     "keyword": "electric golf buggy for sale",
-     "volume": 390,
-     "kd": 27,
+     "keyword": "electric golf buggies for sale",
+     "volume": 210,
+     "kd": 20,
      "intent": "Transactional",
      "uses": 7
-    },
-    {
-     "keyword": "best electric golf buggy australia",
-     "volume": 140,
-     "kd": 27,
-     "intent": "Commercial",
-     "uses": 1
     },
     {
      "keyword": "motorised golf buggy for sale",
@@ -240,10 +233,17 @@
      "uses": 1
     },
     {
-     "keyword": "second hand electric golf buggy for sale",
-     "volume": 90,
-     "kd": 7,
-     "intent": "Transactional",
+     "keyword": "best electric golf buggy australia",
+     "volume": 140,
+     "kd": 27,
+     "intent": "Commercial",
+     "uses": 1
+    },
+    {
+     "keyword": "best golf buggy",
+     "volume": 140,
+     "kd": 26,
+     "intent": "Commercial",
      "uses": 2
     }
    ],
@@ -254,7 +254,7 @@
    "url": "/golf-buggies/remote-control/",
    "name": "Remote Control Golf Buggies",
    "level": "sub-category",
-   "words": 916,
+   "words": 914,
    "title": "Remote Control Golf Buggy Australia | Buggies For Sale",
    "h1": " Remote Control Golf Buggy ",
    "meta": "A remote control golf buggy follows your commands so you can walk the course with nothing in your hands. Free delivery over $1,000 across Australia.",
@@ -314,7 +314,7 @@
    "url": "/golf-buggies/push-pull-trolleys/",
    "name": "Push & Pull Golf Buggies / Trolleys",
    "level": "sub-category",
-   "words": 717,
+   "words": 811,
    "title": "Golf Trolley Australia | Buggies For Sale",
    "h1": " Golf Trolley ",
    "meta": "A golf trolley, also called a push or pull buggy, is the simplest way to stop carrying your bag. Free delivery over $1,000 across Australia.",
@@ -328,7 +328,7 @@
     "inMeta": true,
     "inIntro": true,
     "uses": 4,
-    "density": 0.79
+    "density": 0.67
    },
    "secondary": [
     {
@@ -336,7 +336,7 @@
      "volume": 480,
      "kd": 11,
      "intent": "Commercial",
-     "uses": 6
+     "uses": 7
     },
     {
      "keyword": "golf buggy push",
@@ -374,29 +374,29 @@
    "url": "/golf-buggies/caddies-electric-trolleys/",
    "name": "Golf Caddies & Electric Trolleys",
    "level": "sub-category",
-   "words": 864,
-   "title": "Golf Caddy Australia | Buggies For Sale",
-   "h1": " Golf Caddy ",
-   "meta": "A golf caddy buggy carries your clubs so you can focus on the game. Free delivery over $1,000 across Australia.",
+   "words": 683,
+   "title": "Electric Trolleys Australia | Buggies For Sale",
+   "h1": " Electric Trolleys ",
+   "meta": "A golf caddy buggy carries your clubs so you can focus on the game. This page brings together golf caddies and electric trolleys for golfers who want.",
    "primary": {
-    "keyword": "golf caddy",
-    "volume": 1000,
-    "kd": 15,
-    "intent": "Informational, Commercial",
+    "keyword": "electric trolleys",
+    "volume": 320,
+    "kd": 6,
+    "intent": "Commercial",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 2,
-    "density": 0.3
+    "uses": 3,
+    "density": 0.59
    },
    "secondary": [
     {
-     "keyword": "electric trolleys",
-     "volume": 320,
-     "kd": 20,
-     "intent": "Commercial",
-     "uses": 5
+     "keyword": "golf caddy",
+     "volume": 1000,
+     "kd": 15,
+     "intent": "Informational",
+     "uses": 11
     },
     {
      "keyword": "electric golf trolley",
@@ -434,7 +434,7 @@
    "url": "/golf-buggies/ride-on-seated/",
    "name": "Ride-On / Seated Golf Buggies",
    "level": "sub-category",
-   "words": 590,
+   "words": 588,
    "title": "Golf Buggy With Seat Australia | Buggies For Sale",
    "h1": " Golf Buggy With Seat ",
    "meta": "Looking for a golf buggy with seat? Our ride-on and seated golf buggies are for golfers who prefer to sit between shots or who need a little extra support.",
@@ -494,15 +494,15 @@
    "url": "/golf-buggies/3-wheel/",
    "name": "3-Wheel Golf Buggies",
    "level": "sub-category",
-   "words": 542,
-   "title": "3 Wheel Golf Buggy Australia | Buggies For Sale",
-   "h1": " 3 Wheel Golf Buggy ",
+   "words": 541,
+   "title": "Three Wheel Golf Buggy Australia | Buggies For Sale",
+   "h1": " Three Wheel Golf Buggy ",
    "meta": "A 3 wheel golf buggy is stable, easy to steer and quick to fold. Our three wheel golf buggy range from Stinger is popular for its smooth rolling and compact.",
    "primary": {
-    "keyword": "3 wheel golf buggy",
+    "keyword": "three wheel golf buggy",
     "volume": 210,
-    "kd": 11,
-    "intent": "Commercial",
+    "kd": 15,
+    "intent": "Informational, Transactional",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
@@ -512,10 +512,10 @@
    },
    "secondary": [
     {
-     "keyword": "three wheel golf buggy",
+     "keyword": "3 wheel golf buggy",
      "volume": 210,
-     "kd": 8,
-     "intent": "Informational, Transactional",
+     "kd": 11,
+     "intent": "Commercial",
      "uses": 2
     },
     {
@@ -554,7 +554,7 @@
    "url": "/golf-buggies/golf-scooters/",
    "name": "Golf Scooters",
    "level": "sub-category",
-   "words": 680,
+   "words": 679,
    "title": "Golf Scooter Australia | Buggies For Sale",
    "h1": " Golf Scooter ",
    "meta": "A golf scooter or electric golf board changes how you move around the course. Free delivery over $1,000 across Australia.",
@@ -614,23 +614,37 @@
    "url": "/golf-buggies/for-sale-locations/",
    "name": "Golf Buggies For Sale - Locations",
    "level": "sub-category",
-   "words": 657,
-   "title": "Golf Carts For Sale Brisbane Australia | Buggies For Sale",
-   "h1": " Golf Carts For Sale Brisbane ",
-   "meta": "Looking for golf carts for sale Brisbane or elsewhere? We deliver golf buggies and golf carts across Australia, including Brisbane, Sydney, Melbourne.",
+   "words": 746,
+   "title": "Golf Carts For Sale Melbourne Australia | Buggies For Sale",
+   "h1": " Golf Carts For Sale Melbourne ",
+   "meta": "Looking for golf carts for sale Melbourne, Brisbane or elsewhere? We deliver golf buggies and golf carts across Australia, including Brisbane, Sydney.",
    "primary": {
-    "keyword": "golf carts for sale brisbane",
-    "volume": 210,
-    "kd": 10,
+    "keyword": "golf carts for sale melbourne",
+    "volume": 260,
+    "kd": 6,
     "intent": "Transactional",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.21
+    "uses": 2,
+    "density": 0.36
    },
    "secondary": [
+    {
+     "keyword": "golf carts for sale perth",
+     "volume": 210,
+     "kd": 6,
+     "intent": "Transactional",
+     "uses": 2
+    },
+    {
+     "keyword": "golf carts for sale brisbane",
+     "volume": 210,
+     "kd": 10,
+     "intent": "Transactional",
+     "uses": 3
+    },
     {
      "keyword": "golf buggy for sale brisbane",
      "volume": 170,
@@ -651,20 +665,6 @@
      "kd": 6,
      "intent": "Transactional",
      "uses": 2
-    },
-    {
-     "keyword": "golf carts for sale perth",
-     "volume": 210,
-     "kd": 6,
-     "intent": "Transactional",
-     "uses": 2
-    },
-    {
-     "keyword": "golf buggy for sale nsw",
-     "volume": 90,
-     "kd": 6,
-     "intent": "Transactional",
-     "uses": 2
     }
    ],
    "flags": []
@@ -674,7 +674,7 @@
    "url": "/golf-carts/",
    "name": "Golf Carts",
    "level": "category",
-   "words": 1201,
+   "words": 1265,
    "title": "Golf Cart Australia | Buggies For Sale",
    "h1": " Golf Cart ",
    "meta": "Shop golf carts for new, electric and lithium models. Our golf cart range includes ECAR and Tomberlin carts in two, four, six and eight seat layouts.",
@@ -687,8 +687,8 @@
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 8,
-    "density": 0.88
+    "uses": 9,
+    "density": 0.93
    },
    "secondary": [
     {
@@ -696,14 +696,14 @@
      "volume": 1300,
      "kd": 28,
      "intent": "Commercial",
-     "uses": 48
+     "uses": 56
     },
     {
      "keyword": "golf cars",
      "volume": 320,
      "kd": 21,
      "intent": "Commercial",
-     "uses": 9
+     "uses": 10
     },
     {
      "keyword": "golf kart",
@@ -734,7 +734,7 @@
    "url": "/golf-carts/for-sale/",
    "name": "Golf Carts For Sale",
    "level": "sub-category",
-   "words": 741,
+   "words": 835,
    "title": "Golf Carts For Sale Australia | Buggies For Sale",
    "h1": " Golf Carts For Sale ",
    "meta": "Browse golf carts for sale in Australia: new two seat, four seat and larger electric carts in a range of specifications.",
@@ -748,7 +748,7 @@
     "inMeta": true,
     "inIntro": true,
     "uses": 2,
-    "density": 0.37
+    "density": 0.32
    },
    "secondary": [
     {
@@ -756,7 +756,7 @@
      "volume": 1300,
      "kd": 11,
      "intent": "Transactional",
-     "uses": 11
+     "uses": 12
     },
     {
      "keyword": "buy golf cart",
@@ -777,7 +777,7 @@
      "volume": 110,
      "kd": 16,
      "intent": "Transactional",
-     "uses": 2
+     "uses": 3
     },
     {
      "keyword": "golf cart sales",
@@ -794,26 +794,26 @@
    "url": "/golf-carts/used/",
    "name": "Used & Second-Hand Golf Carts",
    "level": "sub-category",
-   "words": 816,
-   "title": "Used Golf Carts For Sale Australia | Buggies For Sale",
-   "h1": " Used Golf Carts For Sale ",
-   "meta": "Looking for used golf carts for sale or a second-hand golf cart? Used carts can save thousands, but each one needs a proper check of batteries, electrics.",
+   "words": 851,
+   "title": "2nd Hand Golf Carts For Sale Australia | Buggies For Sale",
+   "h1": " 2nd Hand Golf Carts For Sale ",
+   "meta": "Looking for 2nd hand golf carts for sale, used golf carts or a second-hand golf cart? Used carts can save thousands, but each one needs a proper check.",
    "primary": {
-    "keyword": "used golf carts for sale",
-    "volume": 390,
-    "kd": 6,
+    "keyword": "2nd hand golf carts for sale",
+    "volume": 480,
+    "kd": 7,
     "intent": "Transactional",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 3,
-    "density": 0.49
+    "uses": 2,
+    "density": 0.31
    },
    "secondary": [
     {
-     "keyword": "2nd hand golf carts for sale",
-     "volume": 480,
+     "keyword": "used golf carts for sale",
+     "volume": 390,
      "kd": 6,
      "intent": "Transactional",
      "uses": 2
@@ -823,28 +823,28 @@
      "volume": 320,
      "kd": 10,
      "intent": "Transactional",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "used golf buggy for sale",
      "volume": 320,
      "kd": 8,
      "intent": "Transactional",
-     "uses": 3
+     "uses": 5
     },
     {
      "keyword": "golf buggy for sale used",
      "volume": 320,
      "kd": 3,
      "intent": "Transactional",
-     "uses": 1
+     "uses": 3
     },
     {
      "keyword": "second hand golf carts for sale",
      "volume": 170,
      "kd": 5,
      "intent": "Transactional",
-     "uses": 1
+     "uses": 3
     }
    ],
    "flags": []
@@ -854,7 +854,7 @@
    "url": "/golf-carts/petrol/",
    "name": "Petrol Golf Carts",
    "level": "sub-category",
-   "words": 572,
+   "words": 569,
    "title": "Petrol Golf Carts For Sale Australia | Buggies For Sale",
    "h1": " Petrol Golf Carts For Sale ",
    "meta": "Petrol golf carts for sale suit long days, heavy duty work and places where charging is hard. Free delivery over $1,000 across Australia.",
@@ -877,13 +877,6 @@
      "kd": 3,
      "intent": "Commercial",
      "uses": 12
-    },
-    {
-     "keyword": "used gas golf cart prices",
-     "volume": 390,
-     "kd": 3,
-     "intent": "Commercial",
-     "uses": 4
     },
     {
      "keyword": "petrol golf cart for sale",
@@ -914,7 +907,7 @@
    "url": "/golf-carts/electric/",
    "name": "Electric Golf Carts",
    "level": "sub-category",
-   "words": 710,
+   "words": 709,
    "title": "Electric Golf Cart Australia | Buggies For Sale",
    "h1": " Electric Golf Cart ",
    "meta": "Our electric golf carts use modern lithium power for quiet, low-cost running. Free delivery over $1,000 across Australia.",
@@ -974,7 +967,7 @@
    "url": "/golf-carts/utility-4-seater/",
    "name": "Utility Carts & 4-Seater Golf Carts",
    "level": "sub-category",
-   "words": 723,
+   "words": 722,
    "title": "Utility Cart Australia | Buggies For Sale",
    "h1": " Utility Cart ",
    "meta": "Need a 4 seater golf cart or a utility cart? This range includes four, six and eight seat ECAR carts and utility models built to carry people and loads.",
@@ -1034,27 +1027,27 @@
    "url": "/golf-carts/mini-junior/",
    "name": "Mini & Junior Golf Carts",
    "level": "sub-category",
-   "words": 395,
-   "title": "Mini Golf Cart Australia | Buggies For Sale",
-   "h1": " Mini Golf Cart ",
-   "meta": "A mini golf cart or junior golf cart is a smaller vehicle for young golfers and compact uses. Free delivery over $1,000 across Australia.",
+   "words": 396,
+   "title": "Kids Golf Buggy Australia | Buggies For Sale",
+   "h1": " Kids Golf Buggy ",
+   "meta": "A kids golf buggy, mini golf cart or junior golf cart is a smaller vehicle for young golfers and compact uses. Free delivery over $1,000 across Australia.",
    "primary": {
-    "keyword": "mini golf cart",
+    "keyword": "kids golf buggy",
     "volume": 110,
-    "kd": 6,
+    "kd": 7,
     "intent": "Commercial",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.36
+    "uses": 2,
+    "density": 0.71
    },
    "secondary": [
     {
-     "keyword": "kids golf buggy",
+     "keyword": "mini golf cart",
      "volume": 110,
-     "kd": 11,
+     "kd": 6,
      "intent": "Commercial",
      "uses": 2
     },
@@ -1094,21 +1087,21 @@
    "url": "/clearance/",
    "name": "Cheap & Clearance Golf Carts",
    "level": "category",
-   "words": 752,
-   "title": "Cheap Golf Buggy Australia | Buggies For Sale",
-   "h1": " Cheap Golf Buggy ",
-   "meta": "Looking for a cheap golf buggy or cheap golf carts? Our clearance page highlights our lowest-priced buggies, push buggies and accessories so you can save.",
+   "words": 757,
+   "title": "Inexpensive Golf Carts For Sale Australia | Buggies For Sale",
+   "h1": " Inexpensive Golf Carts For Sale ",
+   "meta": "Looking for inexpensive golf carts for sale, a cheap golf buggy or cheap golf carts? Our clearance page highlights our lowest-priced buggies, push buggies.",
    "primary": {
-    "keyword": "cheap golf buggy",
-    "volume": 90,
-    "kd": 8,
-    "intent": "Commercial",
+    "keyword": "inexpensive golf carts for sale",
+    "volume": 70,
+    "kd": 6,
+    "intent": "Transactional",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
     "uses": 2,
-    "density": 0.37
+    "density": 0.36
    },
    "secondary": [
     {
@@ -1119,11 +1112,11 @@
      "uses": 3
     },
     {
-     "keyword": "inexpensive golf carts for sale",
-     "volume": 70,
-     "kd": 5,
-     "intent": "Transactional",
-     "uses": 2
+     "keyword": "cheap golf buggy",
+     "volume": 90,
+     "kd": 8,
+     "intent": "Commercial",
+     "uses": 6
     },
     {
      "keyword": "cheap golf buggy for sale",
@@ -1154,7 +1147,7 @@
    "url": "/off-road-buggies/",
    "name": "Off-Road & Recreational Buggies",
    "level": "category",
-   "words": 1170,
+   "words": 1200,
    "title": "Off Road Buggy Australia | Buggies For Sale",
    "h1": " Off Road Buggy ",
    "meta": "Explore an off road buggy for farms, trails and weekend adventures. Free delivery over $1,000 across Australia.",
@@ -1168,7 +1161,7 @@
     "inMeta": true,
     "inIntro": true,
     "uses": 9,
-    "density": 1.05
+    "density": 1.04
    },
    "secondary": [
     {
@@ -1214,7 +1207,7 @@
    "url": "/off-road-buggies/dune-buggies/",
    "name": "Dune Buggies",
    "level": "sub-category",
-   "words": 823,
+   "words": 828,
    "title": "Dune Buggy Australia | Buggies For Sale",
    "h1": " Dune Buggy ",
    "meta": "Looking for a dune buggy for sale? Our dune buggy range includes Trailmaster Cheetah 175cc and 300cc buggies, the Challenger 200 and the Hammerhead Mudhead.",
@@ -1274,7 +1267,7 @@
    "url": "/off-road-buggies/go-karts/",
    "name": "Go Karts",
    "level": "sub-category",
-   "words": 805,
+   "words": 893,
    "title": "Electric Go Kart Australia | Buggies For Sale",
    "h1": " Electric Go Kart ",
    "meta": "Shop an electric go kart or a petrol model from our range of go karts for sale. Free delivery over $1,000 across Australia.",
@@ -1287,8 +1280,8 @@
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 5,
-    "density": 0.82
+    "uses": 6,
+    "density": 0.88
    },
    "secondary": [
     {
@@ -1296,7 +1289,7 @@
      "volume": 1000,
      "kd": 17,
      "intent": "Transactional",
-     "uses": 3
+     "uses": 6
     },
     {
      "keyword": "off road go kart",
@@ -1334,7 +1327,7 @@
    "url": "/off-road-buggies/kids-buggies/",
    "name": "Youth & Kids Buggies",
    "level": "sub-category",
-   "words": 682,
+   "words": 776,
    "title": "Kids Go Kart Australia | Buggies For Sale",
    "h1": " Kids Go Kart ",
    "meta": "Looking for a kids go kart? Our kids buggies include youth buggies and electric quads sized for younger riders, from around $245 up to the Polaris RZR 200.",
@@ -1348,7 +1341,7 @@
     "inMeta": true,
     "inIntro": true,
     "uses": 1,
-    "density": 0.2
+    "density": 0.17
    },
    "secondary": [
     {
@@ -1394,21 +1387,21 @@
    "url": "/off-road-buggies/electric-off-road-utvs/",
    "name": "Electric Off-Road Buggies & UTVs",
    "level": "sub-category",
-   "words": 749,
-   "title": "Electric Utv Australia | Buggies For Sale",
-   "h1": " Electric Utv ",
-   "meta": "Looking for an electric UTV? This page collects our electric off-road buggies and electric UTV options: the Segway Villain SX10 E side by side.",
+   "words": 714,
+   "title": "Electric Side By Side Australia | Buggies For Sale",
+   "h1": " Electric Side By Side ",
+   "meta": "Looking for an electric side by side or electric UTV? This page collects our electric off-road buggies and electric UTV options: the Segway Villain SX10 E.",
    "primary": {
-    "keyword": "electric utv",
-    "volume": 390,
-    "kd": 9,
-    "intent": "Commercial",
+    "keyword": "electric side by side",
+    "volume": 480,
+    "kd": 7,
+    "intent": "",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 5,
-    "density": 0.87
+    "uses": 3,
+    "density": 0.56
    },
    "secondary": [
     {
@@ -1416,7 +1409,7 @@
      "volume": 260,
      "kd": 6,
      "intent": "Commercial",
-     "uses": 3
+     "uses": 6
     },
     {
      "keyword": "electric utv for sale",
@@ -1440,11 +1433,11 @@
      "uses": 2
     },
     {
-     "keyword": "electric atv",
-     "volume": 480,
-     "kd": 16,
+     "keyword": "electric utv",
+     "volume": 390,
+     "kd": 9,
      "intent": "Informational, Commercial",
-     "uses": 2
+     "uses": 17
     }
    ],
    "flags": []
@@ -1454,21 +1447,21 @@
    "url": "/off-road-buggies/side-by-sides-utvs/",
    "name": "Side-by-Sides (SSV) & UTVs",
    "level": "sub-category",
-   "words": 781,
-   "title": "Utv For Sale Australia | Buggies For Sale",
-   "h1": " Utv For Sale ",
+   "words": 1134,
+   "title": "Side By Side Australia | Buggies For Sale",
+   "h1": " Side By Side ",
    "meta": "Looking for a UTV for sale? Shop side by side buggies and UTVs from Kayo, Hammerhead, Polaris, Honda, Kubota, Kawasaki, CFMOTO, Yamaha and Segway.",
    "primary": {
-    "keyword": "utv for sale",
-    "volume": 590,
+    "keyword": "side by side",
+    "volume": 2900,
     "kd": 14,
-    "intent": "Transactional",
+    "intent": "",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 2,
-    "density": 0.35
+    "uses": 13,
+    "density": 1.47
    },
    "secondary": [
     {
@@ -1479,32 +1472,32 @@
      "uses": 2
     },
     {
-     "keyword": "used utv for sale",
-     "volume": 140,
-     "kd": 12,
-     "intent": "Transactional",
-     "uses": 4
-    },
-    {
-     "keyword": "utv side by side for sale",
-     "volume": 110,
-     "kd": 17,
-     "intent": "Transactional",
-     "uses": 3
-    },
-    {
      "keyword": "utv",
      "volume": 1900,
      "kd": 7,
      "intent": "Informational / Commercial / Transactional",
-     "uses": 29
+     "uses": 32
     },
     {
-     "keyword": "side by side",
-     "volume": 2900,
-     "kd": 9,
-     "intent": "Commercial / Informational",
-     "uses": 25
+     "keyword": "utv for sale",
+     "volume": 590,
+     "kd": 14,
+     "intent": "Transactional",
+     "uses": 7
+    },
+    {
+     "keyword": "small utility vehicle for sale",
+     "volume": 1300,
+     "kd": 7,
+     "intent": "Transactional",
+     "uses": 2
+    },
+    {
+     "keyword": "utility vehicles for sale",
+     "volume": 480,
+     "kd": 11,
+     "intent": "Transactional",
+     "uses": 5
     }
    ],
    "flags": []
@@ -1514,57 +1507,177 @@
    "url": "/off-road-buggies/mini-quads-atvs/",
    "name": "Mini Quads & Small ATVs",
    "level": "sub-category",
-   "words": 673,
-   "title": "50Cc Quad Bike Australia | Buggies For Sale",
-   "h1": " 50Cc Quad Bike ",
-   "meta": "Looking for a 50cc quad bike? Our mini quads and small ATVs include Kayo, Apollo, Crossfire and GO SKITZ quad bikes suited to farm tracks and younger.",
+   "words": 1042,
+   "title": "Quad Bikes For Sale Australia | Buggies For Sale",
+   "h1": " Quad Bikes For Sale ",
+   "meta": "Looking for quad bikes for sale, such as a 50cc quad bike? Our mini quads and small ATVs include Kayo, Apollo, Crossfire and GO SKITZ quad bikes suited.",
    "primary": {
-    "keyword": "50cc quad bike",
-    "volume": 480,
-    "kd": 17,
-    "intent": "Commercial",
+    "keyword": "quad bikes for sale",
+    "volume": 1600,
+    "kd": 28,
+    "intent": "",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.21
+    "uses": 3,
+    "density": 0.37
    },
    "secondary": [
-    {
-     "keyword": "atv bike 50cc",
-     "volume": 390,
-     "kd": 24,
-     "intent": "Commercial",
-     "uses": 1
-    },
     {
      "keyword": "quad bike",
      "volume": 6600,
      "kd": 5,
      "intent": "Informational / Commercial / Transactional",
-     "uses": 30
+     "uses": 45
     },
     {
-     "keyword": "kids quad bike",
-     "volume": 1900,
-     "kd": 5,
-     "intent": "Informational / Commercial / Transactional",
-     "uses": 3
-    },
-    {
-     "keyword": "quad bikes for sale",
-     "volume": 1600,
-     "kd": 15,
-     "intent": "Transactional",
-     "uses": 4
+     "keyword": "50cc quad bike",
+     "volume": 480,
+     "kd": 17,
+     "intent": "Informational, Commercial",
+     "uses": 1
     },
     {
      "keyword": "electric quad bike",
      "volume": 1300,
      "kd": 5,
      "intent": "Informational / Commercial",
-     "uses": 6
+     "uses": 7
+    },
+    {
+     "keyword": "all terrain vehicle",
+     "volume": 1000,
+     "kd": 22,
+     "intent": "Informational / Commercial",
+     "uses": 2
+    },
+    {
+     "keyword": "4 wheeler",
+     "volume": 880,
+     "kd": 23,
+     "intent": "Informational, Commercial",
+     "uses": 8
+    }
+   ],
+   "flags": []
+  },
+  {
+   "kind": "page",
+   "url": "/off-road-buggies/farm-adult-quad-bikes/",
+   "name": "Farm & Adult Quad Bikes",
+   "level": "sub-category",
+   "words": 761,
+   "title": "ATV Farm Bike Australia | Buggies For Sale",
+   "h1": " ATV Farm Bike ",
+   "meta": "Looking for an ATV farm bike? Shop farm quads and adult quad bikes from Kayo, Apollo and Crossfire, from around $2,350 to about $9,790, in 110cc to 500cc.",
+   "primary": {
+    "keyword": "atv farm bike",
+    "volume": 260,
+    "kd": 6,
+    "intent": "",
+    "inTitle": true,
+    "inH1": true,
+    "inMeta": true,
+    "inIntro": true,
+    "uses": 1,
+    "density": 0.17
+   },
+   "secondary": [
+    {
+     "keyword": "farm atv",
+     "volume": 210,
+     "kd": 15,
+     "intent": "Commercial",
+     "uses": 2
+    },
+    {
+     "keyword": "farm quad",
+     "volume": 210,
+     "kd": 12,
+     "intent": "Commercial",
+     "uses": 8
+    },
+    {
+     "keyword": "250cc quad bike",
+     "volume": 210,
+     "kd": 13,
+     "intent": "Commercial",
+     "uses": 3
+    },
+    {
+     "keyword": "4x4 quad bikes for sale",
+     "volume": 140,
+     "kd": 17,
+     "intent": "Transactional",
+     "uses": 2
+    },
+    {
+     "keyword": "adult quad bikes",
+     "volume": 170,
+     "kd": 26,
+     "intent": "Commercial",
+     "uses": 4
+    }
+   ],
+   "flags": []
+  },
+  {
+   "kind": "page",
+   "url": "/off-road-buggies/kids-quad-bikes/",
+   "name": "Kids Quad Bikes",
+   "level": "sub-category",
+   "words": 814,
+   "title": "Kids Quad Bike Australia | Buggies For Sale",
+   "h1": " Kids Quad Bike ",
+   "meta": "Looking for a kids quad bike? Shop kids electric quad bikes, petrol kids quads and youth ATVs from Apollo, Kayo, Crossfire and GO SKITZ, from around $420.",
+   "primary": {
+    "keyword": "kids quad bike",
+    "volume": 1900,
+    "kd": 6,
+    "intent": "",
+    "inTitle": true,
+    "inH1": true,
+    "inMeta": true,
+    "inIntro": true,
+    "uses": 4,
+    "density": 0.63
+   },
+   "secondary": [
+    {
+     "keyword": "childrens electric quad bike",
+     "volume": 590,
+     "kd": 6,
+     "intent": "Commercial",
+     "uses": 2
+    },
+    {
+     "keyword": "childrens quad",
+     "volume": 480,
+     "kd": 18,
+     "intent": "Commercial",
+     "uses": 3
+    },
+    {
+     "keyword": "kids atv",
+     "volume": 480,
+     "kd": 6,
+     "intent": "Commercial",
+     "uses": 3
+    },
+    {
+     "keyword": "quad bike for kids",
+     "volume": 480,
+     "kd": 9,
+     "intent": "Commercial",
+     "uses": 2
+    },
+    {
+     "keyword": "kids electric quad bike",
+     "volume": 390,
+     "kd": 6,
+     "intent": "Informational, Commercial",
+     "uses": 4
     }
    ],
    "flags": []
@@ -1574,21 +1687,21 @@
    "url": "/parts-accessories/",
    "name": "Parts & Accessories",
    "level": "category",
-   "words": 794,
-   "title": "Quad Bike Spare Parts Nsw Australia | Buggies For Sale",
-   "h1": " Quad Bike Spare Parts Nsw ",
-   "meta": "Need quad bike spare parts NSW or anywhere in Australia? Find golf cart accessories, golf buggy parts, lithium batteries, chargers, wheels, trailers.",
+   "words": 792,
+   "title": "Golf Cart Parts Australia | Buggies For Sale",
+   "h1": " Golf Cart Parts ",
+   "meta": "Need golf cart parts, or quad bike spare parts NSW or anywhere in Australia? Find golf cart accessories, golf buggy parts, lithium batteries, chargers.",
    "primary": {
-    "keyword": "quad bike spare parts nsw",
-    "volume": 140,
-    "kd": 6,
-    "intent": "Commercial",
+    "keyword": "golf cart parts",
+    "volume": 210,
+    "kd": 28,
+    "intent": "",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.18
+    "uses": 5,
+    "density": 0.92
    },
    "secondary": [
     {
@@ -1613,11 +1726,11 @@
      "uses": 3
     },
     {
-     "keyword": "golf cart parts",
-     "volume": 210,
-     "kd": 7,
+     "keyword": "quad bike spare parts nsw",
+     "volume": 140,
+     "kd": 6,
      "intent": "Commercial",
-     "uses": 6
+     "uses": 2
     },
     {
      "keyword": "golf car parts",
@@ -1634,7 +1747,7 @@
    "url": "/parts-accessories/golf-cart-accessories/",
    "name": "Golf Cart Accessories",
    "level": "accessory-category",
-   "words": 738,
+   "words": 731,
    "title": "Golf Cart Accessories Australia | Buggies For Sale",
    "h1": " Golf Cart Accessories ",
    "meta": "Upgrade your cart with golf cart accessories: phone and umbrella holders, bags and eskies, seat covers, floor mats, lights, speakers and more, from around.",
@@ -1694,7 +1807,7 @@
    "url": "/parts-accessories/golf-cart-accessories/phone-umbrella-drink-holders/",
    "name": "Phone, Umbrella & Drink Holders",
    "level": "accessory",
-   "words": 634,
+   "words": 632,
    "title": "Golf Cart Phone Holder Australia | Buggies For Sale",
    "h1": " Golf Cart Phone Holder ",
    "meta": "Keep your phone, umbrella and drinks within reach with a golf cart phone holder, from around $19. Free delivery over $1,000 across Australia.",
@@ -1754,7 +1867,7 @@
    "url": "/parts-accessories/golf-cart-accessories/bags-rain-covers-eskies/",
    "name": "Golf Buggy Bags, Rain Covers & Eskies",
    "level": "accessory",
-   "words": 620,
+   "words": 618,
    "title": "Golf Buggy Bag Australia | Buggies For Sale",
    "h1": " Golf Buggy Bag ",
    "meta": "Carry and protect your gear with a golf buggy bag, from around $48. Free delivery over $1,000 across Australia.",
@@ -1814,7 +1927,7 @@
    "url": "/parts-accessories/golf-cart-accessories/seat-covers-comfort/",
    "name": "Seat Covers & Cabin Comfort",
    "level": "accessory",
-   "words": 521,
+   "words": 519,
    "title": "Golf Cart Ac Australia | Buggies For Sale",
    "h1": " Golf Cart Ac ",
    "meta": "Golf cart ac: Golf cart accessories for comfort: seat covers, floor mats, seat belts and buggy seats, from around $110.",
@@ -1874,7 +1987,7 @@
    "url": "/parts-accessories/golf-buggy-parts/",
    "name": "Golf Buggy Parts",
    "level": "accessory-category",
-   "words": 793,
+   "words": 788,
    "title": "Golf Buggy Parts Australia | Buggies For Sale",
    "h1": " Golf Buggy Parts ",
    "meta": "Shop golf buggy parts: lithium batteries, chargers, wheels, seats and more for golf buggies and golf carts. Free delivery over $1,000 across Australia.",
@@ -1934,7 +2047,7 @@
    "url": "/parts-accessories/golf-buggy-parts/lithium-batteries/",
    "name": "Lithium Golf Cart Batteries",
    "level": "accessory",
-   "words": 790,
+   "words": 788,
    "title": "Golf Cart Batteries Australia | Buggies For Sale",
    "h1": " Golf Cart Batteries ",
    "meta": "Shop golf cart batteries: PRO-Li lithium packages for Club Car Precedent, EZGO RXV, Yamaha and ECAR carts, MGI lithium batteries for buggies and Trojan.",
@@ -1994,7 +2107,7 @@
    "url": "/parts-accessories/golf-buggy-parts/chargers-conversion-kits/",
    "name": "Battery Chargers & Conversion Kits",
    "level": "accessory",
-   "words": 502,
+   "words": 500,
    "title": "Golf Cart Battery Charger Australia | Buggies For Sale",
    "h1": " Golf Cart Battery Charger ",
    "meta": "Shop a golf cart battery charger: MGI lithium chargers, ECAR charger plugs and receptacles and the Lester Summit2 48V on-board charger, from around $97.",
@@ -2054,15 +2167,15 @@
    "url": "/parts-accessories/golf-buggy-parts/wheels-rims-tyres/",
    "name": "Wheels, Rims & Tyres",
    "level": "accessory",
-   "words": 589,
-   "title": "Golf Buggy Tires Australia | Buggies For Sale",
-   "h1": " Golf Buggy Tires & Wheels ",
+   "words": 581,
+   "title": "Golf Buggy Wheels Australia | Buggies For Sale",
+   "h1": " Golf Buggy Wheels ",
    "meta": "Shop golf buggy tires, golf buggy wheels and golf cart wheels, rims and tyres. Free delivery over $1,000 across Australia.",
    "primary": {
-    "keyword": "golf buggy tires",
-    "volume": 140,
-    "kd": 4,
-    "intent": "Commercial",
+    "keyword": "golf buggy wheels",
+    "volume": 320,
+    "kd": 6,
+    "intent": "Informational",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
@@ -2114,7 +2227,7 @@
    "url": "/parts-accessories/golf-buggy-parts/trailers/",
    "name": "Golf Cart Trailers",
    "level": "accessory",
-   "words": 510,
+   "words": 506,
    "title": "Golf Cart Trailer Australia | Buggies For Sale",
    "h1": " Golf Cart Trailer ",
    "meta": "Need a golf cart trailer? We do not list golf cart trailers online at present, but we can help you work out the size you need and point you to loading.",
@@ -2174,36 +2287,36 @@
    "url": "/parts-accessories/repairs-servicing/",
    "name": "Golf Buggy Repairs & Servicing",
    "level": "accessory-category",
-   "words": 502,
-   "title": "Golf Buggy Repairs Near Me Australia | Buggies For Sale",
-   "h1": " Golf Buggy Repairs Near Me ",
-   "meta": "Searching for golf buggy repairs near me? Tell us your cart or buggy model and the fault, and we will advise on parts and next steps.",
+   "words": 499,
+   "title": "Golf Cart Repair Near Me Australia | Buggies For Sale",
+   "h1": " Golf Cart Repair Near Me ",
+   "meta": "Searching for golf cart repair near me or golf buggy repairs near me? Tell us your cart or buggy model and the fault, and we will advise on parts and next.",
    "primary": {
-    "keyword": "golf buggy repairs near me",
-    "volume": 70,
-    "kd": 4,
+    "keyword": "golf cart repair near me",
+    "volume": 90,
+    "kd": 3,
     "intent": "Transactional",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.27
+    "uses": 3,
+    "density": 0.81
    },
    "secondary": [
     {
-     "keyword": "golf cart repair near me",
-     "volume": 90,
-     "kd": 5,
+     "keyword": "golf buggy repairs near me",
+     "volume": 70,
+     "kd": 4,
      "intent": "Transactional",
-     "uses": 4
+     "uses": 2
     },
     {
      "keyword": "golf cart repairs near me",
      "volume": 90,
      "kd": 5,
      "intent": "Transactional",
-     "uses": 4
+     "uses": 7
     },
     {
      "keyword": "golf buggy service",
@@ -2217,7 +2330,7 @@
      "volume": 50,
      "kd": 0,
      "intent": "",
-     "uses": 7
+     "uses": 5
     }
    ],
    "flags": []
@@ -2227,21 +2340,21 @@
    "url": "/parts-accessories/off-road-parts/",
    "name": "Off-Road Parts & Upgrades",
    "level": "accessory-category",
-   "words": 686,
-   "title": "Quad Bike Spare Parts For Sale Australia | Buggies For Sale",
-   "h1": " Quad Bike Spare Parts For Sale ",
-   "meta": "Shop quad bike spare parts for sale: carburettors, a front brake master cylinder, a centrifugal clutch for go karts, an air filter for the Trailmaster 175.",
+   "words": 678,
+   "title": "Quad ATV Accessory Australia | Buggies For Sale",
+   "h1": " Quad ATV Accessory ",
+   "meta": "Shop for a quad atv accessory or quad bike spare parts for sale: carburettors, a front brake master cylinder, a centrifugal clutch for go karts, an air.",
    "primary": {
-    "keyword": "quad bike spare parts for sale",
-    "volume": 110,
+    "keyword": "quad atv accessory",
+    "volume": 260,
     "kd": 5,
-    "intent": "Transactional",
+    "intent": "Commercial",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.22
+    "uses": 2,
+    "density": 0.44
    },
    "secondary": [
     {
@@ -2252,11 +2365,11 @@
      "uses": 4
     },
     {
-     "keyword": "quad atv accessory",
-     "volume": 260,
+     "keyword": "quad bike spare parts for sale",
+     "volume": 110,
      "kd": 5,
-     "intent": "Commercial",
-     "uses": 2
+     "intent": "Transactional",
+     "uses": 1
     },
     {
      "keyword": "go kart replacement parts",
@@ -2287,7 +2400,7 @@
    "url": "/parts-accessories/off-road-parts/go-kart-parts-frames/",
    "name": "Go Kart Parts & Frames",
    "level": "accessory",
-   "words": 550,
+   "words": 547,
    "title": "Go Kart Frame Australia | Buggies For Sale",
    "h1": " Go Kart Frame ",
    "meta": "Looking for a go kart frame? We do not list go kart frames or chassis at present, but we do list go kart parts: a centrifugal clutch for go karts, a front.",
@@ -2347,7 +2460,7 @@
    "url": "/parts-accessories/off-road-parts/engines-carburetors/",
    "name": "Replacement Engines & Carburetors",
    "level": "accessory",
-   "words": 456,
+   "words": 450,
    "title": "Go Kart Engine Sale Australia | Buggies For Sale",
    "h1": " Go Kart Engine Sale ",
    "meta": "Looking for a go kart engine sale? We do not list engines at present, but we do list carburettors: a 49cc carburettor for 2 stroke mini bikes and quads.",
@@ -2407,21 +2520,21 @@
    "url": "/parts-accessories/off-road-parts/wheels-tyres/",
    "name": "Off-Road Wheels & Tyres",
    "level": "accessory",
-   "words": 421,
-   "title": "4 Wheel Buggy Australia | Buggies For Sale",
-   "h1": " 4 Wheel Buggy ",
-   "meta": "Shop wheels for a 4 wheel buggy: we list the Polaris Pro Armor Crawler Youth Tyre at around $217 for Polaris youth buggies.",
+   "words": 564,
+   "title": "Buggy Wheels Australia | Buggies For Sale",
+   "h1": " Buggy Wheels ",
+   "meta": "Shop buggy wheels, including wheels for a 4 wheel buggy: we list the Polaris Pro Armor Crawler Youth Tyre at around $217 for Polaris youth buggies.",
    "primary": {
-    "keyword": "4 wheel buggy",
-    "volume": 140,
-    "kd": 8,
+    "keyword": "buggy wheels",
+    "volume": 70,
+    "kd": 6,
     "intent": "Commercial",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 2,
-    "density": 0.66
+    "uses": 6,
+    "density": 1.36
    },
    "secondary": [
     {
@@ -2432,25 +2545,25 @@
      "uses": 2
     },
     {
-     "keyword": "wheel buggy",
-     "volume": 110,
-     "kd": 10,
-     "intent": "Commercial",
-     "uses": 13
+     "keyword": "4 wheel buggy",
+     "volume": 140,
+     "kd": 8,
+     "intent": "Informational",
+     "uses": 4
     },
     {
      "keyword": "buggy wheels",
      "volume": 70,
      "kd": 6,
      "intent": "Commercial",
-     "uses": 8
+     "uses": 12
     },
     {
      "keyword": "buggy wheel",
      "volume": 50,
      "kd": 6,
      "intent": "Commercial",
-     "uses": 8
+     "uses": 12
     },
     {
      "keyword": "big wheel buggy",
@@ -2467,7 +2580,7 @@
    "url": "/parts-accessories/off-road-parts/trailers-tie-downs/",
    "name": "Buggy Trailers & Tie-Downs",
    "level": "accessory",
-   "words": 521,
+   "words": 515,
    "title": "Buggy Trailer Australia | Buggies For Sale",
    "h1": " Buggy Trailer ",
    "meta": "Shop buggy trailer gear: folding loading ramps from around $150 to about $890 and an aluminium motorcycle carrier with a tow hitch mount at around $396.",
@@ -2527,15 +2640,15 @@
    "url": "/parts-accessories/off-road-parts/winches-tow-bars/",
    "name": "Winches, Tow Hitches & Bull Bars",
    "level": "accessory",
-   "words": 403,
-   "title": "ATV Winch Australia | Buggies For Sale",
-   "h1": " ATV Winch & Tow Bars ",
-   "meta": "Looking for an ATV winch? We do not list winches at present, but we do list an aluminium motorcycle carrier with a tow hitch mount, and can look into.",
+   "words": 391,
+   "title": "Buggy Winch Australia | Buggies For Sale",
+   "h1": " Buggy Winch ",
+   "meta": "Looking for a buggy winch or ATV winch? We do not list winches at present, but we do list an aluminium motorcycle carrier with a tow hitch mount, and can.",
    "primary": {
-    "keyword": "atv winch",
-    "volume": 390,
-    "kd": 7,
-    "intent": "Commercial",
+    "keyword": "buggy winch",
+    "volume": 20,
+    "kd": 0,
+    "intent": "",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
@@ -2559,7 +2672,7 @@
    "url": "/brands/",
    "name": "Brands",
    "level": "category",
-   "words": 650,
+   "words": 648,
    "title": "Australian Owned Golf Buggy Brand | Buggies For Sale",
    "h1": " Australian Owned Golf Buggy Brand ",
    "meta": "Looking for an Australian owned golf buggy brand? Buggies For Sale is a Sydney-based Australian retailer, not a manufacturer, and we stock many brands.",
@@ -2619,57 +2732,57 @@
    "url": "/brands/polaris/",
    "name": "Polaris Buggies",
    "level": "brand",
-   "words": 661,
-   "title": "Polaris Side By Side Australia | Buggies For Sale",
-   "h1": " Polaris Side By Side ",
-   "meta": "Searching for Polaris side by side? Shop Polaris online in Australia. We list 13 Polaris products from $131.15 to $56,835.10.",
+   "words": 800,
+   "title": "Polaris Buggy Australia | Buggies For Sale",
+   "h1": " Polaris Buggy ",
+   "meta": "Looking for a Polaris buggy or Polaris side by side? We list the Polaris RZR Trail S 1000, RZR XP 1000 Sport, RZR Pro R, Ranger 500, Ranger XP 1000 HD.",
    "primary": {
-    "keyword": "polaris side by side",
-    "volume": 390,
-    "kd": 20,
-    "intent": "Informational, Transactional",
+    "keyword": "polaris buggy",
+    "volume": 2400,
+    "kd": 10,
+    "intent": "Commercial",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.19
+    "uses": 3,
+    "density": 0.47
    },
    "secondary": [
     {
-     "keyword": "polaris buggy",
-     "volume": 2400,
-     "kd": 21,
-     "intent": "Commercial",
-     "uses": 3
+     "keyword": "polaris side by side",
+     "volume": 390,
+     "kd": 20,
+     "intent": "Informational, Transactional",
+     "uses": 6
     },
     {
      "keyword": "polaris rzr",
      "volume": 590,
      "kd": 22,
      "intent": "Commercial",
-     "uses": 3
-    },
-    {
-     "keyword": "atv polaris quad",
-     "volume": 480,
-     "kd": 25,
-     "intent": "Commercial",
-     "uses": 1
+     "uses": 5
     },
     {
      "keyword": "polaris side by side utv",
      "volume": 320,
      "kd": 24,
      "intent": "Commercial",
-     "uses": 1
+     "uses": 2
     },
     {
      "keyword": "polaris utv",
      "volume": 320,
      "kd": 28,
      "intent": "Informational, Transactional",
-     "uses": 0
+     "uses": 2
+    },
+    {
+     "keyword": "polaris ranger",
+     "volume": 1300,
+     "kd": 21,
+     "intent": "Commercial / Informational",
+     "uses": 10
     }
    ],
    "flags": []
@@ -2679,10 +2792,10 @@
    "url": "/brands/mgi/",
    "name": "Mgi Buggies",
    "level": "brand",
-   "words": 699,
+   "words": 877,
    "title": "Mgi Golf Buggy Australia | Buggies For Sale",
    "h1": " Mgi Golf Buggy ",
-   "meta": "Searching for MGI golf buggy? Shop MGI online in Australia. We list 27 MGI products from $37.75 to $3,184. Free delivery over $1,000 across Australia.",
+   "meta": "Looking for an MGI golf buggy? Shop MGI electric and remote control golf buggies, lithium batteries, chargers and accessories: 27 products from around $38.",
    "primary": {
     "keyword": "mgi golf buggy",
     "volume": 1900,
@@ -2692,8 +2805,8 @@
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 3,
-    "density": 0.55
+    "uses": 4,
+    "density": 0.57
    },
    "secondary": [
     {
@@ -2701,7 +2814,7 @@
      "volume": 1000,
      "kd": 21,
      "intent": "Navigational, Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "mgi golf cart",
@@ -2715,21 +2828,21 @@
      "volume": 390,
      "kd": 17,
      "intent": "Informational, Transactional",
-     "uses": 1
+     "uses": 2
     },
     {
      "keyword": "mgi buggy",
      "volume": 260,
      "kd": 18,
      "intent": "Informational, Transactional",
-     "uses": 1
+     "uses": 5
     },
     {
      "keyword": "mgi electric golf buggy",
      "volume": 170,
      "kd": 17,
      "intent": "Informational, Transactional",
-     "uses": 0
+     "uses": 3
     }
    ],
    "flags": []
@@ -2739,27 +2852,27 @@
    "url": "/brands/can-am/",
    "name": "Can-Am Buggies",
    "level": "brand",
-   "words": 565,
-   "title": "Can Am Dune Buggy Australia | Buggies For Sale",
-   "h1": " Can Am Dune Buggy ",
-   "meta": "Searching for Can Am dune buggy? Shop Can-Am online in Australia. We list 1 Can-Am product from $685 to $685. Free delivery over $1,000 across Australia.",
+   "words": 673,
+   "title": "Can Am Buggy Australia | Buggies For Sale",
+   "h1": " Can Am Buggy ",
+   "meta": "Looking for a Can Am dune buggy or Can Am buggy? We list the Can-Am Maverick 24V Kids Ride-On Buggy at around $685, delivered Australia-wide with GST.",
    "primary": {
-    "keyword": "can am dune buggy",
-    "volume": 590,
-    "kd": 16,
+    "keyword": "can am buggy",
+    "volume": 1900,
+    "kd": 28,
     "intent": "Informational, Transactional",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.22
+    "uses": 5,
+    "density": 0.93
    },
    "secondary": [
     {
-     "keyword": "can am buggy",
-     "volume": 1900,
-     "kd": 28,
+     "keyword": "can am dune buggy",
+     "volume": 590,
+     "kd": 16,
      "intent": "Informational, Transactional",
      "uses": 3
     },
@@ -2768,28 +2881,28 @@
      "volume": 320,
      "kd": 16,
      "intent": "Informational, Transactional",
-     "uses": 3
+     "uses": 5
     },
     {
      "keyword": "can am atv",
      "volume": 260,
      "kd": 19,
      "intent": "Informational, Transactional",
-     "uses": 1
+     "uses": 5
     },
     {
      "keyword": "canam buggy",
      "volume": 260,
      "kd": 22,
      "intent": "Informational, Transactional",
-     "uses": 1
+     "uses": 2
     },
     {
      "keyword": "can am kids buggy",
      "volume": 210,
      "kd": 1,
      "intent": "Commercial",
-     "uses": 0
+     "uses": 3
     }
    ],
    "flags": []
@@ -2799,10 +2912,10 @@
    "url": "/brands/clicgear/",
    "name": "Clicgear Buggies",
    "level": "brand",
-   "words": 558,
+   "words": 469,
    "title": "Clicgear Buggy Australia | Buggies For Sale",
    "h1": " Clicgear Buggy ",
-   "meta": "Searching for Clicgear buggy? Shop Clicgear online in Australia. We list 1 Clicgear product from $381.20 to $381.20.",
+   "meta": "Looking for a Clicgear buggy? We list the Clicgear Model 4.0 Golf Push Buggy at around $381, delivered Australia-wide with GST included.",
    "primary": {
     "keyword": "clicgear buggy",
     "volume": 720,
@@ -2812,8 +2925,8 @@
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.22
+    "uses": 2,
+    "density": 0.56
    },
    "secondary": [
     {
@@ -2821,35 +2934,35 @@
      "volume": 320,
      "kd": 18,
      "intent": "Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "clicgear model 4.0 buggy",
      "volume": 110,
      "kd": 9,
      "intent": "Commercial",
-     "uses": 3
+     "uses": 1
     },
     {
      "keyword": "clicgear 4.0 buggy",
      "volume": 90,
      "kd": 9,
      "intent": "Commercial",
-     "uses": 1
-    },
-    {
-     "keyword": "clicgear 3.5 golf buggy",
-     "volume": 50,
-     "kd": 15,
-     "intent": "Informational, Commercial",
-     "uses": 1
+     "uses": 2
     },
     {
      "keyword": "golf buggy clicgear",
      "volume": 140,
      "kd": 10,
      "intent": "Commercial",
-     "uses": 1
+     "uses": 2
+    },
+    {
+     "keyword": "clicgear",
+     "volume": 590,
+     "kd": 13,
+     "intent": "Commercial",
+     "uses": 33
     }
    ],
    "flags": []
@@ -2859,21 +2972,21 @@
    "url": "/brands/motocaddy/",
    "name": "Motocaddy Buggies",
    "level": "brand",
-   "words": 567,
+   "words": 585,
    "title": "Motocaddy Australia | Buggies For Sale",
-   "h1": " Motocaddy Australia ",
-   "meta": "Searching for Motocaddy australia? Shop Motocaddy online in Australia. We list 2 Motocaddy products from $1,176 to $2,254.",
+   "h1": " Motocaddy ",
+   "meta": "Shop Motocaddy Australia: the Motocaddy M7 GPS Remote Electric Golf Buggy at around $2,250 and the Motocaddy S1 DHC Electric Golf Buggy at around $1,180.",
    "primary": {
-    "keyword": "motocaddy australia",
-    "volume": 390,
-    "kd": 6,
-    "intent": "Navigational, Transactional",
+    "keyword": "motocaddy",
+    "volume": 590,
+    "kd": 16,
+    "intent": "Navigational",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.22
+    "uses": 6,
+    "density": 1.29
    },
    "secondary": [
     {
@@ -2881,35 +2994,35 @@
      "volume": 210,
      "kd": 10,
      "intent": "Transactional",
-     "uses": 3
+     "uses": 7
     },
     {
      "keyword": "motocaddy golf buggy",
      "volume": 90,
      "kd": 6,
      "intent": "Informational, Transactional",
-     "uses": 3
+     "uses": 4
     },
     {
-     "keyword": "motocaddy",
-     "volume": 590,
-     "kd": 26,
-     "intent": "Navigational",
-     "uses": 30
+     "keyword": "motocaddy australia",
+     "volume": 390,
+     "kd": 6,
+     "intent": "Transactional",
+     "uses": 1
     },
     {
      "keyword": "motocaddy electric golf buggy",
      "volume": 40,
      "kd": 0,
      "intent": "",
-     "uses": 1
+     "uses": 2
     },
     {
      "keyword": "motocaddy golf carts",
      "volume": 50,
      "kd": 5,
      "intent": "Informational, Transactional",
-     "uses": 1
+     "uses": 2
     }
    ],
    "flags": []
@@ -2919,10 +3032,10 @@
    "url": "/brands/yamaha/",
    "name": "Yamaha Buggies",
    "level": "brand",
-   "words": 556,
+   "words": 674,
    "title": "Yamaha Buggy Australia | Buggies For Sale",
    "h1": " Yamaha Buggy ",
-   "meta": "Searching for Yamaha buggy? Shop Yamaha online in Australia. We list 1 Yamaha product from $23,764 to $23,764. Free delivery over $1,000 across Australia.",
+   "meta": "Looking for a Yamaha buggy? We list the Yamaha Viking SE 3 Seat Side by Side at around $23,800, plus Yamaha G29 seat covers, a Yamaha G29 LED light kit.",
    "primary": {
     "keyword": "yamaha buggy",
     "volume": 390,
@@ -2932,8 +3045,8 @@
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.23
+    "uses": 5,
+    "density": 0.93
    },
    "secondary": [
     {
@@ -2941,14 +3054,14 @@
      "volume": 170,
      "kd": 19,
      "intent": "Transactional",
-     "uses": 3
+     "uses": 1
     },
     {
      "keyword": "yamaha golf buggy parts",
      "volume": 140,
      "kd": 11,
      "intent": "Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "yamaha golf cart accessories",
@@ -2969,7 +3082,7 @@
      "volume": 390,
      "kd": 25,
      "intent": "Informational",
-     "uses": 4
+     "uses": 15
     }
    ],
    "flags": []
@@ -2979,10 +3092,10 @@
    "url": "/brands/rovic/",
    "name": "Rovic Buggies",
    "level": "brand",
-   "words": 568,
+   "words": 440,
    "title": "Rovic Golf Buggy Australia | Buggies For Sale",
    "h1": " Rovic Golf Buggy ",
-   "meta": "Searching for Rovic golf buggy? Shop Rovic online in Australia. We list 2 Rovic products from $332.20 to $347.90.",
+   "meta": "Shop a Rovic golf buggy: the Rovic RV1S Swivel 2.0 at around $348 and the Rovic RV1C Compact 2.0 at around $332, both push buggies delivered Australia-wide.",
    "primary": {
     "keyword": "rovic golf buggy",
     "volume": 320,
@@ -2993,7 +3106,7 @@
     "inMeta": true,
     "inIntro": true,
     "uses": 1,
-    "density": 0.22
+    "density": 0.3
    },
    "secondary": [
     {
@@ -3001,28 +3114,21 @@
      "volume": 30,
      "kd": 0,
      "intent": "",
-     "uses": 3
-    },
-    {
-     "keyword": "rovic buggy",
-     "volume": 30,
-     "kd": 0,
-     "intent": "",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "rovic",
      "volume": 70,
      "kd": 9,
      "intent": "Commercial",
-     "uses": 29
+     "uses": 27
     },
     {
-     "keyword": "rovic rv1s 2.0",
-     "volume": 70,
-     "kd": 12,
-     "intent": "Informational, Transactional",
-     "uses": 1
+     "keyword": "rovic golf cart",
+     "volume": 210,
+     "kd": 7,
+     "intent": "Commercial",
+     "uses": 2
     }
    ],
    "flags": []
@@ -3032,57 +3138,57 @@
    "url": "/brands/trailmaster/",
    "name": "Trailmaster Buggies",
    "level": "brand",
-   "words": 598,
-   "title": "Trailmaster Dune Buggy Australia | Buggies For Sale",
-   "h1": " Trailmaster Dune Buggy ",
-   "meta": "Searching for Trailmaster dune buggy? Shop Trailmaster online in Australia. We list 4 Trailmaster products from $39.20 to $6,223.",
+   "words": 628,
+   "title": "Trailmaster Buggy Australia | Buggies For Sale",
+   "h1": " Trailmaster Buggy ",
+   "meta": "Looking for a Trailmaster buggy or Trailmaster dune buggy? We list the Trailmaster Cheetah 175cc and 300cc dune buggies and the Challenger 200 buggy.",
    "primary": {
-    "keyword": "trailmaster dune buggy",
-    "volume": 210,
-    "kd": 6,
-    "intent": "Transactional",
+    "keyword": "trailmaster buggy",
+    "volume": 260,
+    "kd": 5,
+    "intent": "Commercial",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.21
+    "uses": 3,
+    "density": 0.61
    },
    "secondary": [
     {
-     "keyword": "trailmaster buggy",
-     "volume": 260,
-     "kd": 4,
+     "keyword": "trailmaster dune buggy",
+     "volume": 210,
+     "kd": 6,
      "intent": "Commercial",
-     "uses": 3
+     "uses": 4
     },
     {
      "keyword": "trailmaster off road buggy",
      "volume": 210,
      "kd": 4,
      "intent": "Informational, Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "trailmaster cheetah offroad buggies",
      "volume": 170,
      "kd": 5,
      "intent": "Commercial",
-     "uses": 1
+     "uses": 3
     },
     {
      "keyword": "trailmaster offroad buggy",
      "volume": 170,
      "kd": 5,
      "intent": "Commercial",
-     "uses": 1
+     "uses": 2
     },
     {
      "keyword": "trailmaster cheetah off road buggies",
      "volume": 170,
      "kd": 6,
      "intent": "Commercial",
-     "uses": 0
+     "uses": 1
     }
    ],
    "flags": []
@@ -3092,10 +3198,10 @@
    "url": "/brands/triumph/",
    "name": "Triumph Buggies",
    "level": "brand",
-   "words": 560,
+   "words": 406,
    "title": "Triumph Golf Buggy Australia | Buggies For Sale",
    "h1": " Triumph Golf Buggy ",
-   "meta": "Searching for Triumph golf buggy? Shop Triumph online in Australia. We list 1 Triumph product from $352.75 to $352.75.",
+   "meta": "Shop a Triumph golf buggy: the Triumph GTX Plus 3 Wheel Golf Push Buggy at around $353, delivered Australia-wide with GST included.",
    "primary": {
     "keyword": "triumph golf buggy",
     "volume": 260,
@@ -3106,7 +3212,7 @@
     "inMeta": true,
     "inIntro": true,
     "uses": 1,
-    "density": 0.22
+    "density": 0.34
    },
    "secondary": [
     {
@@ -3114,35 +3220,35 @@
      "volume": 170,
      "kd": 10,
      "intent": "Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "triumph outset 2 buggy",
      "volume": 90,
      "kd": 7,
      "intent": "Informational, Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "triumph golf buggy accessories",
      "volume": 70,
      "kd": 8,
      "intent": "Commercial",
-     "uses": 1
+     "uses": 2
     },
     {
      "keyword": "triumph gtx plus buggy",
      "volume": 70,
      "kd": 10,
      "intent": "Informational",
-     "uses": 1
+     "uses": 2
     },
     {
      "keyword": "triumph voyager deluxe buggy",
      "volume": 50,
      "kd": 0,
      "intent": "",
-     "uses": 0
+     "uses": 2
     }
    ],
    "flags": []
@@ -3152,10 +3258,10 @@
    "url": "/brands/club-car/",
    "name": "Club Car Buggies",
    "level": "brand",
-   "words": 664,
+   "words": 610,
    "title": "Club Car Golf Buggy Australia | Buggies For Sale",
    "h1": " Club Car Golf Buggy ",
-   "meta": "Searching for Club Car golf buggy? Shop Club Car online in Australia. We list 6 Club Car products from $9,790.20 to $26,950.",
+   "meta": "Looking for a Club Car golf buggy? We list Club Car Tempo and Onward petrol golf carts, the Tempo 2+2 lithium four seater, a refurbished Tempo lithium cart.",
    "primary": {
     "keyword": "club car golf buggy",
     "volume": 260,
@@ -3166,7 +3272,7 @@
     "inMeta": true,
     "inIntro": true,
     "uses": 1,
-    "density": 0.19
+    "density": 0.22
    },
    "secondary": [
     {
@@ -3174,35 +3280,35 @@
      "volume": 110,
      "kd": 9,
      "intent": "Transactional",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "club car electric cart",
      "volume": 390,
      "kd": 17,
      "intent": "Navigational",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "club car golf carts for sale",
      "volume": 140,
      "kd": 21,
      "intent": "Transactional",
-     "uses": 1
+     "uses": 2
     },
     {
      "keyword": "club car golf cart parts",
      "volume": 110,
      "kd": 0,
      "intent": "Commercial",
-     "uses": 1
+     "uses": 2
     },
     {
-     "keyword": "club car tempo",
-     "volume": 70,
-     "kd": 2,
-     "intent": "Informational",
-     "uses": 0
+     "keyword": "club car parts",
+     "volume": 140,
+     "kd": 6,
+     "intent": "Commercial",
+     "uses": 2
     }
    ],
    "flags": []
@@ -3212,21 +3318,21 @@
    "url": "/brands/kubota/",
    "name": "Kubota Buggies",
    "level": "brand",
-   "words": 668,
-   "title": "Kubota Buggy Australia | Buggies For Sale",
-   "h1": " Kubota Buggy ",
-   "meta": "Searching for Kubota buggy? Shop Kubota online in Australia. We list 2 Kubota products from $19,105.10 to $28,410.20.",
+   "words": 622,
+   "title": "Kubota RTV Australia | Buggies For Sale",
+   "h1": " Kubota RTV ",
+   "meta": "Looking for a Kubota buggy? We list the Kubota RTV-XG850 Sidekick at around $28,400 and the Kubota RTV520 at around $19,100, both side by sides, delivered.",
    "primary": {
-    "keyword": "kubota buggy",
-    "volume": 260,
-    "kd": 19,
-    "intent": "Transactional",
+    "keyword": "kubota rtv",
+    "volume": 390,
+    "kd": 18,
+    "intent": "",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.18
+    "uses": 7,
+    "density": 1.42
    },
    "secondary": [
     {
@@ -3234,21 +3340,35 @@
      "volume": 70,
      "kd": 11,
      "intent": "Transactional",
+     "uses": 2
+    },
+    {
+     "keyword": "kubota buggy",
+     "volume": 260,
+     "kd": 19,
+     "intent": "Transactional",
      "uses": 3
     },
     {
-     "keyword": "kubota buggy price",
-     "volume": 30,
-     "kd": 0,
-     "intent": "",
-     "uses": 3
+     "keyword": "kubota side by side",
+     "volume": 390,
+     "kd": 16,
+     "intent": "Informational / Transactional / Commercial",
+     "uses": 6
     },
     {
-     "keyword": "kubota buggies",
-     "volume": 30,
-     "kd": 0,
-     "intent": "",
-     "uses": 10
+     "keyword": "kubota utv",
+     "volume": 210,
+     "kd": 12,
+     "intent": "Informational / Transactional",
+     "uses": 2
+    },
+    {
+     "keyword": "kubota rtv for sale",
+     "volume": 110,
+     "kd": 12,
+     "intent": "Transactional",
+     "uses": 2
     }
    ],
    "flags": []
@@ -3258,10 +3378,10 @@
    "url": "/brands/hammerhead/",
    "name": "Hammerhead Buggies",
    "level": "brand",
-   "words": 557,
+   "words": 386,
    "title": "Hammerhead Buggies Australia | Buggies For Sale",
    "h1": " Hammerhead Buggies ",
-   "meta": "Searching for Hammerhead buggies? Shop Hammerhead online in Australia. We list 2 Hammerhead products from $2,253 to $3,429.",
+   "meta": "Shop Hammerhead buggies: the Hammerhead Mudhead SE Off-Road Buggy at around $3,430 and the Hammerhead Torpedo Kids Buggy 6.5HP at around $2,250, delivered.",
    "primary": {
     "keyword": "hammerhead buggies",
     "volume": 210,
@@ -3272,7 +3392,7 @@
     "inMeta": true,
     "inIntro": true,
     "uses": 1,
-    "density": 0.23
+    "density": 0.35
    },
    "secondary": [
     {
@@ -3280,21 +3400,21 @@
      "volume": 140,
      "kd": 8,
      "intent": "Informational",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "hammerhead buggy",
      "volume": 70,
      "kd": 8,
      "intent": "Informational",
-     "uses": 4
+     "uses": 6
     },
     {
      "keyword": "buggy hammerhead",
      "volume": 70,
      "kd": 5,
      "intent": "Informational",
-     "uses": 3
+     "uses": 2
     }
    ],
    "flags": []
@@ -3304,21 +3424,21 @@
    "url": "/brands/ezgo/",
    "name": "Ezgo Buggies",
    "level": "brand",
-   "words": 704,
-   "title": "Ezgo Golf Buggies Australia | Buggies For Sale",
-   "h1": " Ezgo Golf Buggies ",
-   "meta": "Searching for EZGO golf buggies? Shop EZGO online in Australia. We list 3 EZGO products from $7,830.20 to $11,750.20.",
+   "words": 763,
+   "title": "EZGO Golf Cart Australia | Buggies For Sale",
+   "h1": " EZGO Golf Cart ",
+   "meta": "Shop an EZGO golf cart or EZGO golf buggies: we list used EZGO RXV four seaters (2017 and 2018) and a used EZGO TXT (2007), from around $7,800 to $11,750.",
    "primary": {
-    "keyword": "ezgo golf buggies",
-    "volume": 140,
-    "kd": 6,
+    "keyword": "ezgo golf cart",
+    "volume": 390,
+    "kd": 22,
     "intent": "Commercial",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
     "uses": 5,
-    "density": 0.88
+    "density": 0.82
    },
    "secondary": [
     {
@@ -3326,14 +3446,14 @@
      "volume": 210,
      "kd": 18,
      "intent": "Commercial",
-     "uses": 10
+     "uses": 8
     },
     {
      "keyword": "ezgo golf buggy parts",
      "volume": 140,
      "kd": 4,
      "intent": "Informational, Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "ezgo golf buggy for sale",
@@ -3343,18 +3463,18 @@
      "uses": 3
     },
     {
-     "keyword": "ezgo golf cart",
-     "volume": 390,
-     "kd": 22,
-     "intent": "Commercial",
-     "uses": 2
+     "keyword": "ezgo golf buggies",
+     "volume": 140,
+     "kd": 6,
+     "intent": "Navigational, Commercial",
+     "uses": 8
     },
     {
      "keyword": "ezgo golf cart parts",
      "volume": 170,
      "kd": 17,
      "intent": "Commercial",
-     "uses": 1
+     "uses": 2
     }
    ],
    "flags": []
@@ -3364,10 +3484,10 @@
    "url": "/brands/caddytek/",
    "name": "Caddytek Buggies",
    "level": "brand",
-   "words": 580,
+   "words": 398,
    "title": "Caddytek Golf Buggy Australia | Buggies For Sale",
    "h1": " Caddytek Golf Buggy ",
-   "meta": "Searching for Caddytek golf buggy? Shop Caddytek online in Australia. We list 2 Caddytek products from $165.60 to $263.60.",
+   "meta": "Shop a Caddytek golf buggy: the Caddytek 11.5 V3 Superlite Deluxe 3 Wheel at around $166 and the CaddyLite EZ-Fold Pro 3 Wheel with Seat at around $264.",
    "primary": {
     "keyword": "caddytek golf buggy",
     "volume": 170,
@@ -3378,7 +3498,7 @@
     "inMeta": true,
     "inIntro": true,
     "uses": 1,
-    "density": 0.22
+    "density": 0.34
    },
    "secondary": [
     {
@@ -3386,14 +3506,7 @@
      "volume": 40,
      "kd": 0,
      "intent": "",
-     "uses": 3
-    },
-    {
-     "keyword": "caddytek push cart",
-     "volume": 50,
-     "kd": 8,
-     "intent": "Informational, Transactional",
-     "uses": 3
+     "uses": 1
     }
    ],
    "flags": []
@@ -3403,10 +3516,10 @@
    "url": "/brands/john-deere/",
    "name": "John Deere Buggies",
    "level": "brand",
-   "words": 564,
+   "words": 387,
    "title": "John Deere Buggy Australia | Buggies For Sale",
    "h1": " John Deere Buggy ",
-   "meta": "Searching for John Deere buggy? Shop John Deere online in Australia. We list 1 John Deere product from $1,224.95 to $1,224.95.",
+   "meta": "Looking for a John Deere buggy? We list the John Deere 12V Gator XUV Kids Ride-On at around $1,225, delivered Australia-wide with GST included.",
    "primary": {
     "keyword": "john deere buggy",
     "volume": 140,
@@ -3416,8 +3529,8 @@
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.23
+    "uses": 2,
+    "density": 0.72
    },
    "secondary": [
     {
@@ -3432,7 +3545,7 @@
      "volume": 30,
      "kd": 0,
      "intent": "",
-     "uses": 3
+     "uses": 2
     }
    ],
    "flags": []
@@ -3442,21 +3555,21 @@
    "url": "/brands/cfmoto/",
    "name": "Cfmoto Buggies",
    "level": "brand",
-   "words": 558,
-   "title": "Cf Moto Buggy For Sale Australia | Buggies For Sale",
-   "h1": " Cf Moto Buggy For Sale ",
-   "meta": "Searching for cf moto buggy for sale? Shop CFMOTO online in Australia. We list 1 CFMOTO product from $19,590.20 to $19,590.20.",
+   "words": 406,
+   "title": "CFMOTO Side By Side Australia | Buggies For Sale",
+   "h1": " CFMOTO Side By Side ",
+   "meta": "Looking for a CFMOTO side by side or CF Moto buggy for sale? We list the CFMOTO UFORCE 800 EPS XL Side by Side at around $19,590, delivered Australia-wide.",
    "primary": {
-    "keyword": "cf moto buggy for sale",
-    "volume": 90,
-    "kd": 15,
-    "intent": "Transactional",
+    "keyword": "cfmoto side by side",
+    "volume": 390,
+    "kd": 27,
+    "intent": "",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.23
+    "uses": 2,
+    "density": 0.69
    },
    "secondary": [
     {
@@ -3464,28 +3577,28 @@
      "volume": 140,
      "kd": 16,
      "intent": "Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "cf moto 1000cc buggy",
      "volume": 70,
      "kd": 21,
      "intent": "Informational, Transactional",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "cfmoto electric buggy",
      "volume": 40,
      "kd": 0,
      "intent": "",
-     "uses": 1
+     "uses": 2
     },
     {
-     "keyword": "cf moto buggy for sale used",
-     "volume": 30,
-     "kd": 0,
-     "intent": "",
-     "uses": 1
+     "keyword": "cf moto buggy for sale",
+     "volume": 90,
+     "kd": 15,
+     "intent": "Transactional",
+     "uses": 3
     }
    ],
    "flags": []
@@ -3495,29 +3608,57 @@
    "url": "/brands/segway/",
    "name": "Segway Buggies",
    "level": "brand",
-   "words": 515,
-   "title": "Segway Buggy Australia | Buggies For Sale",
-   "h1": " Segway Buggy ",
-   "meta": "Searching for Segway buggy? Shop Segway online in Australia. We list 2 Segway products from $2,842 to $27,430.20.",
+   "words": 463,
+   "title": "Segway Go Kart Australia | Buggies For Sale",
+   "h1": " Segway Go Kart ",
+   "meta": "Looking for a Segway go kart or Segway buggy? We list the Segway Villain SX10 E Side by Side at around $27,430 and the Segway Ninebot GoKart Pro 2 electric.",
    "primary": {
-    "keyword": "segway buggy",
-    "volume": 140,
-    "kd": 16,
-    "intent": "Informational, Transactional",
+    "keyword": "segway go kart",
+    "volume": 720,
+    "kd": 9,
+    "intent": "Transactional",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.24
+    "uses": 2,
+    "density": 0.57
    },
    "secondary": [
     {
-     "keyword": "segway go kart",
-     "volume": 720,
-     "kd": 14,
-     "intent": "Transactional",
+     "keyword": "segway gokart pro 2",
+     "volume": 480,
+     "kd": 16,
+     "intent": "Commercial / Informational / Transactional",
+     "uses": 2
+    },
+    {
+     "keyword": "ninebot gokart pro",
+     "volume": 320,
+     "kd": 17,
+     "intent": "Informational / Transactional / Commercial",
+     "uses": 6
+    },
+    {
+     "keyword": "segway buggy",
+     "volume": 140,
+     "kd": 16,
+     "intent": "Navigational, Transactional",
      "uses": 3
+    },
+    {
+     "keyword": "segway ninebot gokart",
+     "volume": 110,
+     "kd": 9,
+     "intent": "Informational / Transactional",
+     "uses": 4
+    },
+    {
+     "keyword": "ninebot gokart pro 2",
+     "volume": 90,
+     "kd": 17,
+     "intent": "Informational / Transactional",
+     "uses": 4
     }
    ],
    "flags": []
@@ -3527,10 +3668,10 @@
    "url": "/brands/bag-boy/",
    "name": "Bag Boy Buggies",
    "level": "brand",
-   "words": 592,
+   "words": 465,
    "title": "Bag Boy Golf Buggy Australia | Buggies For Sale",
    "h1": " Bag Boy Golf Buggy ",
-   "meta": "Searching for Bag Boy golf buggy? Shop Bag Boy online in Australia. We list 1 Bag Boy product from $374.35 to $374.35.",
+   "meta": "Shop a Bag Boy golf buggy: the Bag Boy Nitron Golf Push Buggy at around $374, delivered Australia-wide with GST included.",
    "primary": {
     "keyword": "bag boy golf buggy",
     "volume": 110,
@@ -3540,8 +3681,8 @@
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.21
+    "uses": 2,
+    "density": 0.57
    },
    "secondary": [
     {
@@ -3549,21 +3690,14 @@
      "volume": 110,
      "kd": 21,
      "intent": "Informational, Transactional",
-     "uses": 3
-    },
-    {
-     "keyword": "bag boy nitron buggy",
-     "volume": 50,
-     "kd": 8,
-     "intent": "Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "bagboy nitron golf buggy",
      "volume": 30,
      "kd": 0,
      "intent": "",
-     "uses": 1
+     "uses": 2
     }
    ],
    "flags": []
@@ -3573,10 +3707,10 @@
    "url": "/brands/big-max/",
    "name": "Big Max Buggies",
    "level": "brand",
-   "words": 582,
+   "words": 426,
    "title": "Big Max Golf Buggy Australia | Buggies For Sale",
    "h1": " Big Max Golf Buggy ",
-   "meta": "Searching for Big Max golf buggy? Shop Big Max online in Australia. We list 1 Big Max product from $470.35 to $470.35.",
+   "meta": "Shop a Big Max golf buggy: the Big Max IQ2 360 Golf Push Buggy at around $470, delivered Australia-wide with GST included.",
    "primary": {
     "keyword": "big max golf buggy",
     "volume": 110,
@@ -3587,7 +3721,7 @@
     "inMeta": true,
     "inIntro": true,
     "uses": 1,
-    "density": 0.22
+    "density": 0.32
    },
    "secondary": [
     {
@@ -3595,14 +3729,14 @@
      "volume": 90,
      "kd": 17,
      "intent": "Informational",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "big max iq 360 buggy",
      "volume": 30,
      "kd": 0,
      "intent": "",
-     "uses": 3
+     "uses": 2
     }
    ],
    "flags": []
@@ -3612,21 +3746,21 @@
    "url": "/brands/honda/",
    "name": "Honda Buggies",
    "level": "brand",
-   "words": 558,
-   "title": "Honda 1000 Buggy Australia | Buggies For Sale",
-   "h1": " Honda 1000 Buggy ",
-   "meta": "Searching for Honda 1000 buggy? Shop Honda online in Australia. We list 1 Honda product from $42,923 to $42,923.",
+   "words": 687,
+   "title": "Honda Side By Side Australia | Buggies For Sale",
+   "h1": " Honda Side By Side ",
+   "meta": "Looking for a Honda side by side or Honda 1000 buggy? We list the Honda Pioneer 1000-6 Side by Side at around $42,900, delivered Australia-wide with GST.",
    "primary": {
-    "keyword": "honda 1000 buggy",
-    "volume": 90,
-    "kd": 5,
-    "intent": "Informational, Transactional",
+    "keyword": "honda side by side",
+    "volume": 480,
+    "kd": 13,
+    "intent": "",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.23
+    "uses": 6,
+    "density": 1.11
    },
    "secondary": [
     {
@@ -3634,35 +3768,35 @@
      "volume": 90,
      "kd": 8,
      "intent": "Transactional",
-     "uses": 3
-    },
-    {
-     "keyword": "honda odyssey buggy for sale",
-     "volume": 70,
-     "kd": 16,
-     "intent": "Informational, Transactional",
-     "uses": 3
-    },
-    {
-     "keyword": "honda odyssey dune buggy for sale",
-     "volume": 50,
-     "kd": 20,
-     "intent": "Transactional",
-     "uses": 1
+     "uses": 2
     },
     {
      "keyword": "honda buggy",
      "volume": 320,
      "kd": 21,
      "intent": "Informational",
+     "uses": 6
+    },
+    {
+     "keyword": "honda 1000 buggy",
+     "volume": 90,
+     "kd": 5,
+     "intent": "Informational, Transactional",
      "uses": 4
     },
     {
-     "keyword": "honda odyssey buggy",
-     "volume": 260,
-     "kd": 20,
-     "intent": "Informational",
-     "uses": 3
+     "keyword": "honda pioneer",
+     "volume": 390,
+     "kd": 17,
+     "intent": "Informational / Transactional",
+     "uses": 4
+    },
+    {
+     "keyword": "honda utv",
+     "volume": 170,
+     "kd": 17,
+     "intent": "Transactional",
+     "uses": 1
     }
    ],
    "flags": []
@@ -3672,21 +3806,21 @@
    "url": "/brands/powakaddy/",
    "name": "Powakaddy Buggies",
    "level": "brand",
-   "words": 515,
-   "title": "Powakaddy Golf Buggy Australia | Buggies For Sale",
-   "h1": " Powakaddy Golf Buggy ",
-   "meta": "Searching for PowaKaddy golf buggy? Shop PowaKaddy online in Australia. We list 2 PowaKaddy products from $391 to $1,469.",
+   "words": 559,
+   "title": "Powakaddy Australia | Buggies For Sale",
+   "h1": " Powakaddy ",
+   "meta": "Shop a PowaKaddy golf buggy in Australia: the PowaKaddy CT6 Electric Golf Buggy at around $1,470 and the PowaKaddy Micra Push Golf Buggy at around $391.",
    "primary": {
-    "keyword": "powakaddy golf buggy",
-    "volume": 70,
-    "kd": 12,
-    "intent": "Navigational, Commercial",
+    "keyword": "powakaddy",
+    "volume": 260,
+    "kd": 22,
+    "intent": "",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.25
+    "uses": 6,
+    "density": 1.35
    },
    "secondary": [
     {
@@ -3694,7 +3828,35 @@
      "volume": 70,
      "kd": 11,
      "intent": "Informational, Transactional",
-     "uses": 3
+     "uses": 7
+    },
+    {
+     "keyword": "powakaddy golf buggy",
+     "volume": 70,
+     "kd": 12,
+     "intent": "Navigational, Commercial",
+     "uses": 4
+    },
+    {
+     "keyword": "powakaddy australia",
+     "volume": 70,
+     "kd": 5,
+     "intent": "Transactional",
+     "uses": 1
+    },
+    {
+     "keyword": "powakaddy ct6 australia",
+     "volume": 20,
+     "kd": 6,
+     "intent": "Informational / Transactional",
+     "uses": 2
+    },
+    {
+     "keyword": "powakaddy ct6 accessories",
+     "volume": 20,
+     "kd": 5,
+     "intent": "Informational / Transactional",
+     "uses": 2
     }
    ],
    "flags": []
@@ -3704,35 +3866,28 @@
    "url": "/brands/ecar/",
    "name": "Ecar Buggies",
    "level": "brand",
-   "words": 661,
-   "title": "Ecar Golf Cart Australia | Buggies For Sale",
-   "h1": " Ecar Golf Cart ",
-   "meta": "Searching for ECAR golf cart? Shop ECAR online in Australia. We list 36 ECAR products from $48 to $20,374.20. Free delivery over $1,000 across Australia.",
+   "words": 664,
+   "title": "E Car Golf Buggy Australia | Buggies For Sale",
+   "h1": " E Car Golf Buggy ",
+   "meta": "Looking for an E Car golf buggy or ECAR golf cart? Shop ECAR lithium golf carts in two, four, six and eight seat layouts, the Compass, S-Series, IKON.",
    "primary": {
-    "keyword": "ecar golf cart",
-    "volume": 110,
-    "kd": 14,
-    "intent": "Commercial",
+    "keyword": "e car golf buggy",
+    "volume": 170,
+    "kd": 3,
+    "intent": "Navigational, Commercial",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.19
+    "uses": 2,
+    "density": 0.4
    },
    "secondary": [
     {
-     "keyword": "e car golf buggy",
-     "volume": 170,
-     "kd": 20,
-     "intent": "Navigational, Commercial",
-     "uses": 3
-    },
-    {
-     "keyword": "buggy the car",
-     "volume": 140,
-     "kd": 27,
-     "intent": "Informational, Commercial",
+     "keyword": "ecar golf cart",
+     "volume": 110,
+     "kd": 14,
+     "intent": "Transactional",
      "uses": 3
     },
     {
@@ -3740,7 +3895,28 @@
      "volume": 50,
      "kd": 27,
      "intent": "Navigational, Commercial",
+     "uses": 2
+    },
+    {
+     "keyword": "e car golf cart",
+     "volume": 140,
+     "kd": 4,
+     "intent": "Informational / Transactional / Navigational / Commercial",
      "uses": 1
+    },
+    {
+     "keyword": "ecar",
+     "volume": 390,
+     "kd": 12,
+     "intent": "Informational",
+     "uses": 30
+    },
+    {
+     "keyword": "buggy the car",
+     "volume": 140,
+     "kd": 27,
+     "intent": "Informational, Commercial",
+     "uses": 3
     }
    ],
    "flags": []
@@ -3750,23 +3926,59 @@
    "url": "/brands/kawasaki/",
    "name": "Kawasaki Buggies",
    "level": "brand",
-   "words": 389,
-   "title": "Kawasaki Teryx Australia | Buggies For Sale",
-   "h1": " Kawasaki Teryx Buggy ",
-   "meta": "Searching for Kawasaki teryx? Shop Kawasaki online in Australia. We list 1 Kawasaki product from $57,241.80 to $57,241.80.",
+   "words": 487,
+   "title": "Kawasaki Side By Side Australia | Buggies For Sale",
+   "h1": " Kawasaki Side By Side ",
+   "meta": "Looking for a Kawasaki side by side such as the Kawasaki Teryx? We list the Kawasaki Teryx4 H2 Side by Side at around $57,240, delivered Australia-wide.",
    "primary": {
-    "keyword": "kawasaki teryx",
-    "volume": 70,
-    "kd": 21,
-    "intent": "Informational, Transactional",
+    "keyword": "kawasaki side by side",
+    "volume": 170,
+    "kd": 15,
+    "intent": "",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.34
+    "uses": 4,
+    "density": 1.08
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "kawasaki teryx",
+     "volume": 70,
+     "kd": 21,
+     "intent": "Informational",
+     "uses": 2
+    },
+    {
+     "keyword": "kawasaki buggy for sale",
+     "volume": 20,
+     "kd": 0,
+     "intent": "",
+     "uses": 2
+    },
+    {
+     "keyword": "kawasaki 4x4 buggy",
+     "volume": 20,
+     "kd": 0,
+     "intent": "",
+     "uses": 2
+    },
+    {
+     "keyword": "kawasaki farm buggy",
+     "volume": 20,
+     "kd": 0,
+     "intent": "",
+     "uses": 2
+    },
+    {
+     "keyword": "kawasaki off road buggy",
+     "volume": 20,
+     "kd": 0,
+     "intent": "",
+     "uses": 2
+    }
+   ],
    "flags": []
   },
   {
@@ -3774,10 +3986,10 @@
    "url": "/brands/stinger/",
    "name": "Stinger Buggies",
    "level": "brand",
-   "words": 656,
+   "words": 596,
    "title": "Stinger Golf Buggy Australia | Buggies For Sale",
    "h1": " Stinger Golf Buggy ",
-   "meta": "Searching for stinger golf buggy? Shop PowerBug online in Australia. We list 20 PowerBug products from $30.35 to $1,469.",
+   "meta": "Looking for a Stinger golf buggy? Shop Stinger push buggies from the SG-1 to the SG-6, the SG-4 Crossover remote control buggies and PowerBug electric.",
    "primary": {
     "keyword": "stinger golf buggy",
     "volume": 590,
@@ -3787,8 +3999,8 @@
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.2
+    "uses": 2,
+    "density": 0.44
    },
    "secondary": [
     {
@@ -3796,28 +4008,28 @@
      "volume": 90,
      "kd": 8,
      "intent": "Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "stinger golf buggies",
      "volume": 70,
      "kd": 7,
      "intent": "Informational, Transactional",
-     "uses": 7
+     "uses": 9
     },
     {
      "keyword": "stinger electric golf buggy",
      "volume": 50,
      "kd": 7,
      "intent": "Informational, Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "stinger buggy",
      "volume": 50,
      "kd": 16,
      "intent": "Navigational",
-     "uses": 1
+     "uses": 2
     }
    ],
    "flags": []
@@ -3827,10 +4039,10 @@
    "url": "/brands/tri-lite/",
    "name": "Tri Lite Buggies",
    "level": "brand",
-   "words": 564,
+   "words": 588,
    "title": "Trilite Golf Buggy Australia | Buggies For Sale",
    "h1": " Trilite Golf Buggy ",
-   "meta": "Searching for trilite golf buggy? Shop Tri-Lite online in Australia. We list 1 Tri-Lite product from $234.20 to $234.20.",
+   "meta": "Shop a Trilite golf buggy: the Tri-Lite Deluxe 3 Wheel Golf Push Buggy at around $234, a light 5.5 kg three-wheel push buggy delivered Australia-wide.",
    "primary": {
     "keyword": "trilite golf buggy",
     "volume": 590,
@@ -3840,8 +4052,8 @@
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.22
+    "uses": 4,
+    "density": 0.88
    },
    "secondary": [
     {
@@ -3849,35 +4061,35 @@
      "volume": 480,
      "kd": 22,
      "intent": "Informational, Commercial",
-     "uses": 3
+     "uses": 4
     },
     {
      "keyword": "trilite golf cart",
      "volume": 390,
      "kd": 17,
      "intent": "Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "tri lite deluxe buggy",
      "volume": 170,
      "kd": 18,
      "intent": "Commercial",
-     "uses": 2
+     "uses": 6
     },
     {
      "keyword": "tri lite deluxe buggy black",
      "volume": 90,
      "kd": 20,
      "intent": "Informational, Commercial",
-     "uses": 1
+     "uses": 3
     },
     {
      "keyword": "trilite buggy",
      "volume": 70,
      "kd": 13,
      "intent": "Commercial",
-     "uses": 0
+     "uses": 2
     }
    ],
    "flags": []
@@ -3887,29 +4099,29 @@
    "url": "/brands/smoothy/",
    "name": "Smoothy Buggies",
    "level": "brand",
-   "words": 496,
-   "title": "Golf Buggy Smoothy Australia | Buggies For Sale",
-   "h1": " Golf Buggy Smoothy ",
-   "meta": "Searching for golf buggy Smoothy? Shop Smoothy online in Australia. We list 1 Smoothy product from $244 to $244.",
+   "words": 559,
+   "title": "Smoothy Golf Buggy Australia | Buggies For Sale",
+   "h1": " Smoothy Golf Buggy ",
+   "meta": "Shop a Smoothy golf buggy, also searched as golf buggy Smoothy: the Smoothy Micro Golf Push Buggy at around $244, delivered Australia-wide with GST included.",
    "primary": {
-    "keyword": "golf buggy smoothy",
-    "volume": 170,
-    "kd": 8,
-    "intent": "Informational, Commercial",
+    "keyword": "smoothy golf buggy",
+    "volume": 210,
+    "kd": 10,
+    "intent": "Informational",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.26
+    "uses": 7,
+    "density": 1.6
    },
    "secondary": [
     {
-     "keyword": "smoothy golf buggy",
-     "volume": 210,
-     "kd": 10,
-     "intent": "Informational",
-     "uses": 4
+     "keyword": "golf buggy smoothy",
+     "volume": 170,
+     "kd": 8,
+     "intent": "Informational, Commercial",
+     "uses": 3
     }
    ],
    "flags": []
@@ -3919,10 +4131,10 @@
    "url": "/brands/thomson/",
    "name": "Thomson Buggies",
    "level": "brand",
-   "words": 567,
+   "words": 401,
    "title": "Thomson Electric Golf Buggy Australia | Buggies For Sale",
    "h1": " Thomson Electric Golf Buggy ",
-   "meta": "Searching for Thomson electric golf buggy? Shop Thomson online in Australia. We list 1 Thomson product from $636 to $636.",
+   "meta": "Shop a Thomson electric golf buggy: the Thomson E5000 Pro Lithium Electric Golf Buggy at around $636, a 12 kg lithium buggy delivered Australia-wide.",
    "primary": {
     "keyword": "thomson electric golf buggy",
     "volume": 110,
@@ -3933,7 +4145,7 @@
     "inMeta": true,
     "inIntro": true,
     "uses": 1,
-    "density": 0.22
+    "density": 0.34
    },
    "secondary": [
     {
@@ -3941,21 +4153,21 @@
      "volume": 70,
      "kd": 6,
      "intent": "Informational, Commercial",
-     "uses": 3
+     "uses": 2
     },
     {
      "keyword": "thomson golf buggy",
      "volume": 50,
      "kd": 18,
      "intent": "Informational, Commercial",
-     "uses": 6
+     "uses": 8
     },
     {
      "keyword": "thomson e5000 electric golf buggy",
      "volume": 50,
      "kd": 0,
      "intent": "",
-     "uses": 1
+     "uses": 2
     }
    ],
    "flags": []
@@ -3965,10 +4177,10 @@
    "url": "/brands/parmaker/",
    "name": "Parmaker Buggies",
    "level": "brand",
-   "words": 406,
+   "words": 424,
    "title": "Parmaker Golf Buggy Australia | Buggies For Sale",
    "h1": " Parmaker Golf Buggy ",
-   "meta": "Searching for Parmaker golf buggy? Shop Parmaker online in Australia. We list 2 Parmaker products from $4,062.10 to $4,748.10.",
+   "meta": "Shop a Parmaker golf buggy: the Parmaker Spirit Ride-On Golf Buggy at around $4,060 and the Parmaker Explorer Ghia Ride-On Golf Buggy at around $4,750.",
    "primary": {
     "keyword": "parmaker golf buggy",
     "volume": 260,
@@ -3978,8 +4190,8 @@
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.32
+    "uses": 2,
+    "density": 0.63
    },
    "secondary": [
     {
@@ -3987,7 +4199,7 @@
      "volume": 210,
      "kd": 6,
      "intent": "Navigational, Transactional",
-     "uses": 4
+     "uses": 7
     }
    ],
    "flags": []
@@ -3997,7 +4209,7 @@
    "url": "/blog/can-you-drive-a-golf-cart-on-the-road-in-australia/",
    "name": "Can You Drive a Golf Cart on the Road in Australia?",
    "level": "blog",
-   "words": 2049,
+   "words": 2043,
    "title": "Can You Drive a Golf Cart on the Road in Australia?",
    "h1": " Can You Drive a Golf Cart on the Road in Australia? ",
    "meta": "Can you drive a golf cart on the road? Usually not, but it depends on your state, the vehicle and where you drive. Here is how the rules work.",
@@ -4021,7 +4233,7 @@
    "url": "/blog/how-much-does-a-golf-cart-cost-in-australia/",
    "name": "How Much Is a Golf Cart in Australia? Price Guide",
    "level": "blog",
-   "words": 1878,
+   "words": 1877,
    "title": "How Much Is a Golf Cart in Australia? | Buggies For Sale",
    "h1": " How Much Is a Golf Cart in Australia? Price Guide ",
    "meta": "How much is a golf cart? New electric golf carts typically start around $10,000 and climb with seats, battery and specification. Here is what to budget for.",
@@ -4045,7 +4257,7 @@
    "url": "/blog/electric-vs-push-golf-buggy-which-should-you-buy/",
    "name": "Electric Golf Buggy vs Push Buggy: Which Should You Buy?",
    "level": "blog",
-   "words": 1805,
+   "words": 1817,
    "title": "Electric Golf Buggy vs Push Buggy | Buggies For Sale",
    "h1": " Electric Golf Buggy vs Push Buggy: Which Should You Buy? ",
    "meta": "A push buggy costs a few hundred dollars and needs no charging. An electric golf buggy adds a motor and a bigger price. Here is how to choose between them.",
@@ -4058,8 +4270,8 @@
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 4,
-    "density": 0.31
+    "uses": 5,
+    "density": 0.38
    },
    "secondary": [],
    "flags": []
@@ -4069,7 +4281,7 @@
    "url": "/blog/lithium-vs-lead-acid-golf-cart-batteries/",
    "name": "Lithium Golf Cart Batteries vs Lead-Acid: Costs, Lifespan and Fit",
    "level": "blog",
-   "words": 1788,
+   "words": 1783,
    "title": "Lithium Golf Cart Batteries vs Lead-Acid | Buggies For Sale",
    "h1": " Lithium Golf Cart Batteries vs Lead-Acid: Costs, Lifespan and Fit ",
    "meta": "Lithium golf cart batteries cost more up front but weigh less, need no watering and typically last longer. Here is how to decide and what to check before.",
@@ -4093,7 +4305,7 @@
    "url": "/blog/what-is-a-utv-side-by-side-vs-atv-vs-dune-buggy/",
    "name": "What Is a UTV? Side by Side vs ATV vs Dune Buggy Explained",
    "level": "blog",
-   "words": 1778,
+   "words": 1777,
    "title": "What Is a UTV? Side by Side vs ATV vs Dune Buggy",
    "h1": " What Is a UTV? Side by Side vs ATV vs Dune Buggy Explained ",
    "meta": "What is a UTV? UTV, side by side, ATV, quad, dune buggy: the names overlap. This guide explains the differences so you can pick the right off-road vehicle.",
@@ -4117,7 +4329,7 @@
    "url": "/blog/remote-control-golf-buggy-buyers-guide/",
    "name": "Best Remote Golf Buggy: Buyer’s Guide to MGI, QOD and Concourse",
    "level": "blog",
-   "words": 1803,
+   "words": 1795,
    "title": "Best Remote Golf Buggy: Buyer’s Guide | Buggies For Sale",
    "h1": " Best Remote Golf Buggy: Buyer’s Guide to MGI, QOD and Concourse ",
    "meta": "Looking for the best remote golf buggy? Remote models follow your commands so you can walk hands-free. Here is how they work and what to compare.",
@@ -4139,23 +4351,23 @@
   {
    "kind": "blog",
    "url": "/blog/go-kart-electric-go-karts/",
-   "name": "Electric Go Karts in Australia: Options, Costs and What to Check",
+   "name": "Electric Go Karting in Australia: Options, Costs and What to Check",
    "level": "blog",
-   "words": 1878,
-   "title": "Electric Go Karts Australia: Buyer Guide | Buggies For Sale",
-   "h1": " Electric Go Karts in Australia: Options, Costs and What to Check ",
-   "meta": "How electric go karts compare with petrol karts, what to look for in a battery, motor and frame, and where an electric go kart suits backyards, farms.",
+   "words": 1872,
+   "title": "Electric Go Karting Australia: Buyer Guide",
+   "h1": " Electric Go Karting in Australia: Options, Costs and What to Check ",
+   "meta": "How electric go karting compares with petrol karts, what to look for in a battery, motor and frame, and where an electric go kart suits backyards, farms.",
    "primary": {
-    "keyword": "electric go karts",
-    "volume": 720,
-    "kd": 23,
+    "keyword": "electric go karting",
+    "volume": 320,
+    "kd": 26,
     "intent": "Commercial",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 5,
-    "density": 0.36
+    "uses": 2,
+    "density": 0.14
    },
    "secondary": [],
    "flags": []
@@ -4165,7 +4377,7 @@
    "url": "/blog/electric-buggy/",
    "name": "Electric Buggy Guide: What They Are and Which Type Suits You",
    "level": "blog",
-   "words": 1858,
+   "words": 1853,
    "title": "Electric Buggy Guide for Australia | Buggies For Sale",
    "h1": " Electric Buggy Guide: What They Are and Which Type Suits You ",
    "meta": "An electric buggy can mean a golf buggy, an off-road utility buggy or a kids ride-on. Here is how each type works, what it costs to run and how to choose.",
@@ -4187,23 +4399,23 @@
   {
    "kind": "blog",
    "url": "/blog/offroad-buggy/",
-   "name": "Offroad Buggy Buyer Guide for Australia (2026)",
+   "name": "Utility Vehicles and Offroad Buggies: Buyer Guide for Australia (2026)",
    "level": "blog",
-   "words": 1880,
-   "title": "Offroad Buggy Buyer Guide Australia | Buggies For Sale",
-   "h1": " Offroad Buggy Buyer Guide for Australia (2026) ",
-   "meta": "An offroad buggy guide: dune buggies, side by sides, go karts and utility buggies compared by engine size, seating, safety gear and what to check first.",
+   "words": 1886,
+   "title": "Utility Vehicles and Offroad Buggies: Buyer Guide",
+   "h1": " Utility Vehicles and Offroad Buggies: Buyer Guide for Australia (2026) ",
+   "meta": "A guide to utility vehicles and offroad buggies: dune buggies, side by sides, go karts and utility buggies compared by engine size, seating, safety gear.",
    "primary": {
-    "keyword": "offroad buggy",
-    "volume": 390,
-    "kd": 6,
-    "intent": "Commercial",
+    "keyword": "utility vehicles",
+    "volume": null,
+    "kd": null,
+    "intent": "",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.06
+    "uses": 2,
+    "density": 0.12
    },
    "secondary": [],
    "flags": []
@@ -4213,7 +4425,7 @@
    "url": "/blog/golf-e-scooter/",
    "name": "Golf E-Scooters and Electric Golf Boards: Prices, Rules and Tips",
    "level": "blog",
-   "words": 1840,
+   "words": 1838,
    "title": "Golf E-Scooter Australia: Prices and Tips | Buggies For Sale",
    "h1": " Golf E-Scooters and Electric Golf Boards: Prices, Rules and Tips ",
    "meta": "What a golf e-scooter is, how it differs from a golf buggy, what it costs and the course rules to check before you ride one onto the fairway.",
@@ -4237,7 +4449,7 @@
    "url": "/blog/beach-buggy-for-sale-au/",
    "name": "Beach Buggy for Sale AU: Types, Prices and Rules",
    "level": "blog",
-   "words": 1861,
+   "words": 1855,
    "title": "Beach Buggy for Sale AU: Buyer Guide | Buggies For Sale",
    "h1": " Beach Buggy for Sale AU: Types, Prices and Rules ",
    "meta": "Beach buggy for sale AU: where to buy a beach buggy or dune buggy, what the types cost, and the rules for sand driving, registration and safety gear.",
@@ -4261,7 +4473,7 @@
    "url": "/blog/trailering-a-golf-cart/",
    "name": "Trailering a Golf Cart: Ramps, Tie-Downs and Towing Tips",
    "level": "blog",
-   "words": 1831,
+   "words": 1825,
    "title": "Trailering a Golf Cart: Ramps and Towing Tips",
    "h1": " Trailering a Golf Cart: Ramps, Tie-Downs and Towing Tips ",
    "meta": "Trailering a golf cart safely: how to load, strap and tow, with trailer size, ramp length, tie-down points, weight checks and the mistakes that cause damage.",
@@ -4285,7 +4497,7 @@
    "url": "/blog/atv-buggy/",
    "name": "ATV Buggy vs Quad vs Side-by-Side: Which One Do You Need?",
    "level": "blog",
-   "words": 1831,
+   "words": 1819,
    "title": "ATV Buggy Compared: Quads and Side-by-Sides",
    "h1": " ATV Buggy vs Quad vs Side-by-Side: Which One Do You Need? ",
    "meta": "An ATV buggy can mean a quad, a youth ATV or a side-by-side. Compare each type, the safety points to check and which suits a farm, a family or a trail.",
@@ -4307,23 +4519,23 @@
   {
    "kind": "blog",
    "url": "/blog/trailmaster-dune-buggies/",
-   "name": "Trailmaster Dune Buggies: Cheetah and Challenger Models Compared",
+   "name": "Trailmaster Cheetah Offroad Carts and Challenger Buggies Compared",
    "level": "blog",
-   "words": 1797,
-   "title": "Trailmaster Dune Buggies Compared | Buggies For Sale",
-   "h1": " Trailmaster Dune Buggies: Cheetah and Challenger Models Compared ",
-   "meta": "A plain comparison of Trailmaster dune buggies sold in Australia: engine sizes, seating, who each model suits and what to check before you buy.",
+   "words": 1802,
+   "title": "Trailmaster Cheetah Offroad Carts Compared",
+   "h1": " Trailmaster Cheetah Offroad Carts and Challenger Buggies Compared ",
+   "meta": "A plain comparison of Trailmaster Cheetah offroad carts and the Challenger buggy sold in Australia: engine sizes, seating, who each model suits and what.",
    "primary": {
-    "keyword": "trailmaster dune buggies",
-    "volume": 210,
-    "kd": 4,
-    "intent": "Commercial",
+    "keyword": "trailmaster cheetah offroad carts",
+    "volume": null,
+    "kd": null,
+    "intent": "",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 1,
-    "density": 0.07
+    "uses": 2,
+    "density": 0.14
    },
    "secondary": [],
    "flags": []
@@ -4333,7 +4545,7 @@
    "url": "/blog/kids-ride-on-buggy/",
    "name": "Kids Ride-On Buggy: Choosing a Safe, Fun First Buggy",
    "level": "blog",
-   "words": 1815,
+   "words": 1808,
    "title": "Kids Ride-On Buggy Guide Australia | Buggies For Sale",
    "h1": " Kids Ride-On Buggy: Choosing a Safe, Fun First Buggy ",
    "meta": "How to choose a kids ride-on buggy: age, voltage, speed limits, safety features and the difference between electric toys and petrol youth buggies.",
@@ -4357,7 +4569,7 @@
    "url": "/blog/used-golf-carts-on-sale/",
    "name": "Used Golf Carts on Sale in Australia: What to Check Before You Buy",
    "level": "blog",
-   "words": 1848,
+   "words": 1837,
    "title": "Used Golf Carts on Sale Australia: Buyer Guide",
    "h1": " Used Golf Carts on Sale in Australia: What to Check Before You Buy ",
    "meta": "Used golf carts on sale: a practical buying checklist covering battery age, motor and controller, frame, tyres, service history, price factors and delivery.",
@@ -4381,7 +4593,7 @@
    "url": "/blog/ninebot-go-kart-segway-gokart-pro-2-guide/",
    "name": "Ninebot Go Kart Guide: Segway GoKart Pro 2 Specs, Speed and Who It Suits",
    "level": "blog",
-   "words": 1918,
+   "words": 1910,
    "title": "Ninebot Go Kart Guide: Segway GoKart Pro 2",
    "h1": " Ninebot Go Kart Guide: Segway GoKart Pro 2 Specs, Speed and Who It Suits ",
    "meta": "What a Ninebot go kart is, how the Segway-Ninebot GoKart Pro 2 performs, which rider sizes it suits and how it compares with petrol and other electric karts.",
@@ -4405,7 +4617,7 @@
    "url": "/blog/golf-cars-vs-golf-carts-vs-golf-buggies/",
    "name": "Golf Cars & Carts vs Golf Buggies: What Is the Difference?",
    "level": "blog",
-   "words": 1968,
+   "words": 1955,
    "title": "Golf Cars & Carts vs Golf Buggies | Buggies For Sale",
    "h1": " Golf Cars & Carts vs Golf Buggies: What Is the Difference? ",
    "meta": "Golf cars & carts: Golf cars & carts explained: golf car, golf cart and golf buggy are used interchangeably but can mean different vehicles. Here is how.",
@@ -4429,7 +4641,7 @@
    "url": "/blog/trailmaster-cheetah-australia/",
    "name": "Trailmaster Cheetah Australia: Models, Engines and What to Check",
    "level": "blog",
-   "words": 1970,
+   "words": 1968,
    "title": "Trailmaster Cheetah Australia: Buyer Guide",
    "h1": " Trailmaster Cheetah Australia: Models, Engines and What to Check ",
    "meta": "Trailmaster Cheetah Australia guide: the 175cc and 300cc dune buggy versions in plain English, who they suit and what to check before you buy.",
@@ -4453,7 +4665,7 @@
    "url": "/blog/single-seat-golf-cart/",
    "name": "Single Seat Golf Cart: Ride-On Options, Costs and What to Check",
    "level": "blog",
-   "words": 1991,
+   "words": 1988,
    "title": "Single Seat Golf Cart: Australian Buyer Guide",
    "h1": " Single Seat Golf Cart: Ride-On Options, Costs and What to Check ",
    "meta": "What a single seat golf cart is, how ride-on golf buggies differ from trolleys and full carts, which models we list and what to check before you buy.",
@@ -4477,7 +4689,7 @@
    "url": "/blog/150cc-buggy/",
    "name": "150cc Buggy Guide: What a 150cc Off-Road Buggy Can and Cannot Do",
    "level": "blog",
-   "words": 1877,
+   "words": 1876,
    "title": "150cc Buggy Guide: Australian Buyer Tips | Buggies For Sale",
    "h1": " 150cc Buggy Guide: What a 150cc Off-Road Buggy Can and Cannot Do ",
    "meta": "Is a 150cc buggy enough power? How 150cc and 175cc buggies compare with larger engines, who they suit and what to check before you buy in Australia.",
@@ -4501,7 +4713,7 @@
    "url": "/blog/polaris-rzr-170/",
    "name": "Polaris RZR 170: Youth Side-by-Side Guide for Australian Parents",
    "level": "blog",
-   "words": 1870,
+   "words": 1864,
    "title": "Polaris RZR 170 Guide: Youth Side-by-Side | Buggies For Sale",
    "h1": " Polaris RZR 170: Youth Side-by-Side Guide for Australian Parents ",
    "meta": "What the Polaris RZR 170 youth side-by-side is, how it compares with other youth buggies, safety advice for parents and accessories for the RZR range.",
@@ -4525,7 +4737,7 @@
    "url": "/blog/push-trolley/",
    "name": "Push Trolley Guide: How to Choose a Golf Push Trolley in Australia",
    "level": "blog",
-   "words": 1938,
+   "words": 1934,
    "title": "Push Trolley Guide for Golfers | Buggies For Sale",
    "h1": " Push Trolley Guide: How to Choose a Golf Push Trolley in Australia ",
    "meta": "How to choose a golf push trolley: wheel layout, fold size, weight, bag fit and seat options, with models and price ranges we list in Australia.",
@@ -4549,7 +4761,7 @@
    "url": "/blog/caddies-for-golf/",
    "name": "Caddies for Golf: Electric, Remote and Push Caddy Options Compared",
    "level": "blog",
-   "words": 1945,
+   "words": 1943,
    "title": "Caddies for Golf: Electric and Push Options",
    "h1": " Caddies for Golf: Electric, Remote and Push Caddy Options Compared ",
    "meta": "Caddies for golf today: how electric and remote caddies differ from push trolleys, and which features and models matter for Australian golfers.",
@@ -4573,7 +4785,7 @@
    "url": "/blog/2nd-hand-golf-carts/",
    "name": "2nd Hand Golf Carts: What to Check Before You Buy a Used Cart",
    "level": "blog",
-   "words": 1895,
+   "words": 1892,
    "title": "2nd Hand Golf Carts: Used Cart Buying Guide",
    "h1": " 2nd Hand Golf Carts: What to Check Before You Buy a Used Cart ",
    "meta": "A practical checklist for buying 2nd hand golf carts in Australia: batteries, age, service history, seating, price ranges and the used carts we list.",
@@ -4597,7 +4809,7 @@
    "url": "/blog/electric-carts/",
    "name": "Electric Carts: A Guide to Electric Golf Carts in Australia",
    "level": "blog",
-   "words": 1913,
+   "words": 1905,
    "title": "Electric Carts: Electric Golf Cart Guide | Buggies For Sale",
    "h1": " Electric Carts: A Guide to Electric Golf Carts in Australia ",
    "meta": "Electric carts explained: how electric golf carts work, how many seats you need, what a lithium battery changes and what to check before you buy in Australia.",
@@ -4621,21 +4833,21 @@
    "url": "/blog/what-is-the-best-electric-golf-buggy-australia/",
    "name": "What Is the Best Electric Golf Buggy Australia Has? A Buyer\\",
    "level": "blog",
-   "words": 1974,
-   "title": "What Is the Best Electric Golf Buggy Australia?",
+   "words": 1970,
+   "title": "Best Electric Golf Buggy in Australia: Buyer Guide",
    "h1": " What Is the Best Electric Golf Buggy Australia Has? A Buyer's Guide ",
    "meta": "What is the best electric golf buggy Australia has? Compare standard, remote and ride-on models by weight, range and price before you buy.",
    "primary": {
-    "keyword": "what is the best electric golf buggy australia",
-    "volume": null,
-    "kd": null,
-    "intent": "",
+    "keyword": "best electric golf buggy",
+    "volume": 110,
+    "kd": 27,
+    "intent": "Commercial",
     "inTitle": true,
     "inH1": true,
     "inMeta": true,
     "inIntro": true,
-    "uses": 2,
-    "density": 0.13
+    "uses": 5,
+    "density": 0.32
    },
    "secondary": [],
    "flags": []
@@ -4645,7 +4857,7 @@
    "url": "/blog/how-much-is-a-go-kart/",
    "name": "How Much Is a Go Kart in Australia? Price Guide for Petrol and Electric Karts",
    "level": "blog",
-   "words": 1978,
+   "words": 1984,
    "title": "How Much Is a Go Kart? Australian Price Guide",
    "h1": " How Much Is a Go Kart in Australia? Price Guide for Petrol and Electric Karts ",
    "meta": "How much is a go kart in Australia? See price ranges for petrol, electric and kids karts, what drives the cost, and what extras to budget for.",
@@ -4669,7 +4881,7 @@
    "url": "/blog/electric-go-kart-for-adults-australia/",
    "name": "Electric Go Kart for Adults Australia: What to Check Before You Buy",
    "level": "blog",
-   "words": 2004,
+   "words": 1980,
    "title": "Electric Go Kart for Adults Australia: Buyer Guide",
    "h1": " Electric Go Kart for Adults Australia: What to Check Before You Buy ",
    "meta": "Choosing an electric go kart for adults Australia wide? Learn how to read motor, battery and range figures, and compare the karts we list. Shop now.",
@@ -4693,7 +4905,7 @@
    "url": "/blog/off-road-dune-buggy/",
    "name": "Off Road Dune Buggy Guide: How to Choose One for Australian Conditions",
    "level": "blog",
-   "words": 2002,
+   "words": 1992,
    "title": "Off Road Dune Buggy Guide for Australia | Buggies For Sale",
    "h1": " Off Road Dune Buggy Guide: How to Choose One for Australian Conditions ",
    "meta": "Thinking of buying an off road dune buggy in Australia? Compare engine sizes, terrain, safety gear and running costs, then browse our range today.",
@@ -4717,7 +4929,7 @@
    "url": "/blog/childs-off-road-buggy/",
    "name": "Childs Off Road Buggy Guide: How to Choose a Safe, Right-Sized Buggy",
    "level": "blog",
-   "words": 1952,
+   "words": 1948,
    "title": "Childs Off Road Buggy: Safe Buying Guide | Buggies For Sale",
    "h1": " Childs Off Road Buggy Guide: How to Choose a Safe, Right-Sized Buggy ",
    "meta": "Choosing a childs off road buggy? Learn how to match age, size, engine or battery and safety gear, and see the youth buggies we list in Australia.",
@@ -4741,7 +4953,7 @@
    "url": "/blog/atv-vs-utv/",
    "name": "ATV vs UTV: Which Is Right for Your Property and Budget?",
    "level": "blog",
-   "words": 1882,
+   "words": 1881,
    "title": "ATV vs UTV: Which Should You Buy in Australia?",
    "h1": " ATV vs UTV: Which Is Right for Your Property and Budget? ",
    "meta": "ATV vs UTV: compare seating, cargo, safety, cost and terrain to decide which suits your farm or weekend use, with models and prices we list in Australia.",
@@ -4765,7 +4977,7 @@
    "url": "/blog/lithium-batteries-for-golf-carts/",
    "name": "Lithium Batteries for Golf Carts: Sizes, Fitment and What They Cost",
    "level": "blog",
-   "words": 1940,
+   "words": 1937,
    "title": "Lithium Batteries for Golf Carts in Australia",
    "h1": " Lithium Batteries for Golf Carts: Sizes, Fitment and What They Cost ",
    "meta": "Lithium batteries for golf carts explained: 48V 105Ah vs 150Ah, fitment by cart model, chargers and prices in Australia. Check your cart and shop.",
@@ -4789,7 +5001,7 @@
    "url": "/blog/golf-buggy-size/",
    "name": "Golf Buggy Size Guide: Folded Size, Weight and Fit for Your Car and Bag",
    "level": "blog",
-   "words": 2015,
+   "words": 2011,
    "title": "Golf Buggy Size Guide: Weight, Fold and Fit",
    "h1": " Golf Buggy Size Guide: Folded Size, Weight and Fit for Your Car and Bag ",
    "meta": "Golf buggy size explained: folded size, weight, wheel size and bag fit for push, electric, remote and ride-on buggies. Measure first, then shop with us.",
@@ -4813,7 +5025,7 @@
    "url": "/blog/12v-golf-buggy-battery/",
    "name": "12V Golf Buggy Battery: How to Choose, Charge and Replace One",
    "level": "blog",
-   "words": 1925,
+   "words": 1922,
    "title": "12V Golf Buggy Battery: Choose, Charge, Replace",
    "h1": " 12V Golf Buggy Battery: How to Choose, Charge and Replace One ",
    "meta": "Need a 12V golf buggy battery? Learn how to check voltage, capacity and fit, charge safely and spot a failing battery, then shop 12V lithium options.",
@@ -4837,7 +5049,7 @@
    "url": "/blog/utv-accessories/",
    "name": "UTV Accessories: Windscreens, Brushguards, Bumpers and Tyres Explained",
    "level": "blog",
-   "words": 1839,
+   "words": 1834,
    "title": "UTV Accessories Guide: What to Fit and Why",
    "h1": " UTV Accessories: Windscreens, Brushguards, Bumpers and Tyres Explained ",
    "meta": "UTV accessories explained: windscreens, brushguards, bumpers, tyres and ramps, with fitment tips and prices we list in Australia. Shop UTV accessories.",
@@ -4861,7 +5073,7 @@
    "url": "/blog/electric-drifting-go-kart/",
    "name": "Electric Drifting Go Kart: What to Know Before You Buy in Australia",
    "level": "blog",
-   "words": 2069,
+   "words": 2061,
    "title": "Electric Drifting Go Kart: Buyer's Guide Australia",
    "h1": " Electric Drifting Go Kart: What to Know Before You Buy in Australia ",
    "meta": "Thinking about an electric drifting go kart? See how drift karts work, what to check on the spec sheet and which models we stock. Shop with confidence.",
@@ -4885,7 +5097,7 @@
    "url": "/blog/inexpensive-go-karts/",
    "name": "Inexpensive Go Karts in Australia: How to Buy Smart on a Budget",
    "level": "blog",
-   "words": 1915,
+   "words": 1907,
    "title": "Inexpensive Go Karts in Australia: Budget Buyer's Guide",
    "h1": " Inexpensive Go Karts in Australia: How to Buy Smart on a Budget ",
    "meta": "Looking for inexpensive go karts in Australia? See what a lower price really buys, which models we stock from $1,420 and how to avoid false economy.",
@@ -4909,7 +5121,7 @@
    "url": "/blog/dirt-buggy/",
    "name": "Dirt Buggy Guide: How to Choose the Right One in Australia",
    "level": "blog",
-   "words": 1893,
+   "words": 1892,
    "title": "Dirt Buggy Guide: How to Choose One in Australia",
    "h1": " Dirt Buggy Guide: How to Choose the Right One in Australia ",
    "meta": "Choosing a dirt buggy in Australia? Compare side-by-side and dune styles, learn what to check on tyres and engines, and see models from $3,429.",
@@ -4933,7 +5145,7 @@
    "url": "/blog/ride-on-buggy/",
    "name": "Ride On Buggy Guide: Kids, Golf and Off-Road Options in Australia",
    "level": "blog",
-   "words": 1895,
+   "words": 1889,
    "title": "Ride On Buggy: Kids, Golf and Off-Road Guide",
    "h1": " Ride On Buggy Guide: Kids, Golf and Off-Road Options in Australia ",
    "meta": "Which ride on buggy suits your family or your game? Compare kids ride-ons from $244, ride-on golf buggies and youth off-road models. Shop with confidence.",
@@ -4957,7 +5169,7 @@
    "url": "/blog/beach-buggies-for-sale-in-australia/",
    "name": "Beach Buggies for Sale in Australia: What to Know Before You Buy",
    "level": "blog",
-   "words": 1926,
+   "words": 1920,
    "title": "Beach Buggies for Sale in Australia: Buyer's Guide",
    "h1": " Beach Buggies for Sale in Australia: What to Know Before You Buy ",
    "meta": "Searching for beach buggies for sale in Australia? Compare dune buggies from $4,557, learn where you can drive them and check what to ask. Browse now.",
@@ -4981,7 +5193,7 @@
    "url": "/blog/electric-buggy-for-adults/",
    "name": "Electric Buggy for Adults: Types, Prices and How to Choose",
    "level": "blog",
-   "words": 1932,
+   "words": 1929,
    "title": "Electric Buggy for Adults: Types, Prices, Guide",
    "h1": " Electric Buggy for Adults: Types, Prices and How to Choose ",
    "meta": "Wondering which electric buggy for adults fits you? Compare electric go karts, golf buggies and electric UTVs with real prices. See the options today.",
@@ -5005,7 +5217,7 @@
    "url": "/blog/4x4-buggy/",
    "name": "4x4 Buggy Guide: How 4WD Buggies Work and What to Buy in Australia",
    "level": "blog",
-   "words": 1912,
+   "words": 1908,
    "title": "4x4 Buggy Guide: What to Know Before You Buy",
    "h1": " 4x4 Buggy Guide: How 4WD Buggies Work and What to Buy in Australia ",
    "meta": "A 4x4 buggy gives extra grip on mud, hills and soft ground. Learn how 4WD works, what it costs and which models we stock from $11,231. Compare now.",
@@ -5029,7 +5241,7 @@
    "url": "/blog/lithium-battery-for-golf-buggy/",
    "name": "Lithium Battery for Golf Buggy: Sizes, Prices and Replacement Guide",
    "level": "blog",
-   "words": 1825,
+   "words": 1820,
    "title": "Lithium Battery for Golf Buggy: Replacement Guide",
    "h1": " Lithium Battery for Golf Buggy: Sizes, Prices and Replacement Guide ",
    "meta": "Need a lithium battery for golf buggy use? Learn how to match voltage and capacity, compare MGI packs from $489 and avoid common mistakes. Shop today.",
@@ -5053,7 +5265,7 @@
    "url": "/blog/remote-control-golf-trolley/",
    "name": "Remote Control Golf Trolley: How It Works and Which to Buy",
    "level": "blog",
-   "words": 1861,
+   "words": 1857,
    "title": "Remote Control Golf Trolley: Buyer's Guide Australia",
    "h1": " Remote Control Golf Trolley: How It Works and Which to Buy ",
    "meta": "A remote control golf trolley drives itself so you can play hands-free. Compare models from $1,469, see the key features and what to check. Shop now.",
@@ -5077,7 +5289,7 @@
    "url": "/blog/best-golf-push-buggy-australia/",
    "name": "Best Golf Push Buggy Australia: How to Choose the Right One",
    "level": "blog",
-   "words": 1889,
+   "words": 1885,
    "title": "Best Golf Push Buggy Australia: How to Choose",
    "h1": " Best Golf Push Buggy Australia: How to Choose the Right One ",
    "meta": "Best golf push buggy Australia: compare 2, 3 and 4 wheel push buggies from $234, fold sizes and features, then pick the right one for your game.",
@@ -5101,7 +5313,7 @@
    "url": "/blog/dune-buggies-australia/",
    "name": "Dune Buggies Australia: A Buyer\\",
    "level": "blog",
-   "words": 1967,
+   "words": 1986,
    "title": "Dune Buggies Australia: Models and Prices Guide",
    "h1": " Dune Buggies Australia: A Buyer's Guide to Models, Prices and Use ",
    "meta": "Dune buggies Australia buyers can choose from: engine sizes, prices from $3,429, what to check and how freight works. Compare models and enquire today.",
@@ -5125,7 +5337,7 @@
    "url": "/blog/go-kart-purchase/",
    "name": "Go Kart Purchase Guide: What to Know Before You Buy in Australia",
    "level": "blog",
-   "words": 1993,
+   "words": 1989,
    "title": "Go Kart Purchase Guide: Prices and Models in Australia",
    "h1": " Go Kart Purchase Guide: What to Know Before You Buy in Australia ",
    "meta": "Planning a go kart purchase? See prices from $1,420, engine and electric options, safety gear and freight notes, then compare models and enquire today.",
@@ -5149,7 +5361,7 @@
    "url": "/blog/e-go-kart/",
    "name": "E Go Kart Guide: How to Choose an Electric Go Kart in Australia",
    "level": "blog",
-   "words": 2000,
+   "words": 1993,
    "title": "E Go Kart Guide: Electric Go Karts in Australia",
    "h1": " E Go Kart Guide: How to Choose an Electric Go Kart in Australia ",
    "meta": "Choosing an e go kart? Learn how motor, battery and range specs compare, what electric karts cost from $1,861 and how to buy one. Enquire today.",
@@ -5173,7 +5385,7 @@
    "url": "/blog/cheap-buggy/",
    "name": "Cheap Buggy Guide: Low-Price Buggies That Are Worth Buying in Australia",
    "level": "blog",
-   "words": 1892,
+   "words": 1890,
    "title": "Cheap Buggy Guide: Low-Price Buggies in Australia",
    "h1": " Cheap Buggy Guide: Low-Price Buggies That Are Worth Buying in Australia ",
    "meta": "Looking for a cheap buggy? Compare golf, kids and off-road buggies from $165.60, learn what to trade off and what never to skip. Browse and enquire.",
@@ -5197,7 +5409,7 @@
    "url": "/blog/4x4-farm-buggy/",
    "name": "4x4 Farm Buggy Guide: Choosing a Farm Side-by-Side in Australia",
    "level": "blog",
-   "words": 1954,
+   "words": 1952,
    "title": "4x4 Farm Buggy Guide: Farm Side-by-Sides in Australia",
    "h1": " 4x4 Farm Buggy Guide: Choosing a Farm Side-by-Side in Australia ",
    "meta": "Choosing a 4x4 farm buggy? Compare farm side-by-sides from $4,213 by engine, weight and use, and learn what to check. See the range and enquire today.",
@@ -5221,7 +5433,7 @@
    "url": "/blog/12-volt-golf-cart-batteries/",
    "name": "12 Volt Golf Cart Batteries: Lead-Acid, Lithium and What Fits",
    "level": "blog",
-   "words": 1975,
+   "words": 1970,
    "title": "12 Volt Golf Cart Batteries: Types, Fit and Prices",
    "h1": " 12 Volt Golf Cart Batteries: Lead-Acid, Lithium and What Fits ",
    "meta": "Confused by 12 volt golf cart batteries? Learn how 12V, 24V and 48V packs differ, lead-acid versus lithium, and which lithium options we list. Enquire now.",
@@ -5245,7 +5457,7 @@
    "url": "/blog/push-buggy/",
    "name": "Push Buggy Guide: Golf Push Buggies, Prices and What to Check",
    "level": "blog",
-   "words": 1968,
+   "words": 1961,
    "title": "Push Buggy Guide: Golf Push Buggies in Australia",
    "h1": " Push Buggy Guide: Golf Push Buggies, Prices and What to Check ",
    "meta": "Shopping for a push buggy? Our golf push buggy range runs from $165.60 with weights, folds and seat options explained. Compare models and enquire today.",
@@ -5269,7 +5481,7 @@
    "url": "/blog/childrens-side-by-side/",
    "name": "Children\\",
    "level": "blog",
-   "words": 1944,
+   "words": 1940,
    "title": "Children's Side by Side: Youth Buggies Compared",
    "h1": " Children's Side by Side: Youth Buggies and Ride-Ons Compared ",
    "meta": "Children's side by side: Choosing a children's side by side? Compare youth buggies and kids ride-ons from $685 by age, engine, speed and safety, then.",
@@ -5293,7 +5505,7 @@
    "url": "/blog/used-electric-golf-buggy-for-sale/",
    "name": "Used Electric Golf Buggy for Sale: What to Check Before You Buy",
    "level": "blog",
-   "words": 1993,
+   "words": 1991,
    "title": "Used Electric Golf Buggy for Sale: Buyer Checklist",
    "h1": " Used Electric Golf Buggy for Sale: What to Check Before You Buy ",
    "meta": "Looking at a used electric golf buggy for sale? Use our checklist for battery, motor and fold checks, compare against new prices from $636 and enquire.",
@@ -5317,7 +5529,7 @@
    "url": "/blog/atv-buggies-for-sale-australia/",
    "name": "ATV Buggies for Sale Australia: Quads, Side-by-Sides and What to Check",
    "level": "blog",
-   "words": 1959,
+   "words": 1957,
    "title": "ATV Buggies for Sale Australia: Quads and UTVs",
    "h1": " ATV Buggies for Sale Australia: Quads, Side-by-Sides and What to Check ",
    "meta": "Browsing ATV buggies for sale Australia wide? Compare quads and side-by-sides from $704.60, learn the differences and enquire for advice today.",
@@ -5337,11 +5549,251 @@
    "flags": []
   },
   {
+   "kind": "blog",
+   "url": "/blog/drifter-electric-go-kart/",
+   "name": "Drifter Electric Go Kart: Complete Australian Guide (2026)",
+   "level": "blog",
+   "words": 2245,
+   "title": "Drifter Electric Go Kart: Australian Guide (2026)",
+   "h1": " Drifter Electric Go Kart: Complete Australian Guide (2026) ",
+   "meta": "Drifter electric go kart guide for Australia: how drift karts work, what to check, models from $1,469 and freight. Compare options and enquire today.",
+   "primary": {
+    "keyword": "drifter electric go kart",
+    "volume": 210,
+    "kd": 14,
+    "intent": "Informational",
+    "inTitle": true,
+    "inH1": true,
+    "inMeta": true,
+    "inIntro": true,
+    "uses": 4,
+    "density": 0.2
+   },
+   "secondary": [],
+   "flags": []
+  },
+  {
+   "kind": "blog",
+   "url": "/blog/farm-utv/",
+   "name": "Farm UTV Guide: Choosing a Side by Side for the Property",
+   "level": "blog",
+   "words": 1948,
+   "title": "Farm UTV Guide: Choosing a Side by Side | Buggies For Sale",
+   "h1": " Farm UTV Guide: Choosing a Side by Side for the Property ",
+   "meta": "Farm UTV guide for Australian properties: engine sizes, seats, safety and models from $4,213. Compare side by sides and enquire about freight today.",
+   "primary": {
+    "keyword": "farm utv",
+    "volume": 110,
+    "kd": 7,
+    "intent": "Informational",
+    "inTitle": true,
+    "inH1": true,
+    "inMeta": true,
+    "inIntro": true,
+    "uses": 7,
+    "density": 0.41
+   },
+   "secondary": [],
+   "flags": []
+  },
+  {
+   "kind": "blog",
+   "url": "/blog/pull-buggy/",
+   "name": "Pull Buggy Guide: Golf Pull Trolleys Explained for Australian Golfers",
+   "level": "blog",
+   "words": 1971,
+   "title": "Pull Buggy Guide: Golf Pull Trolleys Explained",
+   "h1": " Pull Buggy Guide: Golf Pull Trolleys Explained for Australian Golfers ",
+   "meta": "Pull buggy guide for Australian golfers: how pull trolleys differ from push buggies, folding, wheels and models from $165. Compare and shop today.",
+   "primary": {
+    "keyword": "pull buggy",
+    "volume": 110,
+    "kd": 11,
+    "intent": "Informational",
+    "inTitle": true,
+    "inH1": true,
+    "inMeta": true,
+    "inIntro": true,
+    "uses": 6,
+    "density": 0.35
+   },
+   "secondary": [],
+   "flags": []
+  },
+  {
+   "kind": "blog",
+   "url": "/blog/buggy-cart/",
+   "name": "Buggy Cart Explained: Golf Cart or Buggy? What to Buy in Australia",
+   "level": "blog",
+   "words": 1997,
+   "title": "Buggy Cart Explained: Golf Cart or Buggy? | Buggies For Sale",
+   "h1": " Buggy Cart Explained: Golf Cart or Buggy? What to Buy in Australia ",
+   "meta": "Buggy cart explained for Australian buyers: golf cart, golf buggy or utility cart, how they differ, used options and prices. Compare models and enquire.",
+   "primary": {
+    "keyword": "buggy cart",
+    "volume": 110,
+    "kd": 10,
+    "intent": "Informational",
+    "inTitle": true,
+    "inH1": true,
+    "inMeta": true,
+    "inIntro": true,
+    "uses": 5,
+    "density": 0.28
+   },
+   "secondary": [],
+   "flags": []
+  },
+  {
+   "kind": "blog",
+   "url": "/blog/shuttle-buggy/",
+   "name": "Shuttle Buggy Guide: Choosing a Cart to Move People on Site",
+   "level": "blog",
+   "words": 1927,
+   "title": "Shuttle Buggy Guide: Choosing a People Mover",
+   "h1": " Shuttle Buggy Guide: Choosing a Cart to Move People on Site ",
+   "meta": "Shuttle buggy guide for Australian resorts, estates and farms: 4, 6 and 8 seat carts, electric or petrol, models from $12,730. Compare and enquire today.",
+   "primary": {
+    "keyword": "shuttle buggy",
+    "volume": 110,
+    "kd": 10,
+    "intent": "Informational",
+    "inTitle": true,
+    "inH1": true,
+    "inMeta": true,
+    "inIntro": true,
+    "uses": 11,
+    "density": 0.65
+   },
+   "secondary": [],
+   "flags": []
+  },
+  {
+   "kind": "blog",
+   "url": "/blog/golf-buggy-insurance-australia/",
+   "name": "Golf Buggy Insurance Australia: What to Ask Before You Buy",
+   "level": "blog",
+   "words": 1968,
+   "title": "Golf Buggy Insurance Australia: What to Ask",
+   "h1": " Golf Buggy Insurance Australia: What to Ask Before You Buy ",
+   "meta": "Golf buggy insurance Australia guide: what cover to ask your insurer about for carts, trolleys and buggies, what to record and how to prepare. Read first.",
+   "primary": {
+    "keyword": "golf buggy insurance australia",
+    "volume": 90,
+    "kd": 8,
+    "intent": "Informational",
+    "inTitle": true,
+    "inH1": true,
+    "inMeta": true,
+    "inIntro": true,
+    "uses": 1,
+    "density": 0.06
+   },
+   "secondary": [],
+   "flags": []
+  },
+  {
+   "kind": "blog",
+   "url": "/blog/distilled-water-golf-cart-battery/",
+   "name": "Distilled Water Golf Cart Battery Guide: When, How and How Much",
+   "level": "blog",
+   "words": 1976,
+   "title": "Distilled Water Golf Cart Battery: How to Top Up",
+   "h1": " Distilled Water Golf Cart Battery Guide: When, How and How Much ",
+   "meta": "Distilled water golf cart battery guide: why tap water is wrong, when to top up, safety steps and why lithium needs none. Read it and shop lithium batteries.",
+   "primary": {
+    "keyword": "distilled water golf cart battery",
+    "volume": 70,
+    "kd": 10,
+    "intent": "Informational",
+    "inTitle": true,
+    "inH1": true,
+    "inMeta": true,
+    "inIntro": true,
+    "uses": 1,
+    "density": 0.06
+   },
+   "secondary": [],
+   "flags": []
+  },
+  {
+   "kind": "blog",
+   "url": "/blog/dune-buggy-sand/",
+   "name": "Dune Buggy Sand Guide: Driving, Tyres and Care for Australian Riders",
+   "level": "blog",
+   "words": 1958,
+   "title": "Dune Buggy Sand Guide: Driving, Tyres and Care",
+   "h1": " Dune Buggy Sand Guide: Driving, Tyres and Care for Australian Riders ",
+   "meta": "Dune buggy sand guide for Australia: tyre pressure, driving technique, where you may drive and cleaning, plus models from $3,429. Compare dune buggies today.",
+   "primary": {
+    "keyword": "dune buggy sand",
+    "volume": 110,
+    "kd": 15,
+    "intent": "Informational",
+    "inTitle": true,
+    "inH1": true,
+    "inMeta": true,
+    "inIntro": true,
+    "uses": 1,
+    "density": 0.06
+   },
+   "secondary": [],
+   "flags": []
+  },
+  {
+   "kind": "blog",
+   "url": "/blog/rzr-1000/",
+   "name": "RZR 1000 Explained: What Australian Riders Should Know Before Buying",
+   "level": "blog",
+   "words": 1933,
+   "title": "RZR 1000 Explained: What to Know Before Buying",
+   "h1": " RZR 1000 Explained: What Australian Riders Should Know Before Buying ",
+   "meta": "RZR 1000 explained for Australian buyers: what the 1000 class means, Polaris models from $27,435, safety and freight. Compare Polaris side by sides today.",
+   "primary": {
+    "keyword": "rzr 1000",
+    "volume": 90,
+    "kd": 6,
+    "intent": "Informational",
+    "inTitle": true,
+    "inH1": true,
+    "inMeta": true,
+    "inIntro": true,
+    "uses": 3,
+    "density": 0.18
+   },
+   "secondary": [],
+   "flags": []
+  },
+  {
+   "kind": "blog",
+   "url": "/blog/hunting-buggy/",
+   "name": "Hunting Buggy Guide: Choosing an Off-Road Buggy for Hunting Trips",
+   "level": "blog",
+   "words": 1959,
+   "title": "Hunting Buggy Guide: Choosing an Off-Road Buggy",
+   "h1": " Hunting Buggy Guide: Choosing an Off-Road Buggy for Hunting Trips ",
+   "meta": "Hunting buggy guide for Australia: side by sides and quads compared, load, noise, legal use and care, with models from $2,351. Compare options and enquire.",
+   "primary": {
+    "keyword": "hunting buggy",
+    "volume": 90,
+    "kd": 16,
+    "intent": "Informational",
+    "inTitle": true,
+    "inH1": true,
+    "inMeta": true,
+    "inIntro": true,
+    "uses": 5,
+    "density": 0.29
+   },
+   "secondary": [],
+   "flags": []
+  },
+  {
    "kind": "page",
    "url": "/shop/",
    "name": "Shop",
    "level": "menu",
-   "words": 844,
+   "words": 840,
    "title": "Golf Buggies For Sale Australia | Shop Carts & Parts",
    "h1": " Golf Buggies For Sale Australia: Shop Buggies, Carts & Parts ",
    "meta": "Shop golf buggies for sale Australia-wide: push, electric and remote control buggies, golf carts, batteries and off-road buggies. Free delivery over $1,000.",
@@ -5401,7 +5853,7 @@
    "url": "/about/",
    "name": "About Us",
    "level": "menu",
-   "words": 815,
+   "words": 811,
    "title": "About Buggies For Sale | Buggies Australia-Wide",
    "h1": " About Buggies For Sale: Buggies Australia-Wide ",
    "meta": "Buggies For Sale is a Sydney-based supplier of buggies Australia-wide: golf buggies, golf carts, parts and off-road buggies. See who we are and how we work.",
@@ -5461,7 +5913,7 @@
    "url": "/contact/",
    "name": "Contact Us",
    "level": "menu",
-   "words": 453,
+   "words": 449,
    "title": "Contact Us | Golf Carts For Sale Near Me, Australia",
    "h1": " Contact Us: Golf Carts For Sale Near Me, Australia-Wide ",
    "meta": "Looking for golf carts for sale near me? Call, WhatsApp or email our Sydney team for quotes, freight and fitment help. We deliver Australia-wide.",

@@ -1,6 +1,6 @@
 ﻿Queue Rank,Batch,Status,Blog Title,Target Keyword,Intent,Volume,KD,URL,Links To Page,Links To URL,Score
 1,Batch 2,QUEUE,Du Buggy: Options Compared for Australian Buyers,du buggy,C,1600,23,/blog/du-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,59.355
-2,Batch 2,QUEUE,Beachside Buggies: Complete Australian Guide (2026),beachside buggies,I,1300,17,/blog/beachside-buggies/,Off-Road & Recreational Buggies,/off-road-buggies/,52
+2,Batch 2,HOLD,Beachside Buggies: Complete Australian Guide (2026),beachside buggies,I,1300,17,/blog/beachside-buggies/,Off-Road & Recreational Buggies,/off-road-buggies/,52
 3,Batch 2,QUEUE,Drift Go Kart: Options Compared for Australian Buyers,drift go kart,C,480,4,/blog/drift-go-kart/,Go Karts,/off-road-buggies/go-karts/,46
 4,Batch 2,QUEUE,"Club Tempo: Where to Buy, Prices & Tips (Australia 2026)",club tempo,T,880,18,/blog/club-tempo/,Golf Buggies (Hub),/golf-buggies/,44
 5,Reserve,RESERVE (low volume or KD>25),Polaris Dune Buggy Explained: What Aussie Riders Need to Know,polaris dune buggy,I,1300,26,/blog/polaris-dune-buggy/,Polaris Buggies,/brands/polaris/,38.235
@@ -78,8 +78,8 @@
 77,Batch 3,QUEUE,Best kiddies go kart in Australia: 2026 Buyer's Guide,kiddies go kart,C,320,21,/blog/kiddies-go-kart/,Go Karts,/off-road-buggies/go-karts/,12.69
 78,Batch 3,QUEUE,Costco Golf Buggy: What to Check Before You Buy,costco golf buggy,T,260,19,/blog/costco-golf-buggy/,Golf Buggies (Hub),/golf-buggies/,12.519
 79,Batch 3,QUEUE,Golfbuggy: Top Picks Compared & Reviewed,golfbuggy,C,170,8,/blog/golfbuggy/,Golf Buggies (Hub),/golf-buggies/,12.219
-80,Batch 3,QUEUE,Aldi Golf Buggy: Complete Australian Guide (2026),aldi golf buggy,I,390,24,/blog/aldi-golf-buggy/,Golf Buggies (Hub),/golf-buggies/,12.188
-81,Batch 3,QUEUE,Baja Buggy Vw Explained: What Aussie Riders Need to Know,baja buggy vw,I,390,24,/blog/baja-buggy-vw/,Off-Road & Recreational Buggies,/off-road-buggies/,12.188
+80,Batch 3,HOLD,Aldi Golf Buggy: Complete Australian Guide (2026),aldi golf buggy,I,390,24,/blog/aldi-golf-buggy/,Golf Buggies (Hub),/golf-buggies/,12.188
+81,Batch 3,HOLD,Baja Buggy Vw Explained: What Aussie Riders Need to Know,baja buggy vw,I,390,24,/blog/baja-buggy-vw/,Off-Road & Recreational Buggies,/off-road-buggies/,12.188
 82,Batch 3,QUEUE,Trailmaster Cheetah Off Road Buggy: Complete Australian Guide (2026),trailmaster cheetah off road buggy,I,170,6,/blog/trailmaster-cheetah-off-road-buggy/,Trailmaster Buggies,/brands/trailmaster/,12.143
 83,Batch 3,QUEUE,Best cheap go karts in Australia: 2026 Buyer's Guide,cheap go karts,C,260,17,/blog/cheap-go-karts/,Go Karts,/off-road-buggies/go-karts/,11.96
 84,Batch 3,QUEUE,Golf Scooters For Sale Australia: What to Check Before You Buy,golf scooters for sale australia,T,110,4,/blog/golf-scooters-for-sale-australia/,Golf Scooters,/golf-buggies/golf-scooters/,11.917
@@ -99,11 +99,11 @@
 98,Batch 3,QUEUE,Lithium Ion Golf Cart Batteries: Complete Australian Guide (2026),lithium ion golf cart batteries,I,170,7,/blog/lithium-ion-golf-cart-batteries/,Lithium Golf Cart Batteries,/parts-accessories/golf-buggy-parts/lithium-batteries/,11.333
 99,Batch 3,QUEUE,Polaris Ranger Utv: Options Compared for Australian Buyers,polaris ranger utv,C,260,19,/blog/polaris-ranger-utv/,Polaris Buggies,/brands/polaris/,11.074
 100,Batch 3,QUEUE,Go Kart For Kids Reviewed: Which One Is Right for You?,go kart for kids,C,260,19,/blog/go-kart-for-kids/,Youth & Kids Buggies,/off-road-buggies/kids-buggies/,11.074
-101,Batch 4,QUEUE,Two Seater Dune Buggy Explained: What Aussie Riders Need to Know,two seater dune buggy,I,110,2,/blog/two-seater-dune-buggy/,Dune Buggies,/off-road-buggies/dune-buggies/,11
+101,Batch 4,HOLD,Two Seater Dune Buggy Explained: What Aussie Riders Need to Know,two seater dune buggy,I,110,2,/blog/two-seater-dune-buggy/,Dune Buggies,/off-road-buggies/dune-buggies/,11
 102,Batch 4,PUBLISHED,4x4 Buggy: Top Picks Compared & Reviewed,4x4 buggy,C,210,14,/blog/4x4-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,10.977
 103,Batch 4,QUEUE,Everything You Need to Know About 2 seater buggy,2 seater buggy,I,140,5,/blog/2-seater-buggy/,Mini Quads & Small ATVs,/off-road-buggies/mini-quads-atvs/,10.769
 104,Batch 4,QUEUE,Electric Buggy For Kids Explained: What Aussie Riders Need to Know,electric buggy for kids,I,140,5,/blog/electric-buggy-for-kids/,Youth & Kids Buggies,/off-road-buggies/kids-buggies/,10.769
-105,Batch 4,QUEUE,Baja Buggy: Complete Australian Guide (2026),baja buggy,I,140,5,/blog/baja-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,10.769
+105,Batch 4,HOLD,Baja Buggy: Complete Australian Guide (2026),baja buggy,I,140,5,/blog/baja-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,10.769
 106,Batch 4,QUEUE,Buggy Second Hand Reviewed: Which One Is Right for You?,buggy second hand,C,140,7,/blog/buggy-second-hand/,Off-Road & Recreational Buggies,/off-road-buggies/,10.733
 107,Batch 4,QUEUE,Where to Buy mgi electric golf buggy australia in Australia: Prices & Tips,mgi electric golf buggy australia,T,140,9,/blog/mgi-electric-golf-buggy-australia/,Mgi Buggies,/brands/mgi/,10.706
 108,Batch 4,QUEUE,"Trailmaster Cheetah Go Karts For Sale: Where to Buy, Prices & Tips (Australia 2026)",trailmaster cheetah go karts for sale,T,140,9,/blog/trailmaster-cheetah-go-karts-for-sale/,Trailmaster Buggies,/brands/trailmaster/,10.706
@@ -115,7 +115,7 @@
 114,Batch 4,QUEUE,Beach Buggies: Top Picks Compared & Reviewed,beach buggies,C,210,16,/blog/beach-buggies/,Dune Buggies,/off-road-buggies/dune-buggies/,10.062
 115,Batch 4,PUBLISHED,"Go Kart Purchase: Where to Buy, Prices & Tips (Australia 2026)",go kart purchase,T,170,14,/blog/go-kart-purchase/,Go Karts,/off-road-buggies/go-karts/,10.045
 116,Batch 4,QUEUE,Everything You Need to Know About buggy honda odyssey,buggy honda odyssey,I,260,18,/blog/buggy-honda-odyssey/,Honda Buggies,/brands/honda/,10
-117,Batch 4,QUEUE,Vw Beach Buggy Explained: What Aussie Riders Need to Know,vw beach buggy,I,210,13,/blog/vw-beach-buggy/,Dune Buggies,/off-road-buggies/dune-buggies/,10
+117,Batch 4,HOLD,Vw Beach Buggy Explained: What Aussie Riders Need to Know,vw beach buggy,I,210,13,/blog/vw-beach-buggy/,Dune Buggies,/off-road-buggies/dune-buggies/,10
 118,Batch 4,QUEUE,Trailmaster Cheetah Go Karts: Complete Australian Guide (2026),trailmaster cheetah go karts,I,170,9,/blog/trailmaster-cheetah-go-karts/,Trailmaster Buggies,/brands/trailmaster/,10
 119,Batch 4,QUEUE,Eletric Buggy: Complete Australian Guide (2026),eletric buggy,I,110,3,/blog/eletric-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,10
 120,Batch 4,QUEUE,Golf Cart Dimensions: Dimensions Explained with a Size Chart,golf cart dimensions,I,140,6,/blog/golf-cart-dimensions/,Golf Carts (Hub),/golf-carts/,10
@@ -125,7 +125,7 @@
 124,Batch 4,QUEUE,Golf Buggies Gold Coast Reviewed: Which One Is Right for You?,golf buggies gold coast,C,110,5,/blog/golf-buggies-gold-coast/,Golf Buggies For Sale - Locations,/golf-buggies/for-sale-locations/,9.731
 125,Batch 4,QUEUE,Golf Buggy Gold Coast: Local Options & What to Ask Before You Buy,golf buggy gold coast,C,110,5,/blog/golf-buggy-gold-coast/,Golf Buggies For Sale - Locations,/golf-buggies/for-sale-locations/,9.731
 126,Batch 4,QUEUE,Side By Side Utv: Options Compared for Australian Buyers,side by side utv,C,260,23,/blog/side-by-side-utv/,Side-by-Sides (SSV) & UTVs,/off-road-buggies/side-by-sides-utvs/,9.645
-127,Batch 4,QUEUE,Drifter Electric Go Kart: Complete Australian Guide (2026),drifter electric go kart,I,210,14,/blog/drifter-electric-go-kart/,Go Karts,/off-road-buggies/go-karts/,9.545
+127,Batch 4,PUBLISHED,Drifter Electric Go Kart: Complete Australian Guide (2026),drifter electric go kart,I,210,14,/blog/drifter-electric-go-kart/,Go Karts,/off-road-buggies/go-karts/,9.545
 128,Batch 4,QUEUE,4wd Buggy: Top Picks Compared & Reviewed,4wd buggy,C,140,9,/blog/4wd-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,9.471
 129,Batch 4,QUEUE,Three Wheel Golf Cart: Complete Australian Guide (2026),three wheel golf cart,I,170,10,/blog/three-wheel-golf-cart/,3-Wheel Golf Buggies,/golf-buggies/3-wheel/,9.444
 130,Batch 4,QUEUE,Two Seater Petrol Buggy Reviewed: Which One Is Right for You?,two seater petrol buggy,C,90,3,/blog/two-seater-petrol-buggy/,Mini Quads & Small ATVs,/off-road-buggies/mini-quads-atvs/,9.409
@@ -136,7 +136,7 @@
 135,Batch 4,QUEUE,Polaris Rzr 200: Complete Australian Guide (2026),polaris rzr 200,I,210,15,/blog/polaris-rzr-200/,Polaris Buggies,/brands/polaris/,9.13
 136,Batch 4,QUEUE,Childrens Petrol Go Kart: Top Picks Compared & Reviewed,childrens petrol go kart,C,110,6,/blog/childrens-petrol-go-kart/,Youth & Kids Buggies,/off-road-buggies/kids-buggies/,9.036
 137,Batch 4,QUEUE,2Nd Hand Electric Golf Carts For Sale: What to Check Before You Pay (Australia),2nd hand electric golf carts for sale,T,90,5,/blog/2nd-hand-electric-golf-carts-for-sale/,Used & Second-Hand Golf Carts,/golf-carts/used/,9
-138,Batch 4,QUEUE,Tandem Buggy Explained: What Aussie Riders Need to Know,tandem buggy,I,170,11,/blog/tandem-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,8.947
+138,Batch 4,SKIPPED,Tandem Buggy Explained: What Aussie Riders Need to Know,tandem buggy,I,170,11,/blog/tandem-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,8.947
 139,Batch 4,QUEUE,Atv Wrecking Australia: Complete Australian Guide (2026),atv wrecking australia,I,170,11,/blog/atv-wrecking-australia/,Electric Off-Road Buggies & UTVs,/off-road-buggies/electric-off-road-utvs/,8.947
 140,Batch 4,QUEUE,Everything You Need to Know About golf trolley scooter,golf trolley scooter,I,170,11,/blog/golf-trolley-scooter/,Golf Scooters,/golf-buggies/golf-scooters/,8.947
 141,Batch 4,PUBLISHED,E Go Kart: Top Picks Compared & Reviewed,e go kart,C,210,19,/blog/e-go-kart/,Go Karts,/off-road-buggies/go-karts/,8.944
@@ -191,7 +191,7 @@
 190,Batch 5,QUEUE,24v Buggy: Top Picks Compared & Reviewed,24v buggy,C,90,6,/blog/24v-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,7.393
 191,Batch 5,QUEUE,Best petrol buggy in Australia: 2026 Buyer's Guide,petrol buggy,C,90,6,/blog/petrol-buggy/,Youth & Kids Buggies,/off-road-buggies/kids-buggies/,7.393
 192,Batch 5,QUEUE,Atv Automotive Deals: How to Get the Best Price in Australia,atv automotive,T,170,22,/blog/atv-automotive/,Electric Off-Road Buggies & UTVs,/off-road-buggies/electric-off-road-utvs/,7.367
-193,Batch 5,QUEUE,Farm Utv: Complete Australian Guide (2026),farm utv,I,110,7,/blog/farm-utv/,Electric Off-Road Buggies & UTVs,/off-road-buggies/electric-off-road-utvs/,7.333
+193,Batch 5,PUBLISHED,Farm Utv: Complete Australian Guide (2026),farm utv,I,110,7,/blog/farm-utv/,Electric Off-Road Buggies & UTVs,/off-road-buggies/electric-off-road-utvs/,7.333
 194,Batch 5,QUEUE,Push Golf Buggy For Sale: What to Check Before You Buy,push golf buggy for sale,T,90,8,/blog/push-golf-buggy-for-sale/,Golf Buggies For Sale,/golf-buggies/for-sale/,7.312
 195,Batch 5,QUEUE,Where to Buy golf trolley for sale in Australia: Prices & Tips,golf trolley for sale,T,90,8,/blog/golf-trolley-for-sale/,Push & Pull Golf Buggies / Trolleys,/golf-buggies/push-pull-trolleys/,7.312
 196,Batch 5,SKIPPED,Golf Cart For Sale Near Me: Local Options & What to Ask Before You Buy,golf cart for sale near me,T,90,8,/blog/golf-cart-for-sale-near-me/,Golf Buggies For Sale - Locations,/golf-buggies/for-sale-locations/,7.312
@@ -224,10 +224,10 @@
 223,Batch 6,PUBLISHED,Golf Buggy Size Explained: What Aussie Riders Need to Know,golf buggy size,I,110,9,/blog/golf-buggy-size/,Golf Buggies (Hub),/golf-buggies/,6.471
 224,Batch 6,QUEUE,Rzr 200 Explained: What Aussie Riders Need to Know,rzr 200,I,110,9,/blog/rzr-200/,Off-Road & Recreational Buggies,/off-road-buggies/,6.471
 225,Batch 6,QUEUE,Best off road buggy melbourne in Australia: 2026 Buyer's Guide,off road buggy melbourne,C,90,8,/blog/off-road-buggy-melbourne/,Off-Road & Recreational Buggies,/off-road-buggies/,6.469
-226,Batch 6,QUEUE,Rzr 1000 Explained: What Aussie Riders Need to Know,rzr 1000,I,90,6,/blog/rzr-1000/,Off-Road & Recreational Buggies,/off-road-buggies/,6.429
+226,Batch 6,PUBLISHED,Rzr 1000 Explained: What Aussie Riders Need to Know,rzr 1000,I,90,6,/blog/rzr-1000/,Off-Road & Recreational Buggies,/off-road-buggies/,6.429
 227,Batch 6,QUEUE,Everything You Need to Know About volkswagen buggy pink,volkswagen buggy pink,I,210,25,/blog/volkswagen-buggy-pink/,Off-Road & Recreational Buggies,/off-road-buggies/,6.364
 228,Batch 6,QUEUE,Everything You Need to Know About electric buggy for adults australia,electric buggy for adults australia,I,70,3,/blog/electric-buggy-for-adults-australia/,Go Karts,/off-road-buggies/go-karts/,6.364
-229,Batch 6,QUEUE,Aldi Electric Golf Buggy: Complete Australian Guide (2026),aldi electric golf buggy,I,210,25,/blog/aldi-electric-golf-buggy/,Electric Golf Carts,/golf-carts/electric/,6.364
+229,Batch 6,HOLD,Aldi Electric Golf Buggy: Complete Australian Guide (2026),aldi electric golf buggy,I,210,25,/blog/aldi-electric-golf-buggy/,Electric Golf Carts,/golf-carts/electric/,6.364
 230,Batch 6,QUEUE,Off Road Buggy Build Plans: Complete Australian Guide (2026),off road buggy build plans,I,70,3,/blog/off-road-buggy-build-plans/,Off-Road & Recreational Buggies,/off-road-buggies/,6.364
 231,Batch 6,QUEUE,Atv Sales: What to Check Before You Buy,atv sales,T,140,21,/blog/atv-sales/,Electric Off-Road Buggies & UTVs,/off-road-buggies/electric-off-road-utvs/,6.276
 232,Batch 6,QUEUE,"Utv Sales: Where to Buy, Prices & Tips (Australia 2026)",utv sales,T,140,21,/blog/utv-sales/,Side-by-Sides (SSV) & UTVs,/off-road-buggies/side-by-sides-utvs/,6.276
@@ -236,8 +236,8 @@
 235,Batch 6,QUEUE,Vw Beach Buggy For Sale Australia Deals: How to Get the Best Price in Australia,vw beach buggy for sale australia,T,110,15,/blog/vw-beach-buggy-for-sale-australia/,Dune Buggies,/off-road-buggies/dune-buggies/,6.217
 236,Batch 6,QUEUE,Second Hand Golf Buggies Reviewed: Which One Is Right for You?,second hand golf buggies,C,70,5,/blog/second-hand-golf-buggies/,Motorised / Electric Golf Buggies,/golf-buggies/motorised-electric/,6.192
 237,Batch 6,QUEUE,Golf Cart Size: Dimensions Explained with a Size Chart,golf cart size,I,110,10,/blog/golf-cart-size/,Golf Carts (Hub),/golf-carts/,6.111
-238,Batch 6,QUEUE,Everything You Need to Know About buggy cart,buggy cart,I,110,10,/blog/buggy-cart/,Used & Second-Hand Golf Carts,/golf-carts/used/,6.111
-239,Batch 6,QUEUE,Shuttle Buggy Explained: What Aussie Riders Need to Know,shuttle buggy,I,110,10,/blog/shuttle-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,6.111
+238,Batch 6,PUBLISHED,Everything You Need to Know About buggy cart,buggy cart,I,110,10,/blog/buggy-cart/,Used & Second-Hand Golf Carts,/golf-carts/used/,6.111
+239,Batch 6,PUBLISHED,Shuttle Buggy Explained: What Aussie Riders Need to Know,shuttle buggy,I,110,10,/blog/shuttle-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,6.111
 240,Batch 6,QUEUE,Quad Parts Australia: Top Picks Compared & Reviewed,quad parts australia,C,90,9,/blog/quad-parts-australia/,Off-Road Parts & Upgrades,/parts-accessories/off-road-parts/,6.088
 241,Batch 6,PUBLISHED,Best push buggy in Australia: 2026 Buyer's Guide,push buggy,C,90,9,/blog/push-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,6.088
 242,Batch 6,QUEUE,Best children's play buggies in Australia: 2026 Buyer's Guide,children's play buggies,C,90,9,/blog/children-s-play-buggies/,Youth & Kids Buggies,/off-road-buggies/kids-buggies/,6.088
@@ -251,8 +251,8 @@
 250,Batch 6,QUEUE,150cc Dune Buggy Explained: What Aussie Riders Need to Know,150cc dune buggy,I,70,4,/blog/150cc-dune-buggy/,Dune Buggies,/off-road-buggies/dune-buggies/,5.833
 251,Batch 7,QUEUE,Atv Sales Victoria Explained: What Aussie Riders Need to Know,atv sales victoria,I,70,4,/blog/atv-sales-victoria/,Electric Off-Road Buggies & UTVs,/off-road-buggies/electric-off-road-utvs/,5.833
 252,Batch 7,QUEUE,Everything You Need to Know About batteries for golf cars,batteries for golf cars,I,110,11,/blog/batteries-for-golf-cars/,Lithium Golf Cart Batteries,/parts-accessories/golf-buggy-parts/lithium-batteries/,5.789
-253,Batch 7,QUEUE,Walkinshaw Golf Buggy Explained: What Aussie Riders Need to Know,walkinshaw golf buggy,I,110,11,/blog/walkinshaw-golf-buggy/,Golf Buggies (Hub),/golf-buggies/,5.789
-254,Batch 7,QUEUE,Pull Buggy: Complete Australian Guide (2026),pull buggy,I,110,11,/blog/pull-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,5.789
+253,Batch 7,HOLD,Walkinshaw Golf Buggy Explained: What Aussie Riders Need to Know,walkinshaw golf buggy,I,110,11,/blog/walkinshaw-golf-buggy/,Golf Buggies (Hub),/golf-buggies/,5.789
+254,Batch 7,PUBLISHED,Pull Buggy: Complete Australian Guide (2026),pull buggy,I,110,11,/blog/pull-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,5.789
 255,Batch 7,QUEUE,Everything You Need to Know About mens buggies,mens buggies,I,110,11,/blog/mens-buggies/,Off-Road & Recreational Buggies,/off-road-buggies/,5.789
 256,Batch 7,QUEUE,Used Buggies: Top Picks Compared & Reviewed,used buggies,C,110,14,/blog/used-buggies/,Off-Road & Recreational Buggies,/off-road-buggies/,5.75
 257,Batch 7,QUEUE,Golf Buggy Tyres Wheels: Top Picks Compared & Reviewed,golf buggy tyres wheels,C,70,6,/blog/golf-buggy-tyres-wheels/,"Wheels, Rims & Tyres",/parts-accessories/golf-buggy-parts/wheels-rims-tyres/,5.75
@@ -264,7 +264,7 @@
 263,Batch 7,QUEUE,Club Golf Buggy: Top Picks Compared & Reviewed,club golf buggy,C,70,6,/blog/club-golf-buggy/,Golf Buggies (Hub),/golf-buggies/,5.75
 264,Batch 7,QUEUE,6 Volt Golf Cart Batteries Reviewed: Which One Is Right for You?,6 volt golf cart batteries,C,50,2,/blog/6-volt-golf-cart-batteries/,Lithium Golf Cart Batteries,/parts-accessories/golf-buggy-parts/lithium-batteries/,5.75
 265,Batch 7,QUEUE,Golf E Caddy Explained: What Aussie Riders Need to Know,golf e caddy,I,170,22,/blog/golf-e-caddy/,Golf Caddies & Electric Trolleys,/golf-buggies/caddies-electric-trolleys/,5.667
-266,Batch 7,QUEUE,Golf Buggy Insurance Australia Explained: What Aussie Riders Need to Know,golf buggy insurance australia,I,90,8,/blog/golf-buggy-insurance-australia/,Golf Buggies (Hub),/golf-buggies/,5.625
+266,Batch 7,PUBLISHED,Golf Buggy Insurance Australia Explained: What Aussie Riders Need to Know,golf buggy insurance australia,I,90,8,/blog/golf-buggy-insurance-australia/,Golf Buggies (Hub),/golf-buggies/,5.625
 267,Batch 7,QUEUE,Mgi Ai Navigator Gps+ Buggy Explained: What Aussie Riders Need to Know,mgi ai navigator gps+ buggy,I,140,17,/blog/mgi-ai-navigator-gps-buggy/,Mgi Buggies,/brands/mgi/,5.6
 268,Batch 7,QUEUE,Everything You Need to Know About chinese quad bike parts australia,chinese quad bike parts australia,I,50,1,/blog/chinese-quad-bike-parts-australia/,Off-Road Parts & Upgrades,/parts-accessories/off-road-parts/,5.556
 269,Batch 7,QUEUE,Volkswagen Dune Buggy For Sale Deals: How to Get the Best Price in Australia,volkswagen dune buggy for sale,T,140,25,/blog/volkswagen-dune-buggy-for-sale/,Dune Buggies,/off-road-buggies/dune-buggies/,5.515
@@ -323,7 +323,7 @@
 322,Batch 8,QUEUE,Best buggy tyres in Australia: 2026 Buyer's Guide,buggy tyres,C,50,4,/blog/buggy-tyres/,Off-Road Wheels & Tyres,/parts-accessories/off-road-parts/wheels-tyres/,4.792
 323,Batch 8,QUEUE,Kids Atv Buggy: Top Picks Compared & Reviewed,kids atv buggy,C,50,4,/blog/kids-atv-buggy/,Youth & Kids Buggies,/off-road-buggies/kids-buggies/,4.792
 324,Batch 8,QUEUE,Travel Buggy Sale Deals: How to Get the Best Price in Australia,travel buggy sale,T,70,11,/blog/travel-buggy-sale/,Side-by-Sides (SSV) & UTVs,/off-road-buggies/side-by-sides-utvs/,4.789
-325,Batch 8,QUEUE,Dune Buggy Sand: Complete Australian Guide (2026),dune buggy sand,I,110,15,/blog/dune-buggy-sand/,Dune Buggies,/off-road-buggies/dune-buggies/,4.783
+325,Batch 8,PUBLISHED,Dune Buggy Sand: Complete Australian Guide (2026),dune buggy sand,I,110,15,/blog/dune-buggy-sand/,Dune Buggies,/off-road-buggies/dune-buggies/,4.783
 326,Batch 8,QUEUE,Yamaha Golf Buggy Accessories: Complete Australian Guide (2026),yamaha golf buggy accessories,I,90,11,/blog/yamaha-golf-buggy-accessories/,Yamaha Buggies,/brands/yamaha/,4.737
 327,Batch 8,QUEUE,Best buggy mountain duet in Australia: 2026 Buyer's Guide,buggy mountain duet,C,70,9,/blog/buggy-mountain-duet/,Off-Road & Recreational Buggies,/off-road-buggies/,4.735
 328,Reserve,RESERVE (low volume or KD>25),Atv Australia For Sale Reviewed: Which One Is Right for You?,atv australia for sale,C,140,26,/blog/atv-australia-for-sale/,Electric Off-Road Buggies & UTVs,/off-road-buggies/electric-off-road-utvs/,4.735
@@ -377,14 +377,14 @@
 376,Reserve,RESERVE (low volume or KD>25),Everything You Need to Know About doodle buggy,doodle buggy,I,140,28,/blog/doodle-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,3.889
 377,Batch 9,QUEUE,Beach Buggy Car: Complete Australian Guide (2026),beach buggy car,I,70,10,/blog/beach-buggy-car/,Dune Buggies,/off-road-buggies/dune-buggies/,3.889
 378,Reserve,RESERVE (low volume or KD>25),Manx Buggy Explained: What Aussie Riders Need to Know,manx buggy,I,140,28,/blog/manx-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,3.889
-379,Batch 9,QUEUE,Distilled Water Golf Cart Battery Explained: What Aussie Riders Need to Know,distilled water golf cart battery,I,70,10,/blog/distilled-water-golf-cart-battery/,Lithium Golf Cart Batteries,/parts-accessories/golf-buggy-parts/lithium-batteries/,3.889
+379,Batch 9,PUBLISHED,Distilled Water Golf Cart Battery Explained: What Aussie Riders Need to Know,distilled water golf cart battery,I,70,10,/blog/distilled-water-golf-cart-battery/,Lithium Golf Cart Batteries,/parts-accessories/golf-buggy-parts/lithium-batteries/,3.889
 380,Batch 9,QUEUE,Off Road Buggy For Sale Perth: Top Picks Compared & Reviewed,off road buggy for sale perth,C,50,7,/blog/off-road-buggy-for-sale-perth/,Off-Road & Recreational Buggies,/off-road-buggies/,3.833
 381,Batch 9,QUEUE,Polaris Electric Buggy Deals: How to Get the Best Price in Australia,polaris electric buggy,T,70,16,/blog/polaris-electric-buggy/,Polaris Buggies,/brands/polaris/,3.792
 382,Batch 9,QUEUE,Everything You Need to Know About dune buggy tricycle,dune buggy tricycle,I,90,16,/blog/dune-buggy-tricycle/,Dune Buggies,/off-road-buggies/dune-buggies/,3.75
 383,Batch 9,QUEUE,Buggy Driving Explained: What Aussie Riders Need to Know,buggy driving,I,90,16,/blog/buggy-driving/,Off-Road & Recreational Buggies,/off-road-buggies/,3.75
 384,Batch 9,QUEUE,Dune Buggy Trike: Complete Australian Guide (2026),dune buggy trike,I,90,16,/blog/dune-buggy-trike/,Dune Buggies,/off-road-buggies/dune-buggies/,3.75
 385,Batch 9,QUEUE,Dune Buggy Australia: Complete Australian Guide (2026),dune buggy australia,I,90,16,/blog/dune-buggy-australia/,Dune Buggies,/off-road-buggies/dune-buggies/,3.75
-386,Batch 9,QUEUE,Everything You Need to Know About hunting buggy,hunting buggy,I,90,16,/blog/hunting-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,3.75
+386,Batch 9,PUBLISHED,Everything You Need to Know About hunting buggy,hunting buggy,I,90,16,/blog/hunting-buggy/,Off-Road & Recreational Buggies,/off-road-buggies/,3.75
 387,Reserve,RESERVE (low volume or KD>25),Atv Sales Australia Reviewed: Which One Is Right for You?,atv sales australia,C,110,26,/blog/atv-sales-australia/,Electric Off-Road Buggies & UTVs,/off-road-buggies/electric-off-road-utvs/,3.721
 388,Batch 9,QUEUE,Best clip on buggy fan in Australia: 2026 Buyer's Guide,clip on buggy fan,C,90,20,/blog/clip-on-buggy-fan/,Off-Road & Recreational Buggies,/off-road-buggies/,3.696
 389,Batch 9,QUEUE,Everything You Need to Know About horse and buggy ride,horse and buggy ride,I,70,11,/blog/horse-and-buggy-ride/,Off-Road & Recreational Buggies,/off-road-buggies/,3.684

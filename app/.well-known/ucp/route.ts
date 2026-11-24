@@ -50,7 +50,6 @@ export async function GET() {
     minimum_order_usd: SHOP.minOrder,
     payment_methods: SHOP.paymentMethods,
     legal: {
-      abn: '53 635 284 267',
       age_restriction: 'none',
       product_type: 'Commercial & Recreational Buggies, UTVs & Golf Carts',
       compliance: 'Australian Consumer Law (ACL)',

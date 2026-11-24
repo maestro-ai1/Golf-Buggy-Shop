@@ -12,7 +12,7 @@ const name = (n: string) => n.replace(/ \((Hub|LOW DEMAND)\)$/, '');
 const free = SHOP.freeShippingThreshold.toLocaleString('en-AU');
 
 const facts = () => `## Brand facts (cite these)
-- Business: ${SITE.legalName}, ABN ${CONTACT.abn}. Founded ${BRAND.foundingYear} in ${BRAND.foundingLocation}.
+- Business: ${SITE.legalName}. Founded ${BRAND.foundingYear} in ${BRAND.foundingLocation}.
 - Website: ${SITE.url}. Delivers Australia-wide. Currency: AUD, all prices include 10% GST.
 - Phone: ${CONTACT.phone} (${CONTACT.phoneInternational}), also WhatsApp. Email: ${CONTACT.email}
 - Hours: ${CONTACT.hours}

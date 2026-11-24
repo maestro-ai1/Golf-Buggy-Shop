@@ -175,9 +175,9 @@ const SERVICE = [
 ];
 
 const WHY = [
-  `Buggies For Sale Australia Pty Ltd is a Sydney-based retailer established in 2023 (ABN 53 635 284 267). Our team knows golf buggies, golf carts, off-road buggies and parts, and we are happy to answer questions about fitment, freight and options before you order. Call +61420128746, message us on WhatsApp or email sales@buggiesforsale.com.au and we will help you choose.`,
+  `Buggies For Sale Australia Pty Ltd is a Sydney-based retailer established in 2023. Our team knows golf buggies, golf carts, off-road buggies and parts, and we are happy to answer questions about fitment, freight and options before you order. Call +61420128746, message us on WhatsApp or email sales@buggiesforsale.com.au and we will help you choose.`,
   `We are an Australian retailer based in Sydney, serving golfers, property owners and families since 2023. If you are unsure about size, fitment, seating or delivery, tell us what you need and we will recommend the right option. You can reach us on +61420128746, on WhatsApp or at sales@buggiesforsale.com.au, and we reply as quickly as we can.`,
-  `Buying online should feel straightforward. Our Sydney team (ABN 53 635 284 267) can check fitment, explain specifications and quote freight to your postcode. Contact us on +61420128746 or sales@buggiesforsale.com.au, or send a WhatsApp message, and we will help you decide whether this is the right product for your needs.`,
+  `Buying online should feel straightforward. Our Sydney team can check fitment, explain specifications and quote freight to your postcode. Contact us on +61420128746 or sales@buggiesforsale.com.au, or send a WhatsApp message, and we will help you decide whether this is the right product for your needs.`,
 ];
 
 export function tagsFor(p, ctx) {

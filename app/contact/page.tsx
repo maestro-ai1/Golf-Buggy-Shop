@@ -57,7 +57,7 @@ export default async function Contact({ searchParams }: { searchParams: Promise<
         </div>
         <div className="space-y-4">
           {[[Phone, 'Call', CONTACT.phone, 'tel:+61420128746'], [MessageCircle, 'WhatsApp', 'Message us', 'https://wa.me/61420128746?text=Hi%20Buggies%20For%20Sale%2C%20'], [Mail, 'Email', CONTACT.email, `mailto:${CONTACT.email}`]].map(([Icon, t, v, h]) => { const I = Icon as typeof Phone; return <a key={t as string} href={h as string} className="card card-hover flex items-center gap-4 p-5"><span className="grid h-12 w-12 place-items-center rounded-2xl bg-fw-50 text-fw-700"><I size={22} /></span><span><span className="block text-xs font-bold uppercase tracking-wider text-fw-600">{t as string}</span><span className="block font-bold text-fw-900">{v as string}</span></span></a>; })}
-          <div className="card p-5"><p className="flex items-start gap-3"><MapPin size={20} className="mt-0.5 shrink-0 text-fw-600" /><span><strong className="block">{CONTACT.hq}</strong><span className="text-sm text-muted">{CONTACT.hours}</span><span className="mt-1 block text-sm text-muted">{SITE.legalName} · ABN {CONTACT.abn}</span></span></p></div>
+          <div className="card p-5"><p className="flex items-start gap-3"><MapPin size={20} className="mt-0.5 shrink-0 text-fw-600" /><span><strong className="block">{CONTACT.hq}</strong><span className="text-sm text-muted">{CONTACT.hours}</span><span className="mt-1 block text-sm text-muted">{SITE.legalName}</span></span></p></div>
         </div>
       </div></section>
 

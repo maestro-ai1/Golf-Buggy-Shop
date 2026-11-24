@@ -7,7 +7,7 @@ export const metadata = meta({ title: 'Terms & Conditions', description: 'Terms 
 
 export default function Terms() {
   return (
-    <InfoPage crumb={{ name: 'Terms & conditions', url: '/terms/' }} title="Terms & conditions" lead={`${SITE.legalName}, ABN ${CONTACT.abn}.`}>
+    <InfoPage crumb={{ name: 'Terms & conditions', url: '/terms/' }} title="Terms & conditions" lead={`${SITE.legalName}.`}>
       <h2>Prices and GST</h2>
       <p>All prices are in Australian dollars and include 10% GST. We update prices regularly. If a price is shown incorrectly we may cancel the order and refund any payment.</p>
       <h2>Orders and payment</h2>

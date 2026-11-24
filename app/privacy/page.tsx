@@ -6,7 +6,7 @@ export const metadata = meta({ title: 'Privacy Policy', description: 'How Buggie
 
 export default function Privacy() {
   return (
-    <InfoPage crumb={{ name: 'Privacy policy', url: '/privacy/' }} title="Privacy policy" lead={`${SITE.legalName} (ABN ${CONTACT.abn}) respects your privacy.`}>
+    <InfoPage crumb={{ name: 'Privacy policy', url: '/privacy/' }} title="Privacy policy" lead={`${SITE.legalName} respects your privacy.`}>
       <h2>What we collect</h2>
       <p>When you place an order or send an enquiry we collect the details you give us: name, email, phone number, delivery address, order contents and any message. We also record basic technical data such as pages visited, to keep the site working.</p>
       <h2>How we use it</h2>

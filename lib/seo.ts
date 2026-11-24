@@ -37,7 +37,7 @@ export const orgSchema = () => ({
   foundingLocation: { '@type': 'Place', name: BRAND.foundingLocation },
   address: { '@type': 'PostalAddress', addressLocality: 'Sydney', addressRegion: 'NSW', addressCountry: 'AU' },
   areaServed: { '@type': 'Country', name: 'Australia' },
-  telephone: CONTACT.phoneInternational, email: CONTACT.email, taxID: CONTACT.abn,
+  telephone: CONTACT.phoneInternational, email: CONTACT.email,
   priceRange: '$$-$$$$', knowsAbout: BRAND.knowsAbout,
   contactPoint: [{ '@type': 'ContactPoint', telephone: CONTACT.phoneInternational, email: CONTACT.email, contactType: 'sales', areaServed: 'AU', availableLanguage: 'English' }],
   aggregateRating: { '@type': 'AggregateRating', ratingValue: SITE.trustpilotScore, reviewCount: SITE.trustpilotTotalReviews, bestRating: 5 },

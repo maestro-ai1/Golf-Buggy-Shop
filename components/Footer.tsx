@@ -40,7 +40,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="container-x flex flex-col items-center justify-between gap-3 py-5 text-xs text-fw-200 md:flex-row">
-          <p>© {new Date().getFullYear()} {SITE.legalName} · ABN {CONTACT.abn} · All prices in AUD including GST</p>
+          <p>© {new Date().getFullYear()} {SITE.legalName} · All prices in AUD including GST</p>
           <ul className="flex gap-5">{LEGAL.map(([n, u]) => <li key={u}><Link href={u} className="hover:text-white">{n}</Link></li>)}</ul>
         </div>
       </div>

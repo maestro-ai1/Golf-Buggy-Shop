@@ -65,7 +65,6 @@ export const CONTACT = {
   phone: '+61420128746',
   phoneInternational: '+61420128746',
   email: 'sales@buggiesforsale.com.au',
-  abn: '53 635 284 267',
   address: 'Commercial Logistics & Freight Hub, Sydney NSW 2148 [AUSTRALIA-WIDE DEPOTS]',
   hq: 'Sydney, New South Wales, Australia',
   country: 'Australia',
@@ -100,7 +99,6 @@ export const REPLY = {
   orderPrefix: 'BFS',
   headerTagline: "Australia's Buggy Superstore · Sydney, Brisbane, Melbourne Depots",
   dispatchLine: 'Depot dispatch within 24-48 business hours via insured heavy freight carrier.',
-  bizNumber: { label: 'ABN', value: '53 635 284 267' },
   channels: { email: 'sales@buggiesforsale.com.au', whatsapp: '+61420128746', whatsappCountryCode: '61' },
   deadlineHours: 48,
   paymentMethods: [

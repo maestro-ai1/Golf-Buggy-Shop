@@ -13,7 +13,7 @@ export const metadata = meta({
 });
 
 const FAQS: [string, string][] = [
-  ['Who is Buggies For Sale and where are you based?', `${SITE.legalName} (ABN ${CONTACT.abn}) is a Sydney, NSW business founded in 2023. We supply golf buggies, golf carts and off-road buggies Australia-wide.`],
+  ['Who is Buggies For Sale and where are you based?', `${SITE.legalName} is a Sydney, NSW business founded in 2023. We supply golf buggies, golf carts and off-road buggies Australia-wide.`],
   ['Do you sell the best golf buggy in Australia?', 'The best golf buggy Australia-wide is the one that fits your course, budget and car boot. Compare push, electric and remote models on our golf buggies page, or call us and we will suggest one.'],
   ['Do you stock MGI electric golf buggies?', 'Yes. Our MGI electric golf buggy range includes the ZIP X1, ZIP X3, ZIP X5 and the Ai Navigator remote control models, with GST-inclusive prices on each product page.'],
   ['Do you supply electric golf carts and golf cars?', 'Yes. Golf cars, golf carts and utility carts are the same family of vehicles, and we list lithium electric and petrol carts from two to eight seats, plus used and clearance stock.'],
@@ -37,7 +37,7 @@ export default function About() {
         </figure>
 
         <h2>Who we are</h2>
-        <p>{SITE.legalName} (ABN {CONTACT.abn}) was founded in Sydney, New South Wales, in 2023. Golfers, farmers, estates and families ask us the same questions: which one should I buy, what will it really cost to get here, and who do I call if I need help? We built the business to answer those questions up front.</p>
+        <p>{SITE.legalName} was founded in Sydney, New South Wales, in 2023. Golfers, farmers, estates and families ask us the same questions: which one should I buy, what will it really cost to get here, and who do I call if I need help? We built the business to answer those questions up front.</p>
 
         <h2>What we supply</h2>
         <p>Today the catalogue lists {PRODUCTS.length}+ products. For golfers, that means push buggies, electric and remote control buggies and golf scooters from brands such as <Link href="/brands/mgi/">MGI</Link>, <Link href="/brands/stinger/">Stinger</Link>, <Link href="/brands/powakaddy/">PowaKaddy</Link>, <Link href="/brands/motocaddy/">Motocaddy</Link> and <Link href="/brands/clicgear/">Clicgear</Link>. Our MGI electric golf buggy Australia line-up includes the ZIP X1, ZIP X3 and ZIP X5 and the Ai Navigator remote control models.</p>

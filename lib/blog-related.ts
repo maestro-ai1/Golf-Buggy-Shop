@@ -2,7 +2,7 @@ import { BLOG_POSTS, type BlogPost } from '@/config/site';
 
 // Related guides: every post links to 4+ topically similar posts, and every post is guaranteed at least MIN_INBOUND contextual links from other posts.
 // The graph is computed once, deterministically (post order + topical similarity), so it is identical on every build.
-const MIN_INBOUND = 3;
+const MIN_INBOUND = 6;
 const OUT = 4;
 const STOP = new Set(['the', 'and', 'for', 'with', 'what', 'how', 'you', 'your', 'are', 'can', 'best', 'guide', 'buyer', 'buyers', 'australia', 'australian', 'sale', 'buy', 'new', 'vs', 'from', 'that', 'this', 'which', 'should']);
 const stem = (w: string) => (w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w);

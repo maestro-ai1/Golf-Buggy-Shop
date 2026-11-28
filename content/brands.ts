@@ -155,7 +155,7 @@ export const BRANDS: Record<string, PageCopy> = {
     ],
     guides: [
       { h2: `Yamaha Viking and Yamaha side by side UTV`, p: [
-        `The Yamaha Viking SE is a three-seat Yamaha side by side UTV with a 686cc engine. A Yamaha buggy for property work or trails is covered in our [side by sides and UTVs](/off-road-buggies/side-by-sides-utvs/), and the Viking 700 searches usually mean this machine. Check the Viking SE specification on the listing.`,
+        `The Yamaha Viking SE is a three-seat Yamaha side by side UTV with a 686cc engine. A Yamaha buggy for property work or trails is covered in our [side by sides and UTVs](/off-road-buggies/side-by-sides-utvs/), and the Viking 700 searches usually mean this machine. Check the Viking SE specification on the listing. To carry passengers around a farm or estate, see our [shuttle buggy guide](/blog/shuttle-buggy/).`,
       ] },
       { h2: `Yamaha golf carts, Yamaha golf cart parts and Yamaha golf buggy accessories`, p: [
         `Yamaha golf carts for sale are not listed here, but Yamaha golf cart accessories and parts are: the G29 Luxury Padded Seat Covers, the G29 LED Deluxe Light Kit and PRO-Li lithium packages for Yamaha G19, G22 and G29 carts. A Yamaha golf cart parts Australia search starts with [golf buggy parts](/parts-accessories/golf-buggy-parts/) and our [lithium batteries](/parts-accessories/golf-buggy-parts/lithium-batteries/). Yamaha golf carts Brisbane and Australia-wide buyers can order parts for delivery.`,
@@ -259,7 +259,7 @@ export const BRANDS: Record<string, PageCopy> = {
     ],
     guides: [
       { h2: `Club Car golf buggy for sale and Club Car golf carts for sale`, p: [
-        `A Club Car golf buggy for sale or Club Car golf carts for sale here include the Tempo petrol, the Tempo Deluxe, the Onward petrol and a refurbished lithium Tempo. See our [petrol golf carts](/golf-carts/petrol/) and [used golf carts](/golf-carts/used/).`,
+        `A Club Car golf buggy for sale or Club Car golf carts for sale here include the Tempo petrol, the Tempo Deluxe, the Onward petrol and a refurbished lithium Tempo. See our [petrol golf carts](/golf-carts/petrol/) and [used golf carts](/golf-carts/used/). To move groups of people on site, see our [shuttle buggy guide](/blog/shuttle-buggy/).`,
       ] },
       { h2: `Club Car electric cart, Club Car Tempo and Club Car Precedent`, p: [
         `A Club Car electric cart option is the Tempo 2+2 Lithium four seater at around $21,070. The Club Car Tempo comes petrol or lithium, and the used 2015 Club Car Precedent four seater is about $9,790. The golf club tempo and club tempo searches usually mean the Club Car Tempo.`,
@@ -335,7 +335,7 @@ export const BRANDS: Record<string, PageCopy> = {
     ],
     guides: [
       { h2: `EZGO golf buggy and EZGO golf cart: RXV and TXT`, p: [
-        `An EZGO golf buggy or EZGO golf cart here is a used four seater: the RXV is 48V and the TXT is 36V. See our [used golf carts](/golf-carts/used/) and our guide to [used golf carts on sale](/blog/used-golf-carts-on-sale/).`,
+        `An EZGO golf buggy or EZGO golf cart here is a used four seater: the RXV is 48V and the TXT is 36V. See our [used golf carts](/golf-carts/used/) and our guide to [used golf carts on sale](/blog/used-golf-carts-on-sale/). For moving groups of people on site, read our [shuttle buggy guide](/blog/shuttle-buggy/).`,
       ] },
       { h2: `EZGO golf cart for sale, EZGO golf carts Australia and EZ GO electric cart`, p: [
         `An EZGO golf cart for sale, EZGO golf carts Australia-wide or EZ GO electric cart is delivered by freight, with the cost confirmed before you pay. An EZGO RXV golf cart on this site is electric; ask about the age and the battery on the listing.`,

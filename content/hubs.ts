@@ -12,7 +12,7 @@ export const HUBS: Record<string, PageCopy> = {
     guides: [
       { h2: `Which buggy for golf suits you? Push, electric, remote or ride-on`, p: [
         `Buggies for golf come in four main types. [Push buggies and trolleys](/golf-buggies/push-pull-trolleys/) are the lightest and cheapest and need no charging. [Motorised electric buggies](/golf-buggies/motorised-electric/) add a motor so you simply steer. [Remote control golf buggies](/golf-buggies/remote-control/) follow your commands so you can walk completely unburdened, while [ride-on seated buggies](/golf-buggies/ride-on-seated/) carry you as well as your clubs for long rounds or mobility needs.`,
-        `Think about the hills on your usual course, how far you carry the buggy to the car, and whether you want GPS. Those three questions narrow the choice quickly. If you are still comparing, our guide to [electric versus push golf buggies](/blog/electric-vs-push-golf-buggy-which-should-you-buy/) walks through the trade-offs.`,
+        `Think about the hills on your usual course, how far you carry the buggy to the car, and whether you want GPS. Those three questions narrow the choice quickly. If you are still comparing, our guide to [electric versus push golf buggies](/blog/electric-vs-push-golf-buggy-which-should-you-buy/) walks through the trade-offs. If you are weighing a golf buggy against a golf cart, our [buggy cart guide](/blog/buggy-cart/) explains the difference.`,
       ] },
       { h2: `Golf buggies for every budget: the brands we stock`, p: [
         `You will find [MGI](/brands/mgi/), [Stinger](/brands/stinger/), [Motocaddy](/brands/motocaddy/), [PowaKaddy](/brands/powakaddy/), [Clicgear](/brands/clicgear/), [Rovic](/brands/rovic/) and more on this page, from budget push buggies to premium GPS models. The QOD golf buggy range adds all-terrain remote control models, and the [Parmaker](/brands/parmaker/) and i-MotionCaddys ride-on buggies seat the golfer.`,
@@ -50,7 +50,7 @@ export const HUBS: Record<string, PageCopy> = {
     ],
     guides: [
       { h2: `Choosing the right golf cart`, p: [
-        `Start with the number of seats, then the job: golf, resort transport, estate use or utility work. Then look at battery type. Lithium carts are lighter, need less maintenance and typically hold their performance better than lead-acid. See the full [ECAR range](/brands/ecar/) for two to eight seat lithium carts.`,
+        `Start with the number of seats, then the job: golf, resort transport, estate use or utility work. Then look at battery type. Lithium carts are lighter, need less maintenance and typically hold their performance better than lead-acid. See the full [ECAR range](/brands/ecar/) for two to eight seat lithium carts. To move groups of people on site, read our [shuttle buggy guide](/blog/shuttle-buggy/); if you are weighing a golf cart against a buggy, see our [buggy cart guide](/blog/buggy-cart/).`,
         `Ask about warranty, servicing and how parts are supported in your area.`,
       ] },
       { h2: `Golf carts and golf cars: what is the difference?`, p: [

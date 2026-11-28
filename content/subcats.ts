@@ -268,7 +268,7 @@ export const SUBCATS: Record<string, PageCopy> = {
     ],
     guides: [
       { h2: `How to buy a golf cart online`, p: [
-        `Pick your seat layout, then check battery type and warranty. Contact us if you want a particular colour or accessory package. We will confirm lead time and freight before you pay. We accept bank transfer (Osko or EFT), PayID and crypto (Bitcoin or USDT). Crypto payments get an extra 10% discount at checkout.`,
+        `Pick your seat layout, then check battery type and warranty. Contact us if you want a particular colour or accessory package. We will confirm lead time and freight before you pay. We accept bank transfer (Osko or EFT), PayID and crypto (Bitcoin or USDT). Crypto payments get an extra 10% discount at checkout. Not sure whether you want a golf cart or a buggy? Our [buggy cart guide](/blog/buggy-cart/) explains the difference.`,
       ] },
       { h2: `Golf cart for sale: price, seats and golf cart sales`, p: [
         `A golf cart for sale here is listed with its real golf cart price including GST, so you can compare golf cart sales across seat layouts. Our [electric golf carts](/golf-carts/electric/) cover most golf and estate use, our [utility four seaters](/golf-carts/utility-4-seater/) suit work, and [used golf carts](/golf-carts/used/) and [petrol golf carts](/golf-carts/petrol/) have their own pages. Our guide to [how much a golf cart costs in Australia](/blog/how-much-does-a-golf-cart-cost-in-australia/) explains what changes the price.`,
@@ -385,7 +385,7 @@ export const SUBCATS: Record<string, PageCopy> = {
     ],
     guides: [
       { h2: `Seating and load options`, p: [
-        `Pick seats first: four seats suits families and small groups, six or eight suits resorts and shuttles. Utility carts add load beds and racks for tools and supplies. Ask about accessories like seat belts, rain curtains and mats; see our [golf cart accessories](/parts-accessories/golf-cart-accessories/).`,
+        `Pick seats first: four seats suits families and small groups, six or eight suits resorts and shuttles. Utility carts add load beds and racks for tools and supplies. Ask about accessories like seat belts, rain curtains and mats; see our [golf cart accessories](/parts-accessories/golf-cart-accessories/). Moving people around a resort, estate or farm? Read our [shuttle buggy guide](/blog/shuttle-buggy/) before you choose.`,
       ] },
       { h2: `Four seater golf cart, 4 seater golf buggy and utility golf cart`, p: [
         `A four seater golf cart carries two rows of passengers, and some buyers search for a 4 seater golf buggy or a 4 seater golf buggy for sale when they mean the same thing. A utility golf cart adds a load bed, and an electric utility cart for sale from [ECAR](/brands/ecar/) keeps running costs low. Browse the full [golf cart range](/golf-carts/) for other seat counts.`,

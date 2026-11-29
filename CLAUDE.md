@@ -32,3 +32,7 @@ Buggies For Sale Australia Pty Ltd · +61420128746 · sales@buggiesforsale.com.a
 - Placeholder cards ("Photos on request") are a failure, never a finish. Check for shared image hashes, not just file existence.
 - Test the real flow in the browser (click it) before reporting a UI change as working. Push only when the owner says so in that turn.
 - ABSOLUTE: no image on the site may carry a watermark, seller/retailer logo, URL or caption. Inspect every image visually (contact sheets) before saying done; crop edge marks, discard anything marked across the subject, source another.
+
+## After every push (owner rule)
+- Once Vercel is live, ALWAYS run `node scripts/indexnow.mjs` (IndexNow, all sitemap URLs), submit new URLs in Bing Webmaster Tools and request indexing in GSC (see `docs/indexing-queue.md`). Never skip; Bing flags pages not sent via IndexNow.
+- Client components must import `@/config/public`, never `@/config/site` (it bundles the catalogue and price sources). After a build `grep -rl priceSource .next/static` must print nothing.

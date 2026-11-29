@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { MessageCircle, Phone, Mail, MessageSquareText, X } from 'lucide-react';
-import { CHAT } from '@/config/site';
+import { CHAT } from '@/config/public';
 
 const ICON: Record<string, React.ReactNode> = { whatsapp: <MessageCircle size={20} />, phone: <Phone size={20} />, email: <Mail size={20} />, sms: <MessageSquareText size={20} /> };
 const COLOR: Record<string, string> = { whatsapp: 'bg-[#25D366]', phone: 'bg-fw-800', email: 'bg-accent', sms: 'bg-fw-600' };

@@ -1,6 +1,6 @@
 // The one place order totals are calculated: cart drawer, checkout, order API, emails and the admin portal all use it.
 // Prices are AUD including GST. Maths is done in whole cents so no rounding drift appears between screens and emails.
-import { SHOP } from '@/config/site';
+import { SHOP } from '@/config/public';
 
 export const ORDER_RULES = { minOrder: SHOP.minOrder, freeShippingThreshold: SHOP.freeShippingThreshold, shippingFee: SHOP.shippingFee, cryptoDiscountPct: SHOP.cryptoDiscount };
 

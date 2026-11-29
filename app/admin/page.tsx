@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
-import { CRYPTO, REPLY } from '@/config/site';
+import { CRYPTO, REPLY } from '@/config/public';
 
 // Passcode-gated reply portal, orders only. Flow per order: 1) email payment details, 2) customer pays and uploads a screenshot (arrives by email),
 // 3) press "Payment received" to confirm to the customer. The passcode stays server-side (X-Admin-Passcode header).

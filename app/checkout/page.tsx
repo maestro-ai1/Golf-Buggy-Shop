@@ -3,12 +3,25 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { MessageCircle, ShieldCheck } from 'lucide-react';
+import { ChevronRight, MessageCircle, ShieldCheck } from 'lucide-react';
 import Pic from '@/components/Pic';
 import { RULES, useCart } from '@/lib/cart';
 import { money, money2 } from '@/lib/utils';
-import { REPLY } from '@/config/site';
-import { Breadcrumbs } from '@/components/Bits';
+import { REPLY } from '@/config/public';
+
+// Local breadcrumbs: importing components/Bits pulls the whole catalogue into this client bundle.
+function Breadcrumbs({ trail }: { trail: { name: string; url: string }[] }) {
+  return (
+    <nav aria-label="Breadcrumb" className="text-[13px] font-semibold text-muted">
+      <ol className="flex flex-wrap items-center gap-1.5">
+        <li><Link href="/" className="hover:text-fw-700">Home</Link></li>
+        {trail.map((t, i) => (
+          <li key={t.url} className="flex items-center gap-1.5"><ChevronRight size={13} />{i === trail.length - 1 ? <span aria-current="page" className="text-ink">{t.name}</span> : <Link href={t.url} className="hover:text-fw-700">{t.name}</Link>}</li>
+        ))}
+      </ol>
+    </nav>
+  );
+}
 
 const ALPHA = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // no 0/O/1/I/L
 const makeRef = () => 'BFS-' + Array.from({ length: 7 }, () => ALPHA[Math.floor(Math.random() * ALPHA.length)]).join('');

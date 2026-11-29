@@ -1,0 +1,25 @@
+Keyword,Intent,Volume,Keyword Difficulty,Seed,Used as
+golf carts for sale sydney,Transactional,110,9,golf cart sydney,Blog primary /blog/golf-carts-for-sale-sydney/
+golf carts for sale gold coast,Transactional,110,8,golf cart gold coast,Blog primary /blog/golf-carts-for-sale-gold-coast/
+golf carts for sale victoria,Transactional,110,5,golf cart victoria,Blog primary /blog/golf-carts-for-sale-victoria/
+golf carts victoria,Commercial,70,11,golf cart victoria,Blog secondary /blog/golf-carts-for-sale-victoria/
+atv for sale nsw,Transactional,140,5,atv for sale nsw,Blog primary /blog/atv-for-sale-nsw/
+atvs for sale nsw,Transactional,70,11,atv for sale nsw,Blog secondary /blog/atv-for-sale-nsw/
+atv sales sydney,Transactional,70,2,crossfire-atv export,Blog secondary /blog/atv-for-sale-nsw/
+atv sales melbourne,Transactional,210,13,mini-quad-bike export,Blog primary /blog/atv-sales-melbourne/
+quad bikes for sale in melbourne,Transactional,70,17,quad bike for sale melbourne,Blog secondary /blog/atv-sales-melbourne/
+atvs for sale melbourne,Transactional,50,11,mini-quad-bike export,Blog secondary /blog/atv-sales-melbourne/
+quad bike melbourne,Commercial,170,11,mini-quad-bike export,Blog secondary /blog/atv-sales-melbourne/
+quad bikes melbourne,Commercial,140,18,mini-quad-bike export,Blog secondary /blog/atv-sales-melbourne/
+quad bikes for sale qld,Transactional,110,7,quad bike for sale qld,Blog primary /blog/quad-bikes-for-sale-qld/
+quad bikes brisbane,Commercial,140,14,mini-quad-bike export,Blog secondary /blog/quad-bikes-for-sale-qld/
+quad bikes for sale brisbane,Transactional,50,6,mini-quad-bike export,Blog secondary /blog/quad-bikes-for-sale-qld/
+quad bike gold coast,Commercial,90,17,kayo-quad-bike export,Blog secondary /blog/quad-bikes-for-sale-qld/
+quad bikes adelaide for sale,Transactional,70,8,mini-quad-bike export,Blog primary /blog/quad-bikes-adelaide-for-sale/
+utv for sale qld,Transactional,70,8,utv for sale qld,Blog primary /blog/utv-for-sale-qld/
+side by side buggy for sale qld,Transactional,70,5,side by side for sale qld,Blog secondary /blog/utv-for-sale-qld/
+utv for sale sydney,Transactional,90,9,cfmoto-uforce export,Blog primary /blog/utv-for-sale-sydney/
+utv sydney,Commercial,110,14,cfmoto-uforce export,Blog secondary /blog/utv-for-sale-sydney/
+utv for sale victoria,Transactional,70,9,cfmoto-uforce export,Blog primary /blog/utv-for-sale-victoria/
+utv for sale melbourne,Transactional,70,6,cfmoto-uforce export,Blog secondary /blog/utv-for-sale-victoria/
+utv melbourne,Commercial,70,17,cfmoto-uforce export,Blog secondary /blog/utv-for-sale-victoria/

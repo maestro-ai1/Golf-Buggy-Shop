@@ -15,7 +15,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const b = BLOG_POSTS.find((x) => x.slug === slug);
   if (!b) return {};
-  const kwOk = b.excerpt.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').includes(b.targetKeyword.toLowerCase());
+  const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9 ]/g, ' ');
+  const kwOk = norm(b.excerpt).includes(norm(b.targetKeyword));
   return meta({ title: b.seoTitle, description: kwOk ? b.excerpt : `${b.targetKeyword.charAt(0).toUpperCase()}${b.targetKeyword.slice(1)}: ${b.excerpt}`, path: `/blog/${b.slug}/`, image: b.image, type: 'article' });
 }
 

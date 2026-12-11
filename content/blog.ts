@@ -20,6 +20,7 @@ import { EXTRA_POSTS10 } from '@/content/blog-extra10';
 import { EXTRA_POSTS11 } from '@/content/blog-extra11';
 import { EXTRA_POSTS12 } from '@/content/blog-extra12';
 import { EXTRA_POSTS13 } from '@/content/blog-extra13';
+import { EXTRA_POSTS14 } from '@/content/blog-extra14';
 
 const L = {
   carts: '/golf-carts/', cartsSale: '/golf-carts/for-sale/', electricCarts: '/golf-carts/electric/', used: '/golf-carts/used/', utility: '/golf-carts/utility-4-seater/',
@@ -404,4 +405,4 @@ function extend(p: BlogPost): BlogPost {
   return { ...p, content, products: a?.products || p.products, tags: m?.tags || p.tags };
 }
 
-export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...EXTRA_POSTS, ...EXTRA_POSTS2, ...EXTRA_POSTS3, ...EXTRA_POSTS4, ...EXTRA_POSTS5, ...EXTRA_POSTS6, ...EXTRA_POSTS7, ...EXTRA_POSTS8, ...EXTRA_POSTS9, ...EXTRA_POSTS10, ...EXTRA_POSTS11, ...EXTRA_POSTS12, ...EXTRA_POSTS13].map(extend);
+export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...EXTRA_POSTS, ...EXTRA_POSTS2, ...EXTRA_POSTS3, ...EXTRA_POSTS4, ...EXTRA_POSTS5, ...EXTRA_POSTS6, ...EXTRA_POSTS7, ...EXTRA_POSTS8, ...EXTRA_POSTS9, ...EXTRA_POSTS10, ...EXTRA_POSTS11, ...EXTRA_POSTS12, ...EXTRA_POSTS13, ...EXTRA_POSTS14].map(extend);

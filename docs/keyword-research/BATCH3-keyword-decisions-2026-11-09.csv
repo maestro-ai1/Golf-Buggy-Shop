@@ -1,0 +1,87 @@
+﻿Keyword,Page,Decision,Reason
+vw beach buggy,/off-road-buggies/dune-buggies/,released (not used in copy),Volkswagen beach buggy: we do not sell it
+go kart perth,/off-road-buggies/go-karts/,released (not used in copy),"venue and track search, not a purchase"
+go kart dune buggy,/off-road-buggies/kids-buggies/,released (not used in copy),ambiguous
+dune buggy go kart,/off-road-buggies/kids-buggies/,released (not used in copy),ambiguous
+atv store,/off-road-buggies/electric-off-road-utvs/,released (not used in copy),competitor or retailer search
+lancelin atv buggy motocross tours,/off-road-buggies/electric-off-road-utvs/,released (not used in copy),tour venue
+atv automotive,/off-road-buggies/electric-off-road-utvs/,released (not used in copy),unrelated business name
+atv wrecking australia,/off-road-buggies/electric-off-road-utvs/,released (not used in copy),salvage yard search
+atv wreckers australia,/off-road-buggies/electric-off-road-utvs/,released (not used in copy),salvage yard search
+atv sales melbourne,/off-road-buggies/electric-off-road-utvs/,released (not used in copy),location search for a dealer showroom
+atv side,/off-road-buggies/side-by-sides-utvs/,released (not used in copy),fragment
+used buggy for sale,/off-road-buggies/side-by-sides-utvs/,released (not used in copy),ambiguous (prams and toys)
+used buggies for sale,/off-road-buggies/side-by-sides-utvs/,released (not used in copy),ambiguous (prams and toys)
+quad wreckers,/off-road-buggies/mini-quads-atvs/,released (not used in copy),salvage yard search
+quad wreckers australia,/off-road-buggies/mini-quads-atvs/,released (not used in copy),salvage yard search
+quad bike wreckers,/off-road-buggies/mini-quads-atvs/,released (not used in copy),salvage yard search
+quad wreckers victoria,/off-road-buggies/mini-quads-atvs/,released (not used in copy),salvage yard search
+rzr bike,/off-road-buggies/mini-quads-atvs/,released (not used in copy),ambiguous
+bike buggy,/off-road-buggies/mini-quads-atvs/,released (not used in copy),ambiguous
+buggy bike,/off-road-buggies/mini-quads-atvs/,released (not used in copy),ambiguous
+vw golf battery,/parts-accessories/golf-buggy-parts/lithium-batteries/,released (not used in copy),"Volkswagen Golf car battery, not golf carts"
+volkswagen golf battery,/parts-accessories/golf-buggy-parts/lithium-batteries/,released (not used in copy),"Volkswagen Golf car battery, not golf carts"
+buggy starter deck upgrade,/parts-accessories/off-road-parts/,released (not used in copy),"unclear, no product we stock"
+twister buggy parts,/parts-accessories/off-road-parts/,released (not used in copy),brand we do not stock
+pro fx 3 wheel buggy,/parts-accessories/off-road-parts/wheels-tyres/,released (not used in copy),brand model we do not stock
+kiddies go kart,/off-road-buggies/go-karts/ -> /off-road-buggies/kids-buggies/,moved to the page it belongs to,children go kart searches belong on the kids page
+childrens petrol buggy,/off-road-buggies/mini-quads-atvs/ (secondary) -> /off-road-buggies/kids-buggies/ (support),demoted to support,a petrol buggy for children belongs on the kids page
+kids dune buggy,/off-road-buggies/mini-quads-atvs/ (secondary) -> /off-road-buggies/kids-buggies/ (support),demoted to support,belongs on the kids page
+2 seater dune buggy,/off-road-buggies/mini-quads-atvs/ (secondary) -> /off-road-buggies/dune-buggies/ (support),demoted to support,belongs on the dune buggy page
+doom buggy go kart,/off-road-buggies/mini-quads-atvs/ (secondary),released (not used in copy),model or brand name we do not stock
+mini rzr,/off-road-buggies/mini-quads-atvs/ -> /off-road-buggies/kids-buggies/,moved to the page it belongs to,youth buggy search belongs on the kids page
+mini buggy,/off-road-buggies/mini-quads-atvs/ -> /off-road-buggies/kids-buggies/,moved to the page it belongs to,youth buggy search belongs on the kids page
+2 seater buggy for sale,/off-road-buggies/mini-quads-atvs/ -> /off-road-buggies/dune-buggies/,moved to the page it belongs to,two seat buggy searches belong on the dune buggy page
+2 seater buggy,/off-road-buggies/mini-quads-atvs/ -> /off-road-buggies/dune-buggies/,moved to the page it belongs to,two seat buggy searches belong on the dune buggy page
+two seater buggy,/off-road-buggies/mini-quads-atvs/ -> /off-road-buggies/dune-buggies/,moved to the page it belongs to,two seat buggy searches belong on the dune buggy page
+two seater petrol buggy,/off-road-buggies/mini-quads-atvs/ -> /off-road-buggies/dune-buggies/,moved to the page it belongs to,two seat buggy searches belong on the dune buggy page
+2 seater petrol buggy,/off-road-buggies/mini-quads-atvs/ -> /off-road-buggies/dune-buggies/,moved to the page it belongs to,two seat buggy searches belong on the dune buggy page
+golf bag carts for sale,/parts-accessories/golf-cart-accessories/bags-rain-covers-eskies/ -> /golf-buggies/push-pull-trolleys/,moved to the page it belongs to,a golf bag cart is a push trolley
+quad bike,/off-road-buggies/mini-quads-atvs/,added as secondary,high-volume T/C quad keyword the old bank did not have
+kids quad bike,/off-road-buggies/mini-quads-atvs/,added as secondary,high-volume T/C quad keyword the old bank did not have
+quad bikes for sale,/off-road-buggies/mini-quads-atvs/,added as secondary,high-volume T/C quad keyword the old bank did not have
+electric quad bike,/off-road-buggies/mini-quads-atvs/,added as secondary,high-volume T/C quad keyword the old bank did not have
+quad bike for kids,/off-road-buggies/mini-quads-atvs/,added as support,quad searches for the quad and ATV page
+childrens quad,/off-road-buggies/mini-quads-atvs/,added as support,quad searches for the quad and ATV page
+kids atv,/off-road-buggies/mini-quads-atvs/,added as support,quad searches for the quad and ATV page
+four wheeler,/off-road-buggies/mini-quads-atvs/,added as support,quad searches for the quad and ATV page
+4 wheeler,/off-road-buggies/mini-quads-atvs/,added as support,quad searches for the quad and ATV page
+all terrain quad,/off-road-buggies/mini-quads-atvs/,added as support,quad searches for the quad and ATV page
+mini quad bike,/off-road-buggies/mini-quads-atvs/,added as support,quad searches for the quad and ATV page
+atv quad bike,/off-road-buggies/mini-quads-atvs/,added as support,quad searches for the quad and ATV page
+childrens electric quad bike,/off-road-buggies/mini-quads-atvs/,added as support,quad searches for the quad and ATV page
+quad bikes australia,/off-road-buggies/mini-quads-atvs/,added as support,quad searches for the quad and ATV page
+49cc quad bike,/off-road-buggies/mini-quads-atvs/,added as support,quad searches for the quad and ATV page
+electric quad,/off-road-buggies/mini-quads-atvs/,added as support,quad searches for the quad and ATV page
+utv side by side for sale,/off-road-buggies/side-by-sides-utvs/ (secondary) -> /off-road-buggies/side-by-sides-utvs/ (support),demoted to support,"variant of the primary, kept as support"
+utv for sale australia,/off-road-buggies/side-by-sides-utvs/ (secondary) -> /off-road-buggies/side-by-sides-utvs/ (support),demoted to support,"variant of the primary, kept as support"
+utv,/off-road-buggies/side-by-sides-utvs/,added as secondary,high-volume T/C keyword the old bank did not have
+side by side,/off-road-buggies/side-by-sides-utvs/,added as secondary,high-volume T/C keyword the old bank did not have
+utv vehicle,/off-road-buggies/side-by-sides-utvs/,added as support,side by side searches
+side by side vehicle,/off-road-buggies/side-by-sides-utvs/,added as support,side by side searches
+cheapest side by side australia,/off-road-buggies/side-by-sides-utvs/,added as support,side by side searches
+side by side atv,/off-road-buggies/side-by-sides-utvs/,added as support,side by side searches
+side by side all terrain,/off-road-buggies/side-by-sides-utvs/,added as support,side by side searches
+drift karts,/off-road-buggies/go-karts/,added as support,drift kart searches: we stock the Crazy Kart Drifta and GMX Drift
+electric drift kart,/off-road-buggies/go-karts/,added as support,drift kart searches: we stock the Crazy Kart Drifta and GMX Drift
+drift karts for adults,/off-road-buggies/go-karts/,added as support,drift kart searches: we stock the Crazy Kart Drifta and GMX Drift
+adult drift kart,/off-road-buggies/go-karts/,added as support,drift kart searches: we stock the Crazy Kart Drifta and GMX Drift
+kids drift kart,/off-road-buggies/go-karts/,added as support,drift kart searches: we stock the Crazy Kart Drifta and GMX Drift
+drift cart,/off-road-buggies/go-karts/,added as support,drift kart searches: we stock the Crazy Kart Drifta and GMX Drift
+drifting cart,/off-road-buggies/go-karts/,added as support,drift kart searches: we stock the Crazy Kart Drifta and GMX Drift
+electric drift cart,/off-road-buggies/go-karts/,added as support,drift kart searches: we stock the Crazy Kart Drifta and GMX Drift
+krazy kart,/off-road-buggies/go-karts/,added as support,drift kart searches: we stock the Crazy Kart Drifta and GMX Drift
+crazy kart,/off-road-buggies/go-karts/,added as support,drift kart searches: we stock the Crazy Kart Drifta and GMX Drift
+electric side by side,/off-road-buggies/electric-off-road-utvs/,added as support,electric side by side and ATV searches
+electric atv australia,/off-road-buggies/electric-off-road-utvs/,added as support,electric side by side and ATV searches
+golf umbrella holder,/parts-accessories/golf-cart-accessories/phone-umbrella-drink-holders/,added as support,holder searches
+iphone holder for golf cart,/parts-accessories/golf-cart-accessories/phone-umbrella-drink-holders/,added as support,holder searches
+golf phone holder,/parts-accessories/golf-cart-accessories/phone-umbrella-drink-holders/,added as support,holder searches
+golf cart drink holder,/parts-accessories/golf-cart-accessories/phone-umbrella-drink-holders/,added as support,holder searches
+golf bag caddy,/parts-accessories/golf-cart-accessories/bags-rain-covers-eskies/,added as support,bag searches
+golf cart seat covers australia,/parts-accessories/golf-cart-accessories/seat-covers-comfort/,added as support,seat cover searches
+golf cart steering wheel,/parts-accessories/golf-cart-accessories/,added as support,steering wheel accessory searches
+trojan golf cart batteries,/parts-accessories/golf-buggy-parts/lithium-batteries/,added as support,we stock Trojan batteries on this page
+trojan batteries,/parts-accessories/golf-buggy-parts/lithium-batteries/,added as support,we stock Trojan batteries on this page
+recharge golf cart batteries,/parts-accessories/golf-buggy-parts/chargers-conversion-kits/,added as support,charging searches
+golf car parts and repairs,/parts-accessories/repairs-servicing/,added as support,repair and parts searches

@@ -22,3 +22,6 @@ images/*
 /05-ai-studio-prompt/
 /06-AI-STUDIO-UPLOAD/
 /buggy shop keyword/
+
+# customer invoices (private)
+invoices/

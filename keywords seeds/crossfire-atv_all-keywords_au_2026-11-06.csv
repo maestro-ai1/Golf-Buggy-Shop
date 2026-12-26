@@ -1,0 +1,85 @@
+Keyword,Intent,Volume,Trend,Keyword Difficulty,CPC (USD),Competitive Density,SERP Features,Number of Results
+motorcycles dirt,Commercial,1600,"0.10,1.00,0.20,0.29,0.16,0.43,1.00,0.29,0.00,0.20,0.29,0.10",15,0.48,0.31,"Sitelinks, AI Overview, Video carousel, People also ask, Related searches, Popular products",192
+crossfire bicycle,Informational,1300,"0.62,1.00,1.00,0.81,0.81,0.81,0.62,0.81,0.81,0.55,0.81,0.62",7,2.88,0.05,"Sitelinks, AI Overview, Image pack, Related searches, Popular products",212
+and dirt bikes,"Informational, Commercial",1000,"1.00,1.00,0.88,0.88,0.88,0.72,1.00,1.00,1.00,1.00,0.88,0.88",21,0.48,0.31,"Sitelinks, Image pack, Video carousel, Related searches, Popular products",216
+crossfire motorcycles,Navigational,1000,"0.55,1.00,1.00,0.67,0.76,0.67,0.45,0.67,1.00,0.67,0.08,0.08",11,3.58,0.05,"Knowledge panel, Related searches",160
+mx imports,Navigational,720,"0.81,0.81,0.81,0.67,0.81,1.00,0.54,0.67,0.67,0.67,0.67,0.12",22,1.55,0.05,"AI Overview, Reviews, Knowledge panel, Related searches",171
+dirt motorcycles,Commercial,590,"1.00,0.00,0.00,0.00,0.14,0.00,0.00,0.14,0.14,0.00,0.00,0.14",14,0.48,0.31,"AI Overview, Image, Image pack, Video carousel, Local pack, Related searches, Popular products",149
+crossfire bike,Informational,480,"0.59,1.00,0.59,0.48,0.48,0.48,0.48,0.17,0.59,0.72,0.59,0.21",8,3.58,0.05,"Sitelinks, AI Overview, Image pack, People also ask, Related searches, Popular products",236
+crossfire motorbike,Navigational,480,"0.54,1.00,0.83,0.67,0.67,0.44,0.54,0.83,0.83,0.83,1.00,1.00",9,3.58,0.05,"Sitelinks, Image pack, Video carousel, People also ask, Knowledge panel, Related searches, Popular products",191
+bikes dirt bike,"Informational, Transactional",320,"0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,1.00,0.00,0.00",8,0.48,0.31,"Image, Image pack, Video, Related searches, Popular products",148
+crossfire 250,"Informational, Transactional",320,"1.00,1.00,1.00,1.00,0.67,0.67,0.67,0.82,1.00,0.82,1.00,1.00",6,0.00,0.05,"AI Overview, Image pack, Video carousel, Related searches",142
+crossfire cf 125,"Informational, Transactional",320,"0.16,0.01,0.16,0.13,1.00,0.52,0.01,0.00,0.00,0.00,0.00,0.00",5,0.00,0.10,"Sitelinks, AI Overview, Image pack, Video carousel, Related searches",160
+motorcycles dirt bike,Transactional,260,"0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,1.00,0.00,0.00,0.00",13,0.48,0.31,"Sitelinks, Image pack, Video carousel, Local pack, Related searches, Popular products",154
+250 crossfire,Informational,210,"0.81,0.28,0.81,1.00,0.65,0.81,0.06,0.81,1.00,0.65,1.00,1.00",7,0.00,0.05,"AI Overview, Image pack, Video carousel, People also ask, Related searches",137
+atv motorbike,"Informational, Transactional",210,"0.82,0.43,0.34,0.66,0.82,1.00,0.82,0.66,1.00,0.66,1.00,0.52",13,0.95,0.34,"Sitelinks, AI Overview, Image pack, Video, Related searches, Popular products",145
+cf 250,Informational,210,"1.00,1.00,1.00,1.00,0.64,0.64,0.80,0.80,0.64,0.64,0.80,0.80",7,0.00,0.05,"Sitelinks, AI Overview, Image pack, Video, Video carousel, People also ask, Related searches, Popular products",194
+crossfire bikes,Navigational,210,"0.06,0.06,0.10,0.13,0.05,0.05,0.03,1.00,0.05,0.03,0.06,0.67",10,3.58,0.05,"Image pack, Knowledge panel, Related searches",144
+crossfire dirt bike,"Informational, Transactional",210,"0.80,0.80,0.80,1.00,1.00,1.00,0.65,0.65,0.80,0.41,0.41,0.80",9,0.00,0.08,"AI Overview, Image pack, Knowledge panel, Related searches, Popular products",144
+four wheeler motorbike,Commercial,210,"0.65,0.53,0.53,0.53,0.65,1.00,0.81,1.00,0.53,0.43,0.53,0.21",6,0.87,0.86,"AI Overview, Image pack, Video, Related searches, Popular products",146
+4 wheeler motorbike,Commercial,170,"0.80,0.64,0.80,0.80,0.80,1.00,0.52,0.64,0.52,0.41,0.41,0.41",18,0.87,0.86,"Sitelinks, AI Overview, Image, Image pack, People also ask, Related searches, Popular products",227
+chinese dirt bike,Commercial,170,"0.23,1.00,1.00,1.00,1.00,1.00,0.82,1.00,0.52,0.82,1.00,1.00",21,0.64,0.42,"Sitelinks, AI Overview, Image, Video, Video carousel, People also ask, Related searches, Popular products",139
+crossfire auto,"Informational, Transactional",170,"0.81,0.34,0.34,0.43,0.53,1.00,1.00,0.28,0.34,0.65,0.53,0.28",26,0.35,0.03,"Sitelinks, Reviews, Image, Video, Video carousel, People also ask, Local pack, Knowledge panel",145
+crossland powersports,Navigational,170,"0.80,0.80,1.00,1.00,0.65,0.65,0.65,0.65,0.65,0.65,0.53,0.53",30,0.00,0.03,"Sitelinks, Video, Knowledge panel, Related searches",123
+dirt bike australia,Commercial,170,"0.19,0.42,0.19,0.53,1.00,1.00,0.80,0.65,1.00,0.80,0.80,0.80",35,0.64,0.39,"AI Overview, Image, Video, Related searches, Popular products",196
+drit bike,Commercial,170,"0.35,0.35,1.00,0.44,0.29,0.29,0.29,0.35,0.29,0.55,0.44,0.23",11,0.48,0.31,"Sitelinks, Image pack, Local pack, Related searches, Popular products",143
+motorbike dirt bikes,Transactional,170,"0.42,0.42,0.65,0.53,0.53,0.42,0.53,1.00,0.80,0.80,0.65,0.35",17,0.48,0.31,"Sitelinks, Image, Image pack, Video carousel, People also ask, Local pack, Related searches, Popular products",223
+pit bikes au,Commercial,170,"0.65,0.80,1.00,0.80,0.65,0.53,0.42,0.65,0.53,0.42,0.53,0.53",9,0.55,0.46,"AI Overview, Related searches, Popular products",140
+van diemen dirt bikes,Navigational,170,"0.80,0.80,0.80,1.00,1.00,0.66,0.52,0.52,0.66,1.00,0.66,0.66",17,0.00,0.33,"Sitelinks, Knowledge panel, Related searches",193
+chinese quad bikes,Commercial,140,"0.83,0.83,1.00,0.83,1.00,0.65,0.65,0.65,0.83,0.83,0.83,0.83",6,0.58,0.95,"Sitelinks, AI Overview, Image, Image pack, People also ask, Related searches, Popular products",193
+crossfire cf250,Informational,140,"0.82,1.00,0.82,0.82,0.82,0.82,1.00,0.52,0.52,1.00,1.00,1.00",5,0.00,0.04,"AI Overview, Image, Image pack, Video carousel, Related searches",140
+cf 250 crossfire,Informational,110,"0.79,0.79,0.49,1.00,0.79,0.79,1.00,0.64,0.36,1.00,1.00,1.00",4,0.00,0.04,"AI Overview, Image, Image pack, Video, Video carousel, Related searches",153
+cross fire 250,Informational,110,"0.09,0.06,0.06,0.06,0.06,0.81,0.06,0.81,1.00,0.65,0.09,0.09",4,0.00,0.05,"AI Overview, Image pack, Video carousel, Related searches",140
+crossfire 110,Informational,110,"0.76,0.76,0.76,0.76,1.00,0.62,0.76,1.00,1.00,1.00,1.00,0.76",7,0.00,0.04,"AI Overview, Image, Image pack, People also ask, Related searches",167
+crossfire buggy,"Navigational, Transactional",110,"0.82,0.52,1.00,1.00,0.82,0.64,0.41,0.82,0.52,0.64,0.64,0.64",7,0.00,0.75,"Sitelinks, Image pack, Video, People also ask, Related searches, Popular products",
+crossfire cf 250,Informational,110,"0.64,1.00,0.64,0.64,0.82,0.64,0.82,0.52,0.17,0.64,1.00,0.82",4,0.00,0.04,"AI Overview, Image pack, Video, Video carousel, Related searches",167
+crossfire electric bike,"Informational, Commercial",110,"0.64,0.52,0.52,1.00,1.00,0.82,0.52,0.41,1.00,0.64,1.00,0.52",6,0.73,0.48,"AI Overview, Image, Video, Video carousel, People also ask, Related searches, Popular products",218
+dirt bikes au,Commercial,110,"0.00,0.00,0.00,1.00,0.80,0.80,1.00,0.80,1.00,0.66,0.80,0.52",11,0.64,0.39,"AI Overview, Related searches, Popular products",143
+mx imports jimboomba,Navigational,110,"0.64,0.64,1.00,0.41,0.82,0.52,0.52,0.41,0.64,0.82,0.82,1.00",28,1.82,0.25,"Sitelinks, Knowledge panel, Related searches",108
+off road motorbikes,Commercial,110,"0.80,0.33,1.00,0.33,0.52,0.42,0.42,0.52,0.52,0.42,0.33,0.42",15,0.30,0.18,"Sitelinks, AI Overview, Image pack, Video, People also ask, Related searches, Popular products",194
+utv sydney,Commercial,110,"0.29,0.82,1.00,0.82,0.82,0.52,0.64,0.64,0.52",6,0.00,0.00,"Sitelinks, Related searches",141
+atv motorbikes,Informational,90,"0.11,0.23,0.23,0.41,0.82,0.82,1.00,0.82,0.82,1.00,0.82,0.82",36,0.95,0.34,"Sitelinks, AI Overview, Image pack, People also ask, Local pack, Related searches, Popular products",198
+atv newcastle,Informational,90,"0.81,1.00,0.63,0.81,1.00,0.81,0.63,0.81,0.63,1.00,0.81,0.63",4,0.91,0.31,"AI Overview, Reviews, Knowledge panel, Related searches",144
+cf 125,"Informational, Transactional",90,"0.78,0.50,0.50,0.78,0.50,0.78,0.64,0.50,0.78,1.00,0.78,0.64",8,0.00,0.02,"AI Overview, Image, Image pack, Video, People also ask, Related searches",142
+cf 140,Commercial,90,"1.00,0.81,0.63,0.81,0.63,0.63,0.63,0.63,0.81,0.81,0.81,1.00",6,0.00,0.03,"AI Overview, Image, Image pack, Video, Video carousel, People also ask, Related searches, Popular products",200
+chinese motorbikes australia,Informational,90,"0.78,0.50,0.50,0.50,0.50,0.64,0.50,0.50,0.78,1.00,0.78,0.64",6,0.00,0.13,"AI Overview, Reviews, Image, Related searches, Popular products",200
+chinese motorcycles australia,Informational,90,"0.64,0.64,0.50,0.50,0.50,0.50,0.50,0.64,0.78,1.00,0.50,0.78",17,0.00,0.13,"AI Overview, Image pack, People also ask, Related searches, Popular products",145
+crossfire 125,Informational,90,"0.76,0.62,0.76,0.76,1.00,0.62,0.34,0.48,0.76,0.76,0.62,0.76",5,0.00,0.06,"Sitelinks, AI Overview, Image pack, Video, Video carousel, Related searches",142
+crossfire 125cc,Informational,90,"0.81,0.81,0.81,0.81,1.00,0.81,0.81,0.63,1.00,0.81,1.00,1.00",5,0.00,0.06,"AI Overview, Image pack, Video, Video carousel, Related searches",153
+crossfire 140,Informational,90,"1.00,0.82,0.64,0.82,0.64,0.64,0.64,0.64,0.82,0.82,0.45,1.00",5,0.00,0.03,"AI Overview, Image pack, Video, Video carousel, Related searches",138
+crossfire australia,Informational,90,"0.62,0.44,0.82,1.00,0.82,1.00,0.44,0.82,0.62,0.82,0.62,0.62",6,0.00,0.19,"AI Overview, People also ask, Related searches",165
+crossfire ecr2000,Informational,90,"0.14,0.78,0.50,0.35,1.00,0.78,0.78,0.78,0.78",6,0.00,0.33,"AI Overview, Image, Video, Video carousel, People also ask, Related searches",168
+crossfire utv,"Navigational, Transactional",90,"0.64,1.00,0.78,0.50,0.50,0.64,0.50,0.78,0.78,0.64,0.64,0.50",9,1.17,0.46,"Reviews, Image pack, Video, People also ask, Knowledge panel, Related searches, Popular products",165
+dirt bike dirt bike dirt bike,"Informational, Transactional",90,"1.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00",12,0.48,0.31,"Sitelinks, Image pack, Video carousel, People also ask, Related searches, Popular products",154
+dirt bikes melbourne,Commercial,90,"1.00,0.64,0.81,0.81,0.81,1.00,0.81,1.00,0.81,0.81,0.81,0.81",21,0.49,0.36,"Sitelinks, People also ask, Local pack, Related searches, Popular products",145
+moto x bikes for sale,Transactional,90,"0.52,0.41,0.52,0.52,0.52,0.52,0.41,0.64,0.52,0.52,1.00,0.52",10,0.27,0.27,"Image, Local pack, Related searches",135
+motorized trail bikes,Commercial,90,"0.64,0.64,0.41,0.64,0.52,1.00,0.41,0.52,0.52,0.82,0.82,0.41",17,0.67,0.10,"Sitelinks, AI Overview, Image pack, Video carousel, People also ask, Local pack, Related searches, Popular products",200
+newcastle atv,Informational,90,"0.81,1.00,0.63,0.63,0.81,0.81,0.63,0.63,0.81,1.00,0.81,0.63",4,0.91,0.31,"AI Overview, Reviews, Knowledge panel, Related searches",145
+quad motorbike,"Informational, Commercial",90,"1.00,0.64,1.00,1.00,1.00,1.00,0.64,1.00,1.00,0.36,1.00,1.00",18,0.00,0.75,"AI Overview, Image, Image pack, People also ask, Related searches, Popular products",199
+125cc quad,"Informational, Commercial",70,"1.00,0.79,1.00,1.00,1.00,0.79,0.56,0.79,0.56,0.56,0.79,0.79",6,0.00,0.97,"AI Overview, Image, Image pack, Video, People also ask, Related searches, Popular products",145
+atv electric,"Informational, Commercial",70,"0.11,0.11,0.15,0.15,0.18,0.18,0.15,0.18,0.26,1.00,0.08,0.18",4,0.64,0.81,"AI Overview, Image, Image pack, Video carousel, People also ask, Related searches, Popular products",192
+atv sales sydney,Transactional,70,"0.00,0.00,0.00,0.29,1.00,1.00,0.79,0.79,0.64,0.64,0.50,0.64",2,0.00,0.81,"Reviews, Related searches",141
+atvs sales australia,Transactional,70,"0.04,0.23,0.19,0.23,0.23,0.19,0.23,1.00,0.80,1.00",0,0.00,0.00,"Related searches, Popular products",136
+birtbike,Commercial,70,"0.02,0.02,0.43,0.00,0.00,0.00,0.00,0.00,0.02,1.00,0.00,0.00",14,0.48,0.31,"Sitelinks, Image pack, Local pack, Related searches, Popular products",143
+caterpillar motorcycle,Informational,70,"1.00,1.00,0.56,0.78,0.78,0.78,0.56,1.00,0.78,0.78,0.78,0.78",28,0.00,0.01,"AI Overview, Image, Image pack, Video, Video carousel, People also ask, Related searches",145
+chinese dirt bikes,"Informational, Commercial",70,"0.63,0.81,0.63,0.63,1.00,0.81,0.44,0.63,0.63,0.81,0.63,0.63",11,0.64,0.42,"AI Overview, Image, Video, Discussions and forums, Related searches, Popular products",148
+chinese dirtbike,Commercial,70,"0.23,0.23,0.23,0.29,0.23,0.23,1.00,0.23,1.00,0.29,0.29,0.23",14,0.64,0.42,"Sitelinks, Image, Image pack, Video, Video carousel, People also ask, Related searches, Popular products",150
+crossfire 250cc,Informational,70,"0.45,0.45,0.45,0.27,0.45,0.45,0.36,1.00,0.45,0.45,0.36,0.45",5,1.22,0.08,"AI Overview, Image, Image pack, Video, Related searches",137
+crossfire au,Navigational,70,"0.78,0.56,0.78,0.78,0.78,1.00,0.56,1.00,0.78,0.78,0.78,0.78",5,0.00,0.19,"AI Overview, Related searches",142
+crossfire australasia,Navigational,70,"0.78,0.56,0.78,1.00,1.00,1.00,0.56,1.00,0.78,0.78,0.78,0.78",18,0.00,0.19,"Sitelinks, People also ask, Related searches",21400
+crossfire cf125,Informational,70,"0.44,0.44,1.00,1.00,1.00,1.00,0.17,0.27,0.81,0.44,0.63,0.63",5,0.00,0.03,"Image, Video carousel, Related searches",142
+crossfire ebike,Informational,70,"0.17,0.23,0.29,0.52,0.17,0.11,0.52,0.41,1.00,0.41,0.41,0.23",5,0.73,0.48,"AI Overview, Image, Image pack, Video, Video carousel, Related searches",142
+crossfire electric dirt bike,Informational,70,"0.35,0.35,0.78,1.00,0.78,0.78,0.21,0.50,0.50,0.28,0.14,0.14",6,0.00,0.96,"Video, Video carousel, People also ask, Related searches",158
+crossfire motorbikes,Navigational,70,"0.42,0.15,0.15,0.19,0.19,0.26,0.19,0.15,0.19,1.00,0.80,0.26",9,3.58,0.05,"Short videos, People also ask, Knowledge panel, Related searches, Popular products",145
+cf140,Informational,50,"1.00,0.71,0.71,0.56,0.71,0.71,1.00,1.00,0.71,1.00,0.71,1.00",7,0.00,0.04,"AI Overview, Image, Image pack, Video, Video carousel, People also ask, Related searches",124
+cf250 crossfire,Informational,50,"0.57,0.71,0.57,0.71,0.57,0.57,1.00,0.57,0.71,0.71,1.00,1.00",8,0.00,0.04,"AI Overview, Image, Image pack, Video carousel",69
+chinese pit bikes,Commercial,50,"0.71,0.71,0.71,0.71,0.57,0.57,0.71,0.71,0.57,0.71,1.00,0.57",8,1.19,0.25,"AI Overview, Image pack, People also ask, Related searches, Popular products",153
+cross fire bikes,Navigational,50,"0.18,0.09,0.18,0.27,0.63,0.63,0.36,0.63,1.00,1.00,0.81,1.00",7,0.00,0.16,"Image, Image pack, People also ask, Knowledge panel, Related searches, Popular products",196
+crossfire atv,Transactional,50,"0.17,0.17,1.00,1.00,0.17,0.45,0.45,0.45,0.64,0.81,1.00,0.64",8,0.00,0.75,"AI Overview, Reviews, Image pack, People also ask, Knowledge panel, Related searches, Popular products",188
+crossfire cf110,Informational,50,"0.56,0.56,0.56,0.56,1.00,0.71,0.41,1.00,0.71,0.71,0.71,0.71",4,0.00,0.06,"AI Overview, Image, Image pack, Video, Video carousel, Related searches",147
+crossfire dirt bikes,Transactional,50,"0.19,0.23,0.42,0.23,0.14,0.09,0.09,0.14,1.00,0.23,0.19,0.19",7,0.00,0.05,"Sitelinks, AI Overview, People also ask, Knowledge panel, Related searches",144
+crossfire ecr1500,Informational,50,"0.23,0.33,0.19,0.33,0.19,0.14,0.33,0.14,0.52,0.52,1.00,0.33",4,0.00,0.25,"AI Overview, Image, Video, Video carousel, Related searches",137
+crossfire motorcycles perth,Navigational,50,"0.44,0.55,0.55,0.78,1.00,0.55,0.33,0.44,0.33,0.44,0.33,0.55",21,0.76,0.23,"Sitelinks, People also ask, Local pack, Related searches",192
+crossfire quad,"Navigational, Transactional",50,"0.36,0.36,1.00,1.00,1.00,0.18,0.18,0.27,0.36,0.36,0.45,0.45",8,0.00,0.48,"Reviews, Image pack, Video carousel, Knowledge panel, Related searches, Popular products",145
+crossfire quad bike,"Informational, Transactional",50,"1.00,1.00,0.27,0.45,0.36,0.18,0.36,0.27,1.00,0.45,0.18,0.27",7,0.00,0.72,"Sitelinks, Reviews, Image pack, Video, People also ask, Knowledge panel, Related searches, Popular products",203
+nice dirt bikes,"Informational, Transactional",50,"0.06,0.06,0.06,0.06,1.00,0.28,0.06,0.06,0.06,0.06,0.06,0.06",10,0.00,0.33,"Image, Image pack, Video, Video carousel, Related searches, Popular products",156

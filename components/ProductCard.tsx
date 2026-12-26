@@ -4,8 +4,8 @@ import AddToCart from '@/components/AddToCart';
 import { money } from '@/lib/utils';
 import type { Product } from '@/config/site';
 
-export type CardProduct = Pick<Product, 'slug' | 'name' | 'brand' | 'price' | 'rrp' | 'images' | 'badge'> & { group?: string };
-export const toCard = (p: Product): CardProduct => ({ slug: p.slug, name: p.name, brand: p.brand, price: p.price, rrp: p.rrp, images: p.images.slice(0, 1), badge: p.badge, group: p.group });
+export type CardProduct = Pick<Product, 'slug' | 'name' | 'brand' | 'price' | 'images' | 'badge'> & { group?: string };
+export const toCard = (p: Product): CardProduct => ({ slug: p.slug, name: p.name, brand: p.brand, price: p.price, images: p.images.slice(0, 1), badge: p.badge, group: p.group });
 
 export default function ProductCard({ p, priority = false }: { p: CardProduct; priority?: boolean }) {
   return (

@@ -113,6 +113,16 @@ const POSTS = {
   'polaris-ranger-utv': [/Ranger 500/, /Ranger XP 1000 HD/],
   'offroad-go-kart': [/Kayo S125/, /Crossfire Blazer 200R/],
   '48v-lithium-golf-cart-battery': [/PRO-Li Plus 48V 150Ah Lithium Battery Package for Club Car/, /Lester Summit2/],
+  'trailmaster-buggy-for-sale': [/Trailmaster Cheetah 300cc/, /Trailmaster Challenger 200/],
+  'electric-drift-go-kart': [/Crazy Kart Electric Drift/, /GMX Drift 200cc/],
+  'qod-golf-buggy': [/QOD Q2 Remote/, /QOD Q1/],
+  'mgi-golf-buggy-battery': [/MGI Zip 24V 299Wh Lithium Battery/, /MGI Ai GPS\+ 24V 380Wh/],
+  'mgi-golf-buggy-accessories': [/MGI Buggy Seat/, /MGI XL Cooler Bag/],
+  'dune-buggy-go-kart': [/Crossfire Blazer 200R/, /Trailmaster Cheetah 175cc/],
+  'sand-buggy': [/Trailmaster Cheetah 300cc/, /Hammerhead Mudhead/],
+  'golf-cart-with-remote-control': [/MGI Ai 500 Remote/, /Concourse Vogue/],
+  'used-buggy-for-sale': [/Used 2017 EZGO RXV/, /Used 2015 Club Car Precedent/],
+  'golf-carts-for-sale-wa': [/ECAR Lithium A2 2 Seat/, /Club Car Tempo Petrol/],
 };
 const W = 1600, H = 900;
 const bg = Buffer.from(`<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2e22"/><stop offset="1" stop-color="#1c7a55"/></linearGradient><pattern id="d" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity=".10"/></pattern></defs><rect width="100%" height="100%" fill="url(#g)"/><rect width="100%" height="100%" fill="url(#d)"/><circle cx="1420" cy="120" r="260" fill="#f07a1f" fill-opacity=".16"/><path d="M0 760 C 400 700 900 820 1600 700 V900 H0Z" fill="#082418" fill-opacity=".55"/><path d="M110 120v150" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M110 120l86 42-86 42z" fill="#f07a1f"/></svg>`);
